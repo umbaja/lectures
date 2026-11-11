@@ -233,73 +233,88 @@ const modules: Module[] = [
       {
         id: "m1-l1",
         title: "1.1 Eco-gastronomy, agritourism and sustainable food systems",
-        content:
-          "<h3>Learning objectives</h3>" +
-          "<ul>" +
-          "<li>explain the relationship between agriculture, tourism and eco-gastronomy;</li>" +
-          "<li>describe how local production can become part of a visitor experience;</li>" +
-          "<li>identify the four food-system areas: production, processing/distribution, consumption, and " +
-          "food-loss/waste prevention;</li>" +
-          "<li>recognise practical agritourism activities that connect local food with education and " +
-          "sustainability.</li>" +
-          "</ul>" +
-          "<h3>Eco-gastronomy as a bridge between agriculture and tourism</h3>" +
-          "<p>The starting point is the relationship between the producer, the territory, the food product and " +
-          "the visitor. Local ingredients are not simply inputs for a meal — they are part of the identity of a " +
-          "place and can become the basis of an educational experience. Every territory should identify what is " +
-          "genuinely local, seasonal and distinctive, rather than copying a generic tourism offer: available " +
-          "biodiversity, fishing traditions, local crops and community knowledge can become the content of the " +
-          "visitor experience.</p>" +
-          "<h3>Farm to fork as a practical framework</h3>" +
-          "<p>Sustainability is not a single action at the end of the chain — it can be considered at each " +
-          "step:</p>" +
-          "<ul>" +
-          "<li><strong>Sustainable production</strong> — how food is grown, harvested or produced (farm visits, " +
-          "seasonal harvesting, crop interpretation).</li>" +
-          "<li><strong>Processing and distribution</strong> — how products are transformed, packaged and sold " +
-          "(olive-oil processing demonstrations, bread workshops, direct sales).</li>" +
-          "<li><strong>Sustainable consumption</strong> — how visitors choose and use food (tastings, menus " +
-          "based on local products).</li>" +
-          "<li><strong>Food-loss and waste prevention</strong> — how unused food or by-products can be reduced " +
-          "or reused (workshops on traditional reuse, such as recipes using older bread).</li>" +
-          "</ul>" +
-          "<div class=\"micro-quiz-slot\" data-micro-quiz-id=\"m1-l1-mq1\"></div>" +
-          "<h3>The educational function of agritourism</h3>" +
-          "<p>A visitor can learn while walking through a farm, tasting food, observing processing or " +
-          "participating in a recreational activity — education does not need a formal classroom session, the " +
-          "experience itself can carry knowledge. Practical examples from the lectures include wild-herb and " +
-          "ethnobotany activities, bread and baking workshops, farm-to-table cooking, fishing and coastal food " +
-          "experiences, and food-waste learning through traditional reuse.</p>" +
-          "<h3>Sustainability needs rules, skills and communication</h3>" +
-          "<p>Sustainability claims should not be vague. A <strong>claim</strong> says a product is " +
-          "sustainable; a <strong>demonstration</strong> shows the local origin, production practice, reduced " +
-          "transport, seasonal use or waste-prevention method that supports the statement. A convincing " +
-          "agritourism offer combines what the business does with what it can explain and demonstrate — and " +
-          "the same logic transfers to island and remote contexts by starting from the local system: " +
-          "producers, foods, traditions, landscapes and skills already in place.</p>" +
-          "<h3>Applied learning activity</h3>" +
-          "<p>Choose one real territory and design a short pathway that links production, processing, " +
-          "consumption and waste prevention for one local product. (Worksheet 1.)</p>" +
-          "<h3>Key takeaways</h3>" +
-          "<ul>" +
-          "<li>Eco-gastronomy links food, territory, tourism and learning.</li>" +
-          "<li>Local products can become both food and educational content.</li>" +
-          "<li>Visitors can learn during ordinary tourism activities, not only in formal lessons.</li>" +
-          "<li>Sustainable production, processing, consumption and waste prevention can all be built into an " +
-          "agritourism experience.</li>" +
-          "<li>Transfer to another region requires adaptation to local products, culture and regulations.</li>" +
-          "</ul>" +
-          "<h3>Self-check</h3>" +
-          "<ul>" +
-          "<li>I can explain the main concept of this unit in my own words.</li>" +
-          "<li>I can apply the concept to one local or island agritourism example.</li>" +
-          "<li>I can distinguish observable practice from promotional claim.</li>" +
-          "<li>I can identify one practical improvement to a food or visitor experience.</li>" +
-          "</ul>" +
-          "<h3>Reflection</h3>" +
-          "<p>Which local ingredient in your region could become the focus of an agritourism activity, and " +
-          "where in the food chain could visitors learn something usually invisible to them? Write a " +
-          "150–200 word response applying the unit to one real or hypothetical setting.</p>",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Explain the relationship between agriculture, tourism and eco-gastronomy.</li>
+<li>Describe how local production can become part of a visitor experience.</li>
+<li>Identify the four food-system areas highlighted in the lecture: production, processing/distribution, consumption, and food-loss/waste prevention.</li>
+<li>Recognise practical agritourism activities that connect local food with education and sustainability.</li>
+</ul>
+<h3>Introduction to unit</h3>
+<p>Food choices are shaped not only by individual preferences but also by the systems in which food is produced, communicated and experienced. This unit introduces eco-gastronomy as a practical framework linking agriculture, tourism, local food, health, culture and environmental sustainability. Students will examine how farm-to-fork approaches, local sourcing, food-waste prevention and direct contact with producers can influence both the value of food and the visitor experience. Particular attention is given to agritourism as a setting in which food can become an educational experience rather than a simple product. The unit also introduces a systemic perspective: individual choices are affected by communities, businesses, policies and wider food environments. By connecting these levels, students will begin to understand why sustainable food behaviour depends on more than information alone and why local food experiences can become tools for learning, cultural preservation and responsible tourism.</p>
+<h3>Eco-gastronomy as a bridge between agriculture and tourism</h3>
+<p>The starting point is the relationship between the producer, the territory, the food product and the visitor. An agritourism experience can therefore combine farming, hospitality, food service, learning and recreation. The lecture repeatedly stresses that local ingredients are not simply inputs for a meal. They are part of the identity of a place and can become the basis of an educational experience. The Foggia example is used to make this idea concrete. The lecture describes a territory with agricultural production, coastal areas, mountains, lakes and local products such as tomatoes and olive oil. The teaching point is transferable: every territory should identify what is genuinely local, seasonal and distinctive, rather than copying a generic tourism offer. In remote or island contexts, the available biodiversity, fishing traditions, local crops and community knowledge can become the content of the visitor experience.</p>
+<h3>From farm to fork as a practical framework</h3>
+<p>The lecture situates agritourism inside wider strategies for sustainable food systems. It refers to the European Farm to Fork approach and compares it with farm-to-table language used in the Pacific context. The important educational idea is the chain from production to consumption. Sustainability is not treated as a single action at the end of the chain. It can be considered at each step.</p>
+<table><thead><tr><th>Food-system area</th><th>Meaning in the lecture</th><th>Possible agritourism application</th></tr></thead><tbody><tr><td>Sustainable production</td><td>How food is grown, harvested or produced.</td><td>Farm visits, seasonal harvesting, local crop interpretation.</td></tr><tr><td>Processing and distribution</td><td>How products are transformed, packaged and sold.</td><td>Olive-oil processing demonstrations, bread workshops, direct sales.</td></tr><tr><td>Sustainable consumption</td><td>How visitors choose and use food.</td><td>Tastings, explanations of ingredients, menus based on local products.</td></tr><tr><td>Food-loss and waste prevention</td><td>How unused food or by-products can be reduced or reused.</td><td>Workshops on traditional reuse, such as recipes using older bread.</td></tr></tbody></table>
+<div class="micro-quiz-slot" data-micro-quiz-id="m1-l1-mq1"></div>
+<h3>The educational function of agritourism</h3>
+<p>A recurring principle in the scripts is that an agritourism business can educate while it provides a service. The visitor may learn while walking through a farm, tasting food, observing processing, eating in a restaurant or participating in a recreational activity. Education does not need to be separated into a formal classroom session. The experience itself can carry knowledge.</p>
+<p>This approach can extend the value of a visit. A traveller who learns how a product is made, why a local ingredient is used, or how a traditional technique works can take away more than a pleasant memory. The lecture refers to both physical souvenirs, such as a bottle of olive oil, and intangible souvenirs, such as knowledge that can be used after the trip.</p>
+<h3>Practical examples from the lectures</h3>
+<p><strong>Wild-herb and ethnobotany activities: </strong>participants can be guided by a qualified expert to recognise local edible plants and understand how they have been used. The educational focus is on local knowledge, seasonality and responsible use.</p>
+<p><strong>Bread and baking workshops:</strong> traditional bread and focaccia are presented as examples of products that connect agricultural ingredients, processing skills and local identity.</p>
+<p><strong>Farm-to-table or farm-to-fork cooking: </strong>visitors can collect or observe ingredients at the source and then see how they are transformed into a dish.</p>
+<p><strong>Fishing and coastal food experiences: </strong>the lecture proposes links between tourism, hospitality and fisheries, especially where fishing traditions form part of the local economy and culture.</p>
+<p><strong>Food-waste learning: </strong>traditional reuse of older bread is used as an example of how an agritourism activity can teach practical waste prevention.</p>
+<h3>Sustainability needs rules, skills, and communication</h3>
+<p>The lecture also emphasises that sustainability claims should not be vague. It discusses the need for rules and verification when businesses describe products as local, green or sustainable. For students, the practical lesson is that sustainability communication should be connected to identifiable practices: origin of ingredients, seasonality, production methods, transport, waste prevention, and the role of the producer. A convincing agritourism offer therefore combines what the business does with what it can explain and demonstrate.</p>
+<h3>Application to island and remote contexts</h3>
+<p>The lecture repeatedly invites adaptation rather than copying. A Pacific island, rural community or remote region may have different products, regulations and visitor expectations from Italy. The transferable method is to start from the local system: identify producers, foods, traditions, landscapes and skills; then design activities that make these visible and understandable to visitors. The objective is to use the same logic as the European product to valorise what is locally meaningful.</p>
+<h3>Neuroscience link: sensory cues, value, and the food environment</h3>
+<p>Eco-gastronomy is a question of how the visitor perceives and values the food once it is presented. Sight, smell, taste and texture provide strong food-related signals, while external information such as origin, labels, price and presentation can influence valuation. A local ingredient therefore enters the visitor experience through both sensory qualities and contextual meaning.</p>
+<p>This is particularly relevant to agritourism because the production environment provides contextual information that a supermarket or standard restaurant may not provide. The visitor can see the field, orchard, dairy, fishing area or processing space before tasting the product. That sequence can change what the visitor attends to. A tomato tasted after seeing the crop and hearing about seasonality is not encountered in the same informational context as an anonymous tomato on a plate. The sensory product may be similar, but the experience includes additional cues about place, production and meaning.</p>
+<p>For educational design, the objective should be to connect these cues transparently. The guide can first invite direct observation, then add information about origin or production, and finally ask the visitor to compare their impressions. This makes the experience interactive and demonstrates that food valuation is constructed from several sources of information.</p>
+<h3>Applied learning activity: build a local eco-gastronomy pathway</h3>
+<p>Choose one real territory and design a short pathway that links production, processing, consumption and waste prevention. Begin by identifying one local product and its season. Name the producer or type of producer, the place where the visitor can observe production, and the stage where the product changes form. Then design one tasting or practical action. The activity should show how the same product moves through the food system rather than presenting disconnected attractions.</p>
+<p>Next, identify one sustainability message that can be demonstrated. It may concern seasonality, local sourcing, reuse of food, reduced packaging or another practice that is visible in the experience. Avoid using broad labels such as 'green' unless you can explain what the term refers to in the activity. Add one local person or community actor whose knowledge strengthens the experience.</p>
+<p>Finally, write the visitor journey in three moments. Before the visit, state what information creates realistic expectations. During the visit, state what the visitor sees, does and learns. After the visit, state what the visitor takes away, such as a product, recipe, short guide or repeatable practice. Review the design and remove any element that does not contribute to the learning objective.</p>
+<p>This activity can be completed individually or in a group. The final output should fit on one page and should include a simple map or sequence. The goal is to practise the logic of eco-gastronomy using a local context rather than copying a specific example from the lecture</p>
+<h3>Unit completion check</h3>
+<h4>Key takeaways</h4>
+<ul>
+<li>Eco-gastronomy links food, territory, tourism and learning.</li>
+<li>Local products can become both food and educational content.</li>
+<li>Visitors can learn during ordinary tourism activities, not only in formal lessons.</li>
+<li>Sustainable production, processing, consumption and waste prevention can all be built into an agritourism experience.</li>
+<li>Transfer to another region requires adaptation to local products, culture and regulations.</li>
+</ul>
+<h4>Self-check</h4>
+<ul>
+<li>I can explain the main concept of this unit in my own words.</li>
+<li>I can apply the concept to one local or island agritourism example.</li>
+<li>I can distinguish observable practice from promotional claim.</li>
+<li>I can identify one practical improvement to a food or visitor experience.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>Which local ingredient in your region could become the focus of an agritourism activity?</li>
+<li>Where in the food chain could visitors learn something that is usually invisible to them?</li>
+<li>How could a waste-reduction practice be turned into a practical visitor activity?</li>
+<li>Write a 150–200 words response applying the unit to one real or hypothetical agritourism or local-food setting.</li>
+</ul>
+<details class="self-study">
+<summary>Additional self-study notes</summary>
+<h4>Identifying the territorial food system</h4>
+<p>A practical way to apply eco-gastronomy is to begin with a territorial inventory. The lecture repeatedly uses Foggia as an example because the territory contains agricultural production, fisheries, different landscapes and recognisable ingredients. The same method can be transferred to another region. Students can list crops, fisheries, food-processing skills, traditional recipes, seasonal products, natural resources and visitor activities that already exist. The purpose is to understand what the territory can genuinely offer before designing a tourism product. This reduces the risk of creating an experience that is attractive in theory but disconnected from local production. The inventory should distinguish between resources that are continuously available and resources that depend on season. Seasonality is not presented in the lecture as a weakness. It can become part of the educational value of the experience. A workshop based on mushrooms, seafood, wild herbs, fruit or a harvest can change during the year and therefore encourage repeat visits. It can also help students understand that sustainable gastronomy is connected with biological and agricultural cycles rather than with permanent availability of every ingredient.</p>
+<p>The territorial inventory can also identify people, not only products. A botanist, baker, farmer, fisher, chef, food artisan or producer can become part of the learning experience. In this way, eco-gastronomy is built through a network of local competencies. The visitor receives a more complete picture of the food system because production, knowledge and culture are represented by people who practise them.</p>
+<h4>From product to experience</h4>
+<p>A local product becomes a tourism experience when the visitor can observe, understand or participate in part of its story. The lectures provide several examples. Olive oil can be connected with harvesting, processing and tasting. Bread can be connected with grain, dough, baking and traditional recipes. Wild herbs can be connected with identification, responsible collection and culinary preparation. Fishing can be connected with local practices, coastal landscapes and hospitality. The educational design should make visible at least three elements: origin, transformation and use. Origin answers where the product comes from. Transformation shows what happens between the raw material and the final food. Use explains how the product is eaten, prepared, stored or combined with other ingredients. These three elements create a simple learning sequence that can be used in many contexts.</p>
+<p>An operator can then decide how active the visitor should be. Some experiences are observational, for example a guided visit to a production area. Others are participatory, for example a cooking or bread-making workshop. A stronger learning design often combines both: first observe a real process, then practise one element, and finally reflect through a tasting or discussion. This is consistent with the lecture's emphasis on practical learning rather than passive information.</p>
+<h4>Local food and the visitor journey</h4>
+<p>The lecture does not treat the tourism experience as a single moment. The visitor may first encounter the agritourism business online, then arrive at the site, participate in activities, purchase food and later remember or reuse what was learned. Eco-gastronomy can therefore be planned across a visitor journey. Before arrival, communication can introduce the territory, season and local products. During the visit, the business can make the production environment visible and give visitors opportunities to ask questions. At the table, menus and staff explanations can connect dishes with ingredients and producers. At departure, a product, recipe or short guide can extend the learning. This sequence transforms a meal into a broader educational pathway.</p>
+<p>For remote or island contexts, the visitor journey may also include transport and accessibility. The lecture notes that remoteness can be an obstacle, but uniqueness can compensate for it when the experience is strongly linked to place. This is an important planning principle. A destination that is difficult to reach should not attempt to compete only on convenience. It can emphasise authenticity, landscape, local knowledge and a food experience that cannot be reproduced elsewhere.</p>
+<h4>Food waste as educational content</h4>
+<p>Food-loss and waste prevention appears in the lecture as both an internal management issue and an educational opportunity. A small producer or agritourism business may have more direct control over quantities than a large hospitality operation, but waste can still occur. The business can therefore review purchasing, storage, menu planning and use of leftovers. At the same time, traditional practices for reusing food can become part of the visitor programme. The example of older bread is useful because it shows how a product that has lost its original texture can still be transformed. The educational value is not limited to saving money. It communicates an attitude towards resources. Traditional recipes often developed because communities needed to use food carefully. In a modern tourism setting, these practices can be reinterpreted without romanticising poverty. The message can focus on creativity, respect for food and practical waste reduction.</p>
+<p>A good activity could ask participants to compare a standard recipe with a reuse recipe, identify which ingredients would otherwise be discarded, and discuss how similar practices could be applied at home. This creates a direct link between heritage and contemporary sustainability.</p>
+<h4>Sustainability communication</h4>
+<p>The lectures repeatedly warn that terms such as green, sustainable or healthy can become vague when they are not connected with evidence or clear practices. For a learning unit on eco-gastronomy, this creates an important distinction between a claim and a demonstration. A claim says that a product is sustainable. A demonstration shows the local origin, production practice, reduced transport, seasonal use, waste-prevention method or other concrete feature that supports the statement. Students should therefore practise translating broad claims into observable information. Instead of writing 'our menu is sustainable', an operator can explain that the menu changes with the harvest, that a named percentage of ingredients is sourced from local producers if such data are verified, or that a specific by-product is reused. If exact evidence is not available, the communication should remain descriptive and avoid unsupported numerical claims.</p>
+<p>This principle is especially important in educational marketing because learners may later repeat the information. Clear and verifiable communication protects both the visitor and the credibility of the business.</p>
+<h4>Practical planning template</h4>
+<p>To design an eco-gastronomy learning experience, begin with a specific place and product. Define the visitor group and the main reason the product matters locally. Then identify one production stage that can be observed, one practical action the visitor can perform, and one sensory experience that makes the product memorable. Add one sustainability message and one cultural or community message. Finally, decide what the visitor will take away. A simple example might be a local olive-oil experience. The origin stage is the olive grove; the transformation stage is milling or an explanation of milling; the practical element is guided tasting; the sustainability message concerns seasonality or local sourcing; the cultural message concerns the role of olive production in the territory; the take-away may be a small product or a tasting guide. The same structure can be adapted to fish, fruit, root crops, bread, herbs or another local product.</p>
+<p>The design should remain proportionate. A short visit does not need to cover the entire food system. It should instead give a coherent experience in which the visitor can understand one local product more deeply.</p>
+</details>
+`,
         video: {
           youtubeId: "C_xXZOio-E0",
           checkpoints: [
@@ -343,63 +358,86 @@ const modules: Module[] = [
       {
         id: "m1-l2",
         title: "1.2 Food, community and wellbeing: a systemic perspective",
-        content:
-          "<h3>Learning objectives</h3>" +
-          "<ul>" +
-          "<li>describe the Roseto example as it is used in the lecture;</li>" +
-          "<li>explain why the lecture moves from individual food choices to a systemic perspective;</li>" +
-          "<li>identify individual, community, economic and policy influences on food and tourism behaviour;</li>" +
-          "<li>apply a systemic map to an agritourism or local-food context.</li>" +
-          "</ul>" +
-          "<h3>Why food behaviour is more than nutrition: the Roseto case</h3>" +
-          "<p>The lecture describes a community formed by migrants from Roseto Valfortore (southern Italy) to " +
-          "Roseto, Pennsylvania, where researchers observed unusually low cardiovascular disease. Diet, " +
-          "occupation, physical activity and alcohol consumption were considered and did not fully explain the " +
-          "pattern — the lecture highlights social cohesion and family or community support as the distinctive " +
-          "element. <strong>The case is conceptual and observational, not proof that social cohesion alone " +
-          "causes better cardiovascular health</strong> — its role here is to show that a food or health " +
-          "experience is embedded in social life, not only individual diet.</p>" +
-          "<div class=\"micro-quiz-slot\" data-micro-quiz-id=\"m1-l2-mq1\"></div>" +
-          "<h3>From person to system</h3>" +
-          "<p>The person makes choices, but those choices happen inside a community, shaped by local policy, " +
-          "economic conditions and national or international trends:</p>" +
-          "<ul>" +
-          "<li><strong>Individual</strong> — what does the visitor know, value and prefer?</li>" +
-          "<li><strong>Community</strong> — what norms and relationships influence behaviour (shared meals, " +
-          "local hosts, family traditions)?</li>" +
-          "<li><strong>Local economy and policy</strong> — what makes sustainable action easier or harder " +
-          "(support for local producers, incentives, rules, infrastructure)?</li>" +
-          "<li><strong>Wider system</strong> — which national or global forces shape choices (food prices, " +
-          "tourism trends, supply chains)?</li>" +
-          "</ul>" +
-          "<h3>Agritourism as a social and educational space</h3>" +
-          "<p>Because the visitor spends time in a production environment, the business can show how food is " +
-          "produced and also create conditions for conversation, shared meals and contact with local people. " +
-          "Small-group tastings, producer conversations and shared preparation tasks create opportunities for " +
-          "learning through participation — though participation should remain invited rather than forced, " +
-          "since some travellers prefer quieter or more private experiences.</p>" +
-          "<h3>Applied learning activity</h3>" +
-          "<p>Select one food-related visitor experience and map it across four circles: individual, " +
-          "community, business/local economy and wider system. Identify at least two relationships between " +
-          "levels and one practical change that would strengthen the experience. (Worksheet 2.)</p>" +
-          "<h3>Key takeaways</h3>" +
-          "<ul>" +
-          "<li>Food decisions occur inside social and economic systems.</li>" +
-          "<li>Community relationships can be part of the meaning of a food experience.</li>" +
-          "<li>Agritourism can combine food, nature, learning and social interaction.</li>" +
-          "<li>Systemic analysis helps avoid reducing sustainable food behaviour to individual willpower alone.</li>" +
-          "</ul>" +
-          "<h3>Self-check</h3>" +
-          "<ul>" +
-          "<li>I can explain the main concept of this unit in my own words.</li>" +
-          "<li>I can apply the concept to one local or island agritourism example.</li>" +
-          "<li>I can distinguish observable practice from promotional claim.</li>" +
-          "<li>I can identify one practical improvement to a food or visitor experience.</li>" +
-          "</ul>" +
-          "<h3>Reflection</h3>" +
-          "<p>Which community relationships would strengthen an agritourism experience in your region, and " +
-          "which local policy or economic factor most affects sustainable food choices there? Write a " +
-          "150–200 word response applying the unit to one real or hypothetical setting.</p>",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Describe the Roseto example as it is used in the lecture.</li>
+<li>Explain why the lecture moves from individual food choices to a systemic perspective.</li>
+<li>Identify individual, community, economic and policy influences on food and tourism behaviour.</li>
+<li>Apply a systemic map to an agritourism or local-food context.</li>
+</ul>
+<h3>Introduction to unit</h3>
+<p>Eating is a social as well as a biological activity. Food choices can be influenced by the behaviour, expectations and norms of other people, and research on social modelling shows that individuals often use other people's eating behaviour as a guide for what and how much they consume (Cruwys et al., 2015). This unit moves beyond an exclusively individual view of food and examines how relationships, communities and environments contribute to food-related behaviour and well-being. The Roseto case is used as a historical example to introduce the relationship between social cohesion, community context and health. In the lectures, the case is used to illustrate the importance of considering social conditions alongside dietary and medical factors. Students will then explore a broader systemic model in which individual choices are embedded within families, communities, businesses and public policies. Agritourism is considered as one possible setting where food, social interaction, culture, nature and recreational activity intersect.</p>
+<h3>Why is food behaviour more than nutrition</h3>
+<p>The second eco-gastronomy lecture introduces a case about the community of Roseto, Pennsylvania. The lecture uses the case to illustrate a broader point: health and food-related behaviour cannot always be understood by looking only at individual diet. Social relationships, work, community life and the wider environment may also shape well-being. In the teaching narrative, this becomes a reason to think about agritourism as a social experience rather than only as accommodation and food consumption.</p>
+<h3>The Roseto teaching case</h3>
+<p>The lecture describes a community formed by migrants from Roseto Valfortore in southern Italy. It presents historical observations of unusually low cardiovascular disease in the community and explains that researchers considered several possible explanations, including diet, occupation, physical activity and alcohol consumption. The lecture then highlights social cohesion and family or community support as the distinctive element used to interpret the observations. For this module, the importance of the case is not to treat one historical community as a universal model. Its role in the lecture is conceptual. It illustrates how a food or health experience is embedded in social life. Eating takes place with other people, within families, communities and cultural expectations. A meal can therefore carry social meaning as well as nutritional content.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m1-l2-mq1"></div>
+<h3>From person to system</h3>
+<p>The lecture proposes a systemic perspective. The person makes choices, but those choices take place inside a community. The community may support, discourage or normalise particular behaviours. Local policy and economic conditions can make some choices easier or harder. National and international trends can also affect what food is available, how it is priced, and which tourism or farming models are financially viable.</p>
+<table><thead><tr><th>Level</th><th>Questions to ask</th><th>Agritourism example</th></tr></thead><tbody><tr><td>Individual</td><td>What does the visitor know, value and prefer?</td><td>Taste preferences, prior knowledge, motivation to learn.</td></tr><tr><td>Community</td><td>What norms and relationships influence behaviour?</td><td>Shared meals, local hosts, family traditions, community events.</td></tr><tr><td>Local economy and policy</td><td>What makes sustainable action easier or harder?</td><td>Support for local producers, incentives, rules, infrastructure.</td></tr><tr><td>Wider system</td><td>Which national or global forces shape choices?</td><td>Food prices, tourism trends, supply chains, sustainability standards.</td></tr></tbody></table>
+<h3>Agritourism as a social and educational space</h3>
+<p>The lessons frame agritourism as a place where several dimensions meet: food, outdoor activity, contact with nature, local culture and social interaction. Because the visitor spends time in a production environment, the business can show how food is produced and can also create conditions for conversation, shared meals and contact with local people. This gives agritourism a different educational potential from a standard retail transaction. A visitor buying a food product in a shop may see only a package. In an agritourism setting, the same product can be connected with the field, producer, preparation, history and tasting. The lecture treats this combination as a way to make food meaning more visible. The social setting matters because people learn not only from written information but also from observation, participation and interaction.</p>
+<h3>Well-being, nature, and experience</h3>
+<p>The lecture links agritourism with well-being by referring to fresh air, nature-based activities, food quality and social experiences. In the logic of the script, the visitor is not simply purchasing a room or meal. The stay can be designed as a form of self-care and learning, combining local food with outdoor or recreational activities. For a remote or island destination, this can be especially relevant because the natural environment and local community may already be central to the tourism offer.</p>
+<h3>Applied learning activity: map the social system around a food experience</h3>
+<p>Select one food-related visitor experience, for example a shared meal, farm visit, market tour or community cooking activity. Draw four circles labelled individual, community, business/local economy and wider system. In the individual circle, write the visitor's motivations, prior knowledge, preferences and possible barriers. In the community circle, identify families, producers, guides, cultural groups or local organisations that influence the experience.</p>
+<p>In the business and local-economy circle, identify the services, prices, supply conditions, staffing needs and local partnerships required. In the wider-system circle, list regulations, transport, national tourism conditions, market trends or supply-chain issues that affect the activity. Use arrows to show where one level influences another.</p>
+<p>Then choose one desired outcome, such as increased understanding of a local product or stronger participation by local producers. Ask whether the outcome can be achieved through information alone. If not, identify one change in the system, such as a partnership, menu redesign, access solution or community role.</p>
+<p>The purpose of the exercise is to avoid reducing the problem to the visitor's personal choice. A strong agritourism design recognises that behaviour occurs inside a social and economic context. The final map should show at least two relationships between levels and one practical change that would strengthen the experience.</p>
+<h4>Practical systemic mapping exercise</h4>
+<p>Choose one local-food or agritourism experience and complete the following map.</p>
+<ul>
+<li>Individual: What does the visitor already know and what might motivate the visit?</li>
+<li>Community: Which local people, families, producers or traditions are part of the experience?</li>
+<li>Business: Which services generate value while remaining connected to the farm or local food system?</li>
+<li>Policy and infrastructure: Which rules, incentives or constraints influence the activity?</li>
+<li>Learning: What can the visitor understand or do differently after the experience?</li>
+</ul>
+<h3>Social learning, shared attention and food memory</h3>
+<p>The Roseto example in the lecture is useful because it directs attention towards factors that sit outside the food itself. A visitor does not encounter a meal in isolation. The meal is embedded in relationships, expectations, memories and the physical setting. These elements can alter what the visitor notices and remembers about the experience. In agritourism, the social context can therefore be treated as part of the learning design. A shared table, contact with a producer, or a story told by a local host can connect information with a person and a place. A practical implication is that educational content should not be separated completely from the social experience. Rather than presenting a long lecture before a meal, the operator can distribute information across the visit: one short explanation in the field, one story at the table, and one reflective question at the end. This reduces information overload while keeping the learning connected with direct experience.</p>
+<p>The historical Roseto literature is also a reminder to distinguish observation from causation. The classic Roseto findings generated hypotheses about social cohesion and health, but a modern educational module should not present one historical community as proof that social relationships alone determine health outcomes. For this course, the case is best used as an example of systemic thinking: individual behaviour, community structure and broader conditions can interact, so food and well-being should not be reduced to a single variable.</p>
+<p>Food experiences are frequently social, and this has practical consequences for learning. A visitor may discover a product while observing another person, listening to a producer, sharing a table or comparing reactions with other participants. In these situations, attention is partly guided by the group. A host who points out an aroma, a family member who explains a tradition, or another visitor who asks a question can change which aspect of the experience becomes memorable.</p>
+<p>For agritourism, this means that the social setting can be intentionally structured without becoming artificial. Small-group tastings, producer conversations and shared preparation tasks can create opportunities for learning through participation. The operator should still avoid assuming that all visitors want the same level of interaction. Social learning works best when participation is invited rather than forced.</p>
+<p>Memory is also strengthened when information is connected with a distinctive context. A fact about a product may be difficult to remember on its own. The same fact can become easier to recall when it is linked with a person, a place, a smell, a dish or a story experienced during the visit. This is another reason why agritourism can function as an educational environment: knowledge is embedded in a concrete episode rather than delivered only as abstract information.</p>
+<p>A useful design question is therefore: what will the visitor associate with this information later? If the answer is only a paragraph of text, the experience may be weak. If the information is connected with a tasting, a person, a landscape or a practical action, the visitor has several cues that may support recall.</p>
+<h3>Unit completion check</h3>
+<h4>Key takeaways</h4>
+<ul>
+<li>Food decisions occur inside social and economic systems.</li>
+<li>Community relationships can be part of the meaning of a food experience.</li>
+<li>Agritourism can combine food, nature, learning and social interaction.</li>
+<li>Systemic analysis helps avoid reducing sustainable food behaviour to individual willpower alone.</li>
+</ul>
+<h4>Self-check</h4>
+<ul>
+<li>I can explain the main concept of this unit in my own words.</li>
+<li>I can apply the concept to one local or island agritourism example.</li>
+<li>I can distinguish observable practice from promotional claim.</li>
+<li>I can identify one practical improvement to a food or visitor experience.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>Which community relationships would strengthen an agritourism experience in your region?</li>
+<li>Which local policy or economic factor most affects sustainable food choices?</li>
+<li>How could a shared meal be designed as a learning activity rather than only a service?</li>
+<li>Write a 150–200 word response applying the unit to one real or hypothetical agritourism or local-food setting.</li>
+</ul>
+<details class="self-study">
+<summary>Additional self-study notes</summary>
+<h4>Why the Roseto case matters pedagogically?</h4>
+<p>The Roseto story is used in the lecture as a teaching device for moving beyond a narrow view of food and health. The case begins with an apparent health pattern and then considers possible explanations. The lecture explains that diet, work, physical activity and alcohol were examined before attention moved to social cohesion. This sequence is useful because it shows how a researcher or practitioner can test multiple levels of explanation. For students, the case should not be read as proof that social cohesion alone determines health. The educational value lies in the shift of perspective. A food-related intervention may fail if it assumes that behaviour is only an individual choice. Social expectations, family habits, community support and the environment can change what people do. This is relevant in agritourism because meals are often shared and because the visitor interacts with hosts, producers and other travellers. A practical exercise is to take one behaviour, such as choosing a local seasonal dish, and ask which factors influence it at each level. The individual may need to like the taste. The group may influence what is ordered. The menu and price shape availability. Local producers determine supply. Policies and infrastructure affect whether the business can source locally. This map makes the systemic idea concrete.</p>
+<h4>Social meaning at the table</h4>
+<p>The lecture emphasises the table as a social setting. Food is eaten with people, often according to routines and cultural expectations. In agritourism, a shared meal can therefore be designed as part of the learning experience. The host can explain the origin of a dish, invite a producer to speak, encourage conversation about preparation, or structure the meal around seasonal courses. The educational value comes from interaction. A visitor may remember information more easily when it is connected with a story, a person or a direct experience. Social interaction can also create trust. Meeting the producer can make the origin of food more tangible than reading a label alone. However, participation should remain voluntary and appropriate to the audience. Some travellers prefer quiet or private experiences. A systemic approach does not mean forcing social interaction. It means recognising that social context is one of the variables that can influence learning and enjoyment.</p>
+<h4>Community as a resource and responsibility</h4>
+<p>Local communities are not simply part of the scenery for tourism. The lectures connect agritourism with local actors and with the preservation of rural culture. This implies that community participation should create value locally. Producers, guides, craftspeople and other residents can contribute knowledge and services, while the tourism activity can support demand for local products. The operator should therefore ask who benefits from the experience. If a food tour uses local stories but purchases products elsewhere, the link with the community is weak. If it pays local producers, uses local guides and explains the real production context, the relationship is stronger. This is especially relevant in remote areas where economic opportunities may be limited and where visitor spending can have visible local effects. Students can map stakeholders and identify their contribution, benefit and possible concern. This turns the abstract idea of community-based tourism into a practical planning tool.</p>
+<h4>Wellbeing as a multidimensional offer</h4>
+<p>The lecture connects agritourism with food, nature, outdoor activity and social experience. This can be understood as a multidimensional well-being offer. A visitor may value fresh air, walking, contact with animals or crops, quiet, local food or social connection. Different visitors will prioritise different elements. For planning purposes, the business can avoid claiming medical benefits and instead describe the actual features of the experience. For example, it can offer a guided walk, a farm breakfast, a cooking activity or time in a natural environment. These are concrete services. The visitor decides what value they have. The systemic perspective also reminds operators that well-being is affected by accessibility, affordability and inclusion. An activity that is physically demanding may exclude some visitors. A shared meal may need to consider dietary restrictions. A remote site may need clear transport information. Designing for well-being therefore includes practical conditions, not only attractive messages.</p>
+<h4>Policy and economic conditions</h4>
+<p>The lecture states that behaviour is influenced by economic and policy conditions. For agritourism, this includes rules defining what businesses can do, incentives for agricultural diversification, food-safety requirements, transport infrastructure and the economic viability of local sourcing. The same idea applies in the Pacific or other island contexts, although the legal details will differ. Students should separate two questions. First, what behaviour do we want to support? Second, what system makes that behaviour possible or difficult? If a business wants to serve more local food but local supply is irregular, the solution may not be consumer education alone. It may require coordination with producers or seasonal menu planning. If visitors cannot reach the site without private transport, accessibility becomes part of the system. This way of thinking prevents over-reliance on communication as the only solution. Information matters, but infrastructure, supply and regulation can be equally important.</p>
+<h4>Systemic evaluation</h4>
+<p>A systemic evaluation can be kept simple. After an activity, collect information at several levels. At the visitor level, ask what was learned and enjoyed. At the community level, record which local actors participated. At the business level, examine whether the activity generated value and was manageable. At the environmental level, review local sourcing or waste practices where relevant. At the policy level, note any constraints that need clarification. The purpose is not to create a complex research project for every tourism activity. It is to avoid measuring success only by visitor numbers. An agritourism activity may also aim to preserve knowledge, support producers, diversify farm income or improve understanding of sustainable food. A systemic</p>
+</details>
+`,
         video: {
           youtubeId: "vl6Gn6YODYw",
           checkpoints: [
@@ -459,67 +497,94 @@ const modules: Module[] = [
       {
         id: "m1-l3",
         title: "1.3 Local food, haute cuisine and educational marketing",
-        content:
-          "<h3>Learning objectives</h3>" +
-          "<ul>" +
-          "<li>explain the lecture's concept of local haute cuisine;</li>" +
-          "<li>describe multifunctional farming and the role of additional agritourism services;</li>" +
-          "<li>explain educational marketing in an agritourism context;</li>" +
-          "<li>design a food experience that communicates why a local product is distinctive.</li>" +
-          "</ul>" +
-          "<h3>Rethinking luxury through locality</h3>" +
-          "<p>Instead of defining luxury through rare imported ingredients, the lecture argues for an " +
-          "experience built around sustainability, local territory and the creative use of local products. An " +
-          "ingredient can be ordinary in its own region but unfamiliar to a visitor — the role of the food " +
-          "professional is to reveal its qualities through preparation, presentation and explanation.</p>" +
-          "<div class=\"micro-quiz-slot\" data-micro-quiz-id=\"m1-l3-mq1\"></div>" +
-          "<h3>Multifunctional farming</h3>" +
-          "<p>Production remains the core activity, but a farm can add meals, accommodation, educational " +
-          "activities, social agriculture, culture, recreation and sport. Producing a high-quality product and " +
-          "creating a service around that product are different competences — an agritourism operator also " +
-          "needs to host visitors, explain production, organise a tasting and connect the experience with the " +
-          "place.</p>" +
-          "<h3>Educational marketing and the usefulness × novelty matrix</h3>" +
-          "<p>Educational marketing transfers useful knowledge that helps the customer understand the value of " +
-          "the offer, before, during and after the visit. Information that is already known and not useful " +
-          "rarely holds attention; information that is new but irrelevant has little value either. The " +
-          "strongest educational content is both <strong>new to the visitor and useful</strong> — which " +
-          "requires asking: what makes your product unique?</p>" +
-          "<h3>Food as an educational medium</h3>" +
-          "<p>The lecture's haute cuisine example serves Parmigiano Reggiano at different ages, textures and " +
-          "temperatures — the dish itself communicates information through taste, texture and comparison. " +
-          "Education does not always require a long explanation; a well-designed tasting can make differences " +
-          "perceptible on its own.</p>" +
-          "<h3>From storytelling to verifiable learning</h3>" +
-          "<p>A credible narrative separates three layers: <strong>direct observation</strong> (what the " +
-          "visitor can see, smell or taste), <strong>documented information</strong> (facts about origin, " +
-          "production or certification) and <strong>interpretation</strong> (cultural meaning, memories or the " +
-          "producer's own perspective). Keeping these distinct avoids turning interpretation into unsupported " +
-          "fact — especially important once neuroscience or health claims enter food communication.</p>" +
-          "<h3>Applied learning activity</h3>" +
-          "<p>Choose one local product and prepare a two-minute educational-marketing script: one sentence on " +
-          "why this product and not another, three pieces of information (at least two useful and novel), one " +
-          "sensory prompt, and one practical takeaway. (Worksheet 3.)</p>" +
-          "<h3>Key takeaways</h3>" +
-          "<ul>" +
-          "<li>Local ingredients can support a high-quality gastronomic experience without relying on exotic " +
-          "imports.</li>" +
-          "<li>Multifunctional farming adds services around production.</li>" +
-          "<li>Educational marketing helps visitors understand the value behind a product.</li>" +
-          "<li>Useful and novel information is more likely to hold attention.</li>" +
-          "<li>Sensory comparison can be an educational method in itself.</li>" +
-          "</ul>" +
-          "<h3>Self-check</h3>" +
-          "<ul>" +
-          "<li>I can explain the main concept of this unit in my own words.</li>" +
-          "<li>I can apply the concept to one local or island agritourism example.</li>" +
-          "<li>I can distinguish observable practice from promotional claim.</li>" +
-          "<li>I can identify one practical improvement to a food or visitor experience.</li>" +
-          "</ul>" +
-          "<h3>Reflection</h3>" +
-          "<p>What local product in your region has qualities visitors may not immediately notice, and what " +
-          "information about it is likely to be both new and useful to a traveller? Write a 150–200 word " +
-          "response applying the unit to one real or hypothetical setting.</p>",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Explain the lecture's concept of local haute cuisine.</li>
+<li>Describe multifunctional farming and the role of additional agritourism services.</li>
+<li>Explain educational marketing in an agritourism context.</li>
+<li>Design a food experience that communicates why a local product is distinctive.</li>
+</ul>
+<h3>Introduction to unit</h3>
+<p>The perceived value of food depends not only on its intrinsic sensory properties but also on the information and meanings associated with it. Research on food valuation shows that external information—including brands, labels, prices and other contextual cues—can contribute to the subjective value assigned to food products (Motoki &amp; Suzuki, 2020). This unit explores how these principles can be applied to local gastronomy and agritourism. It presents an alternative model of haute cuisine in which quality and distinction are built around local ingredients, biodiversity, seasonality and territorial identity rather than rarity or imported products. The unit also introduces educational marketing: communicating information that is both useful and sufficiently novel to attract attention and help visitors understand the value behind a food product or experience. Students will consider how storytelling, demonstrations, tastings and producer knowledge can transform a local product into a meaningful learning experience.</p>
+<h3>Rethinking luxury through locality</h3>
+<p>The haute cuisine lectures propose a specific interpretation of high-quality gastronomy. Instead of defining luxury through rare imported ingredients, the lecture argues for an experience built around sustainability, local territory and the creative use of local products. An ingredient can be ordinary in its own region but unfamiliar to a visitor. The role of the food professional is to reveal its qualities through preparation, presentation and explanation.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m1-l3-mq1"></div>
+<h3>Agritourism and multifunctional farming</h3>
+<p>The lecture explains Italian agritourism through the idea of multifunctional farming. Production remains the core activity, but the farm can add other functions, including meals, accommodation, educational activities, social agriculture, culture, recreation and sport. These activities diversify the offer and require skills beyond agricultural production. For students, the important distinction is between producing a high-quality product and creating a service around that product. A farmer may know how to grow olives, grain, fruit or vegetables. An agritourism operator also needs to know how to present the product, host visitors, explain production, organise a tasting, manage an activity and connect the experience with the place.</p>
+<h3>Educational marketing</h3>
+<p>The second haute cuisine lecture introduces educational marketing as a central horizontal skill. The objective is not only to say that a product is tasty or attractive. The operator transfers useful knowledge that helps the customer understand the value of the offer. Education can take place before, during and after the visit.</p>
+<table><thead><tr><th>Moment</th><th>Educational opportunity</th><th>Example</th></tr></thead><tbody><tr><td>Before</td><td>Shape expectations with accurate information.</td><td>Website or social media explains the product, producer and local context.</td></tr><tr><td>During</td><td>Turn the experience into active learning.</td><td>Farm visit, tasting, menu explanation, practical demonstration.</td></tr><tr><td>After</td><td>Extend the experience beyond the visit.</td><td>Product souvenir, recipe, knowledge or technique the visitor can use at home.</td></tr></tbody></table>
+<h3>Useful and novel information</h3>
+<p>The lecture proposes a simple matrix based on usefulness and novelty. Information that is already known and not useful is unlikely to hold attention. Information that is new but irrelevant may also have little value. The strongest educational content is both new to the visitor and useful. This requires the operator to think about the audience. A technical detail may be interesting to a specialist but unnecessary for a general traveller. One practical question from the lecture is: what makes your product unique? This directs attention away from generic statements. Instead of saying only that vegetables are healthy or that a product is local, the operator should identify what is specifically distinctive about this ingredient, variety, method, landscape or tradition.</p>
+<h3>Food as an educational medium</h3>
+<p>The lecture uses a haute cuisine example based on Parmigiano Reggiano prepared in different ages, textures and temperatures. The pedagogical point is that the dish itself can communicate information. By experiencing the same ingredient in several forms, the customer learns through taste, texture and comparison. The lesson for agritourism is that education does not always require a long explanation. A well-designed tasting can make differences perceptible.</p>
+<h3>Authenticity and communication</h3>
+<p>Educational marketing is most credible when it grows from what the business actually does. The lecture repeatedly connects communication with local production, geographical identity and real practices. An agritourism operator should therefore avoid building a story that is disconnected from the farm, producer or territory. The strongest narrative is one that can be demonstrated through the visitor's direct experience.</p>
+<h3>Designing an educational tasting</h3>
+<ul>
+<li>Choose one local product with a clear connection to the territory.</li>
+<li>Identify one or two differences that a visitor can directly perceive: variety, age, preparation, texture, aroma or origin.</li>
+<li>Decide what information is both useful and likely to be new for the target visitor.</li>
+<li>Create a comparison or tasting sequence that makes the difference perceptible.</li>
+<li>Add a short explanation linking the sensory experience to production, culture or sustainability.</li>
+<li>End with one practical takeaway the visitor can remember or use later.</li>
+</ul>
+<h3>Applied learning activity: create an educational marketing script</h3>
+<p>Choose one local product and prepare a two-minute explanation for visitors. Start with one sentence answering: why this product and not another? The answer should identify a real feature, such as a local variety, production method, seasonal characteristic, connection with the landscape or cultural use.</p>
+<p>Next, select three pieces of information. At least two should be both useful and likely to be new for the target visitor. Avoid filling the script with technical facts that do not help the visitor understand or use the product. Include one sensory prompt that asks the visitor to notice something directly, such as aroma, texture, flavour or appearance.</p>
+<p>Add one sentence connecting the product with the producer or territory. Then add one practical takeaway, for example how to taste, store, prepare or combine the product. Read the script aloud. If it takes more than two minutes, reduce it. Educational marketing depends on selection and clarity.</p>
+<p>As a final check, underline every claim that would need a source or verification before publication. Distinguish between what the visitor can observe directly and what requires external evidence. The final result should be concise, accurate and linked to the real product rather than to generic promotional language.</p>
+<h3>Neuroscience link: why context and information can change value</h3>
+<p>Educational marketing is especially relevant to a neuroscience-of-food module because food value is not computed from taste alone. Research in decision neuroscience shows that the brain integrates intrinsic food characteristics with external information such as price, brand, labels and packaging. In practical terms, this means that the same ingredient can be evaluated differently depending on what the visitor knows before tasting it. This does not justify exaggeration. It supports the opposite approach: provide accurate contextual information that helps the visitor notice genuine product qualities. If a cheese has a particular ageing process, the explanation can direct attention towards texture and aroma. If an olive oil comes from a specific local variety, the guide can invite the visitor to compare sensory characteristics while explaining the production context. Information becomes educational when it increases the visitor's ability to perceive and interpret what is actually present. A useful principle is to separate three layers of communication. The first is observable: what the visitor can see, smell or taste. The second is production knowledge: how the product is made, where it comes from and who produces it. The third is interpretation: why the product matters culturally or environmentally. Keeping these layers distinct helps the operator avoid turning interpretation into unsupported fact. It also creates a clearer and more memorable educational sequence.</p>
+<h4>Worked example: from generic promotion to educational marketing</h4>
+<ul>
+<li>Generic statement: “This is a premium local cheese.” This statement is short but does not teach the visitor what makes the cheese distinctive.</li>
+<li>Educational version: “This cheese is produced locally and aged for a defined period. Before tasting, notice the firmness and aroma. After tasting, compare the flavour with a younger version and consider how ageing changes texture and intensity.”</li>
+</ul>
+<p>The second version gives the visitor a task, connects information with perception and creates a comparison. The same structure can be used with olive oil, bread, fruit, beer, wine, herbs or another local product. The goal is not longer communication. It is more useful communication.</p>
+<h3>From storytelling to verifiable learning</h3>
+<p>Storytelling is often used in food tourism, but a strong educational experience needs more than an attractive narrative. The story should help the visitor understand something that can be connected with the product, producer or territory. This means distinguishing between three types of content: direct observation, documented information and interpretation. Direct observation includes what the visitor can see or taste. Documented information includes facts about origin, production or certification. Interpretation includes cultural meaning, memories or the producer's own perspective. Keeping these categories clear makes educational marketing more credible. For example, a producer can say that a specific herb grows in the surrounding area if this can be demonstrated. The guide can explain how the herb is used in a local preparation if that practice is documented or part of the producer's experience. The visitor may then be invited to reflect on what the ingredient represents for the territory. The final reflection is valuable, but it should not be confused with an objective scientific claim.</p>
+<p>This approach is especially important when neuroscience or health information is added to food communication. Statements about brain activity, nutrition or health require reliable sources and should be presented with appropriate limits. Educational marketing should increase understanding, not create a scientific appearance around claims that have not been verified.</p>
+<p>A practical rule is to review every important sentence and ask: can the visitor observe this, can we document this, or is this our interpretation? The answer determines how confidently the information should be presented.</p>
+<h3>Unit completion check</h3>
+<h4>Key takeaways</h4>
+<ul>
+<li>Local ingredients can support a high-quality gastronomic experience without relying on exotic imports.</li>
+<li>Multifunctional farming adds services around production.</li>
+<li>Educational marketing helps visitors understand the value behind a product.</li>
+<li>Useful and novel information is more likely to hold attention.</li>
+<li>Sensory comparison can be an educational method in itself.</li>
+</ul>
+<h4>Self-check</h4>
+<ul>
+<li>I can explain the main concept of this unit in my own words.</li>
+<li>I can apply the concept to one local or island agritourism example.</li>
+<li>I can distinguish observable practice from promotional claim.</li>
+<li>I can identify one practical improvement to a food or visitor experience.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>What local product in your region has qualities that visitors may not immediately notice?</li>
+<li>What information about that product is likely to be new and useful to a traveller?</li>
+<li>How could you demonstrate the difference through a tasting rather than only through words?</li>
+<li>Write a 150–200 word response applying the unit to one real or hypothetical agritourism or local-food setting.</li>
+</ul>
+<details class="self-study">
+<summary>Additional self-study notes</summary>
+<h4>Locality as a quality signal</h4>
+<p>The haute cuisine lecture challenges the assumption that quality must be associated with rarity or distance. A local ingredient can be distinctive because of its variety, production method, season, landscape or cultural history. For a visitor, something ordinary to residents may be completely new. The role of the operator is to make the difference perceptible. This requires precise communication. Saying 'local product' is only a starting point. A stronger explanation identifies the producer, area, variety or method and connects this information with the sensory experience. The visitor can then understand why the product belongs to that place. The same principle can support destinations that do not have internationally recognised foods. A small island or rural community can focus on ingredients that are meaningful locally even if they are not famous globally. Uniqueness is created through the connection between product, place and experience, not only through market recognition.</p>
+<h4>Multifunctionality and skills</h4>
+<p>Multifunctional farming creates new opportunities but also new competency requirements. Production knowledge does not automatically include hospitality, teaching, marketing or experience design. The lecture explicitly separates the competence of producing a product from the competence of valorising it. A farm that opens to visitors may therefore need skills in communication, food service, accommodation, safety, activity planning and customer care. If it offers cultural activities, historical or anthropological knowledge may be useful. If it offers sport or recreation, additional technical competencies may be necessary. The operator should identify which activities can be delivered internally and which require external specialists. This is a useful planning exercise for students because it shifts attention from ideas to implementation. A creative experience is not enough; the business must have the people, time, permissions and skills to deliver it consistently.</p>
+<h4>Before, during, and after the experience</h4>
+<p>Educational marketing is strongest when it follows the complete visitor journey. Before arrival, the business creates expectations. This can include an explanation of the product, location, season or activity. The information should be accurate because unrealistic expectations can reduce satisfaction. During the experience, the visitor receives direct evidence. The guide can show the farm, explain a production process, invite tasting or participation, and answer questions. This is the most important moment for connecting words with reality. After the visit, the experience can continue through a product, recipe, photograph, short guide or knowledge that can be used at home. The lecture describes this as extending the travel experience. A physical souvenir and an educational souvenir can reinforce each other. The visitor remembers not only what was bought, but what was learned.</p>
+<h4>Usefulness and novelty in practice</h4>
+<p>The usefulness-novelty matrix can be applied before any presentation or tour. List the facts you plan to communicate. For each fact, ask two questions: Is this likely to be new for this audience? Is it useful for understanding or using the product? If the answer is no to both, remove it. If it is useful but obvious, mention it briefly. If it is new but not useful, consider whether it adds cultural interest. Give most attention to information that is both new and useful. Audience knowledge matters. A group of culinary students may need technical details that would overwhelm a general tourist. International visitors may need basic explanations of a local ingredient that domestic visitors already know. Children may benefit from a practical activity rather than terminology. The matrix therefore supports audience adaptation. It also reduces the tendency to communicate every fact the producer knows. Educational quality depends on selection, not volume.</p>
+<h4>Sensory comparison as teaching</h4>
+<p>The lecture's haute cuisine examples show how one ingredient can be presented in different forms to demonstrate its potential. This is a powerful educational method because it turns an abstract explanation into a direct comparison. The same method can be simplified for agritourism. A farm could offer two varieties of the same fruit, two olive oils, two bread preparations or the same ingredient prepared fresh and preserved. The guide asks participants to identify differences before giving the explanation. This activates observation and creates curiosity. The explanation then has a clear purpose because it answers a question the visitor has just experienced. The comparison does not need to be expensive or complex. The key is that the difference relates to a learning objective. A tasting should not become a random collection of samples.</p>
+<h4>Authenticity and trust</h4>
+<p>Educational marketing can lose credibility if the story is stronger than the underlying product or practice. The lecture repeatedly connects good communication with real local production. This means the operator should be able to show or explain the evidence behind claims. Trust also depends on acknowledging limits. If an ingredient is partly sourced from outside the farm, this can be stated clearly. If a tradition has been adapted for visitors, the adaptation can be explained. Transparency can strengthen the educational value because students learn how modern agritourism balances heritage, business and practical constraints. A useful rule is that every key message should answer the question: what can the visitor see, taste, verify or understand that supports this statement?</p>
+</details>
+`,
         video: {
           youtubeId: "xBExtEmr6tY",
           checkpoints: [
@@ -578,64 +643,91 @@ const modules: Module[] = [
       {
         id: "m1-l4",
         title: "1.4 Food choice, limited rationality and cognitive bias",
-        content:
-          "<h3>Learning objectives</h3>" +
-          "<ul>" +
-          "<li>explain limited rationality in food decision-making;</li>" +
-          "<li>define cognitive bias in the context used by the lecture;</li>" +
-          "<li>identify common drivers of food choice discussed in the lecture;</li>" +
-          "<li>analyse how price, taste and context can shape food decisions.</li>" +
-          "</ul>" +
-          "<h3>Food choice as a complex decision</h3>" +
-          "<p>Food choice can involve many variables at once — price, taste, origin, safety, nutrition, " +
-          "environmental impact, ethics, habit and prior experience. People cannot calculate every factor " +
-          "simultaneously, so decisions get simplified.</p>" +
-          "<h3>Limited rationality and mental shortcuts</h3>" +
-          "<p>Drawing on Daniel Kahneman's behavioural decision research, people do not always act as fully " +
-          "rational decision-makers — they rely on mental shortcuts that make decisions faster but can also " +
-          "produce systematic errors (cognitive biases). A consumer may rely on an immediately available " +
-          "signal, such as price, brand or a familiar label, rather than carefully evaluating every " +
-          "characteristic — not because they are unintelligent, but because real decisions are made under " +
-          "limits of time, attention and information.</p>" +
-          "<h3>Drivers of food choice</h3>" +
-          "<table><tr><th>Driver</th><th>Why it can be influential</th></tr>" +
-          "<tr><td>Cost</td><td>Immediate and easy to compare.</td></tr>" +
-          "<tr><td>Taste</td><td>Directly linked to liking and dislike.</td></tr>" +
-          "<tr><td>Geographical origin</td><td>A simple cue about identity or expected quality.</td></tr>" +
-          "<tr><td>Food safety</td><td>Important, but may require trust in systems or labels.</td></tr>" +
-          "<tr><td>Nutrition</td><td>Often requires interpreting information.</td></tr>" +
-          "<tr><td>Environmental / ethical factors</td><td>More abstract, requiring additional knowledge.</td></tr>" +
-          "</table>" +
-          "<div class=\"micro-quiz-slot\" data-micro-quiz-id=\"m1-l4-mq1\"></div>" +
-          "<h3>Framing and responsible use</h3>" +
-          "<p>Information about price, brand, wording or atmosphere creates expectations before tasting, which " +
-          "then influence attention and evaluation. For an agritourism operator this cuts both ways: " +
-          "presentation matters, and it should be used responsibly — to help visitors notice real qualities " +
-          "that might otherwise remain invisible, not to disguise weaknesses or manipulate choice.</p>" +
-          "<h3>Applied learning activity</h3>" +
-          "<p>Take a real or hypothetical menu of at least six items. For each, note the most visible decision " +
-          "cue, then rewrite two descriptions (one emphasising origin, one emphasising taste) without changing " +
-          "the underlying product. (Worksheet 4.)</p>" +
-          "<h3>Key takeaways</h3>" +
-          "<ul>" +
-          "<li>Food decisions are made under limits of attention, memory and information.</li>" +
-          "<li>Mental shortcuts can shape choices.</li>" +
-          "<li>Price, taste, brand, wording and context can influence perception.</li>" +
-          "<li>Sustainable food communication is stronger when complex information is made understandable.</li>" +
-          "<li>Responsible design helps visitors notice real qualities rather than simply increasing " +
-          "persuasion.</li>" +
-          "</ul>" +
-          "<h3>Self-check</h3>" +
-          "<ul>" +
-          "<li>I can explain the main concept of this unit in my own words.</li>" +
-          "<li>I can apply the concept to one local or island agritourism example.</li>" +
-          "<li>I can distinguish observable practice from promotional claim.</li>" +
-          "<li>I can identify one practical improvement to a food or visitor experience.</li>" +
-          "</ul>" +
-          "<h3>Reflection</h3>" +
-          "<p>Which cue do customers in your context use first — price, taste, origin or brand — and which " +
-          "sustainability information is currently too complex for visitors? Write a 150–200 word response " +
-          "applying the unit to one real or hypothetical setting.</p>",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Explain limited rationality in food decision-making.</li>
+<li>Define cognitive bias in the context used by the lecture.</li>
+<li>Identify common drivers of food choice discussed in the lecture.</li>
+<li>Analyse how price, taste and context can shape food decisions.</li>
+</ul>
+<h3>Introduction to unit</h3>
+<p>Food decisions often have to be made quickly and in environments containing large amounts of information. Consumers may need to consider taste, price, health, convenience, origin, familiarity and many other characteristics simultaneously. Because attention, working memory and information-processing capacity are limited, people often rely on simplified decision rules and salient cues rather than analysing every option in detail. This unit introduces the behavioural concepts of limited rationality, mental shortcuts and cognitive bias and applies them to food choice. The teaching material uses these concepts to explain why consumers may simplify decisions when confronted with variables such as price, taste, nutritional value and provenance. The neuroscience of food decision-making also shows that subjective food value can incorporate multiple attributes. For example, Hare et al. (2009) found that value-related activity in the ventromedial prefrontal cortex reflected both taste and health information among participants exercising dietary self-control. Students will apply these ideas to menus, pricing, descriptions and choice architecture while considering the ethical distinction between supporting informed decisions and manipulating consumers.</p>
+<h3>Food choice: a complex decision</h3>
+<p>The third Eco-Gastronomy in Action lecture turns from agritourism services to decision-making. It argues that food choice appears simple but can involve many variables: price, taste, origin, safety, nutrition, environmental impact, ethics, habit and prior experience. People cannot calculate every factor at the same time. Attention, working memory and calculation are limited, so decisions are simplified.</p>
+<h3>Limited rationality and cognitive shortcuts</h3>
+<p>The lecture uses the work associated with Daniel Kahneman and behavioural decision research to introduce the idea that people do not always act as fully rational decision-makers. Instead, people often use mental shortcuts. These shortcuts can be useful because they make decisions faster, but they can also produce systematic errors. The lecture refers to these systematic tendencies as cognitive biases. In a food context, a consumer may rely on an immediately available signal, such as price, brand, packaging or a familiar label, rather than carefully evaluating every characteristic of the product. This does not mean that consumers are unintelligent. It means that real decisions are made under limits of time, attention and information.Im</p>
+<h3>Drivers of food choice</h3>
+<p>The lecture discusses survey findings presented in the course to compare factors that consumers use when deciding what to eat. It highlights cost and taste as immediate factors, followed by other considerations such as origin, food safety, nutrition, environmental impact and ethical beliefs. The teaching point is that some information is processed more easily than other information.</p>
+<table><thead><tr><th>Driver</th><th>Why it can be influential</th></tr></thead><tbody><tr><td>Cost</td><td>Immediate and easy to compare.</td></tr><tr><td>Taste</td><td>Directly linked to liking and dislike.</td></tr><tr><td>Geographical origin</td><td>Can provide a simple cue about identity or expected quality.</td></tr><tr><td>Food safety</td><td>Important but may require trust in systems, labels or prior knowledge.</td></tr><tr><td>Nutrition</td><td>Often requires interpretation of information.</td></tr><tr><td>Environmental and ethical factors</td><td>May be more abstract and require additional knowledge.</td></tr></tbody></table>
+<div class="micro-quiz-slot" data-micro-quiz-id="m1-l4-mq1"></div>
+<h3>Framing and expectations</h3>
+<p>The lecture gives examples in which the same or similar product is evaluated differently depending on the context in which it is presented. These examples are used to demonstrate framing. Information about price, brand, wording or atmosphere can create expectations before tasting. Those expectations can then influence attention and evaluation.</p>
+<p>For an agritourism operator, this has two implications. First, presentation matters. Second, presentation should be used responsibly. The purpose of the educational approach is not to manipulate visitors into accepting poor quality. It is to create a context that helps them notice real qualities that might otherwise remain invisible.</p>
+<h3>Brand and context examples</h3>
+<p>The lecture discusses examples involving branded soft drinks, wine pricing, music and different descriptions of the same food. The common teaching point is that perception is not generated by taste alone. People interpret sensory information through expectations, memory and context. A product can therefore be experienced differently when the surrounding information changes.</p>
+<h3>Implications for sustainable food</h3>
+<p>Immediate rewards such as low price and strong taste can compete with more abstract goals such as sustainability, nutrition or environmental impact. If sustainable choices require more knowledge or effort, the operator may need to make their value easier to understand. Educational marketing, clear labels, demonstrations and tasting activities can reduce the information gap.</p>
+<h3>Ethical application</h3>
+<ul>
+<li>Use context to clarify genuine product qualities, not to disguise weaknesses.</li>
+<li>Explain what a label or origin statement means instead of assuming visitors understand it.</li>
+<li>Reduce unnecessary complexity when communicating safety, sustainability or nutrition.</li>
+<li>Give visitors opportunities to compare products or preparation methods directly.</li>
+<li>Separate evidence-based information from promotional claims.</li>
+</ul>
+<h3>Applied learning activity: identify decision shortcuts in a menu</h3>
+<p>Take a real or hypothetical menu containing at least six items. For each item, note the most visible decision cue: price, familiar name, brand, geographical origin, health wording, sustainability wording, image, placement or another cue. Then ask which cue a visitor is likely to process first and which information requires more effort.</p>
+<p>Choose two items and rewrite their descriptions without changing the underlying product. For one version, emphasise origin. For another, emphasise taste or preparation. Compare how the wording changes the expected experience. This demonstrates framing without changing the food itself.</p>
+<p>Next, identify one item for which sustainability or nutritional information is difficult to understand. Rewrite the information in clearer language without making a stronger claim than the evidence supports. The objective is not to persuade at any cost. It is to reduce the cognitive effort needed to understand the option.</p>
+<p>Conclude by writing a short paragraph explaining which mental shortcut is most likely to influence visitors in this menu and how an agritourism operator could respond responsibly. The exercise should show that choice architecture can support informed decisions while preserving the visitor's freedom to choose.</p>
+<h3>Evidence based and neurosciences link</h3>
+<h4>Food valuation in the brain</h4>
+<p>Food choice can be understood as a valuation process in which different attributes are combined into an overall subjective value. Taste is one attribute, but it is not the only one. Health information, price, familiarity, origin, brand and previous experience can also enter the decision. Neuroimaging research has repeatedly implicated the ventromedial prefrontal cortex in value computations, while other regions contribute information related to attention, memory, reward and cognitive control. For this module, the important point is not to memorise brain regions. The important point is that food value is constructed. A visitor may therefore value the same product differently after receiving new information or after attention is directed towards a different attribute. This is relevant for agritourism because local origin, traditional production and sustainability often require explanation before they can influence choice.</p>
+<h4>Attention as a decision variable</h4>
+<p>Attention changes which information is available during a choice. A classic food-choice study by Hare, Malmaud and Rangel showed that directing participants' attention towards health attributes increased the influence of health information on valuation and was associated with healthier choices. The result does not mean that a short cue will permanently change eating behaviour. It demonstrates that the attributes people attend to can alter the decision process at that moment. An agritourism operator can use this insight educationally. If the objective is to help visitors notice seasonality, the guide can direct attention to what is currently available and why. If the objective is to explain local origin, the menu or tasting card can name the producer or location. If the objective is waste prevention, the activity can make the reuse practice visible rather than leaving it hidden in the kitchen. In each case, the intervention changes attention before it attempts to change behaviour.</p>
+<h4>Expectations, price and experienced pleasantness</h4>
+<p>Expectations can influence sensory evaluation. Plassmann and colleagues used wine tasting to show that price information changed reported pleasantness and activity in a brain region associated with experienced value, even when the underlying wine was experimentally controlled. This is useful for understanding why price, reputation and presentation can affect a visitor before the product is evaluated on sensory grounds alone. The ethical implication is important. A business should not use expectation effects to disguise poor quality. Instead, it can use accurate information to prepare the visitor for genuine features that might otherwise be overlooked. If an unfamiliar local product has a complex production process or a distinctive flavour, explaining that context may help the visitor interpret what is being tasted.</p>
+<h4>A practical bias-audit for food communication</h4>
+<p>Before publishing a menu, tasting card or social-media post, review the communication using four questions. First, which cue is most visually prominent: price, image, origin, health claim, sustainability claim or brand? Second, does that cue correspond to the learning objective? Third, could the wording create an expectation that the actual product cannot meet? Fourth, is any important information hidden because the communication focuses too strongly on one positive frame? This audit helps students use behavioural science without turning it into manipulation. The purpose is to make relevant information easier to notice while preserving accurate choice.</p>
+<h3>Unit completion check</h3>
+<h4>Key takeaways</h4>
+<ul>
+<li>Food decisions are made under limits of attention, memory and information.</li>
+<li>Mental shortcuts can shape choices.</li>
+<li>Price, taste, brand, wording and context can influence perception.</li>
+<li>Sustainable food communication is stronger when complex information is made understandable.</li>
+<li>Responsible design helps visitors notice real qualities rather than simply increasing persuasion.</li>
+</ul>
+<h4>Self-check</h4>
+<ul>
+<li>I can explain the main concept of this unit in my own words.</li>
+<li>I can apply the concept to one local or island agritourism example.</li>
+<li>I can distinguish observable practice from promotional claim.</li>
+<li>I can identify one practical improvement to a food or visitor experience.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>Which cue do customers in your context use first: price, taste, origin, brand or something else?</li>
+<li>Which sustainability information is currently too complex for visitors?</li>
+<li>How could you simplify the information without making it misleading?</li>
+<li>Write a 150–200 word response applying the unit to one real or hypothetical agritourism or local-food setting.</li>
+</ul>
+<details class="self-study">
+<summary>Additional self-study notes</summary>
+<h4>Why food decisions require simplification</h4>
+<p>A supermarket shelf, restaurant menu or tourism tasting may contain many options and many types of information. In theory, a consumer could compare price, ingredients, origin, nutrition, environmental impact, ethics, brand and taste expectations for every option. In practice, this would require too much time and attention. The lecture uses this problem to introduce limited rationality. Simplification can take several forms. A consumer may choose the familiar brand, the cheapest product, the item with the most attractive description, or the product associated with a trusted origin. These shortcuts are not always wrong. They are efficient ways to make a decision. The problem arises when the shortcut does not correspond to the quality or value the consumer actually wants. For agritourism, the implication is that visitors should not be overloaded with competing messages. If the operator wants origin or sustainability to matter, these features must be visible and understandable at the moment of choice.</p>
+<h4>Immediate vs. delayed value</h4>
+<p>The lecture contrasts immediate factors such as taste and cost with more abstract or delayed factors such as long-term nutrition or environmental impact. Immediate consequences are easy to process. A price is visible now. A flavour is experienced now. Environmental effects may be distant, distributed or difficult to calculate. This difference helps explain why information alone may not change behaviour. A sustainable option can be understood intellectually and still lose to a cheaper or more immediately appealing alternative. Behaviour-change design can therefore connect the sustainable choice with immediate value. A local product can be made enjoyable, attractive and easy to choose while its broader meaning is also explained. The lesson is to avoid presenting sustainability only as sacrifice. Agritourism can make sustainable food tangible through flavour, place, story and participation.</p>
+<h4>Framing examples</h4>
+<p>Framing occurs when equivalent information is presented in a different way and produces a different reaction. The lecture gives the example of describing the same composition as '75% light' or '25% fat'. The numerical information is equivalent, but the positive or negative wording changes the emphasis. For students, framing can be identified in menus and promotional material. 'Seasonal vegetables from the farm' highlights origin and season. 'Limited menu' highlights restriction. Both may describe the same operational reality. The choice of wording directs attention. Ethical communication requires that framing remain truthful. Positive wording should not conceal relevant information. The purpose in this module is to understand how presentation changes perception so that communication can be designed clearly and responsibly.</p>
+<h4>Price as information</h4>
+<p>Price is both a cost and a signal. The lecture discusses examples in which people form expectations about quality from a stated price. In tourism, a high price may suggest exclusivity or craftsmanship, while a low price may suggest simplicity or value. These expectations can influence the experience before the product is tried. Operators should therefore think about how price is explained. If a local product costs more because of small-scale production, manual work or seasonality, educational marketing can make those cost drivers visible. Without explanation, the visitor may compare only the final price. This does not mean that every high price is justified. It means that value perception includes context. Transparent explanation helps the visitor judge whether the offer fits their priorities.</p>
+<h4>Brand, reputation and prior knowledge</h4>
+<p>Brand and reputation are shortcuts that reduce uncertainty. A visitor who recognises a famous brand may approach it with strong expectations. A small local producer often has the opposite problem: the visitor has no prior knowledge. Agritourism can compensate by replacing distant brand reputation with direct experience. Meeting the producer, seeing production and tasting the product can create trust quickly. The farm itself becomes part of the brand. This is one reason the lecture emphasises educational experiences: they allow unknown products to communicate their value directly. For remote destinations, this can be particularly important. The product may not have wide distribution or advertising, but the visitor experience can create a strong memory and word-of-mouth effect.</p>
+<h4>Designing choice architecture</h4>
+<p>Choice architecture is the practical arrangement of options and information around a decision. In an agritourism setting, this can include the order of items on a tasting board, the way a menu identifies local products, the visibility of a seasonal option or the sequence in which information is presented. A responsible design makes desirable information easier to notice without removing choice. For example, a menu can clearly mark which dish uses farm-produced ingredients and explain the seasonal reason for availability. A tasting can start with the most local product and then compare it with another style. A shop can place educational cards next to products. The objective is not to force a decision. It is to reduce the effort needed to understand the option the business wants to explain.</p>
+</details>
+`,
         video: {
           youtubeId: "5vL3Ef8jjZE",
           checkpoints: [
@@ -695,63 +787,93 @@ const modules: Module[] = [
       {
         id: "m1-l5",
         title: "1.5 Sensory experience, reward, expectations and food labels",
-        content:
-          "<h3>Learning objectives</h3>" +
-          "<ul>" +
-          "<li>describe the role of reward and sensory cues in the lecture's model of food choice;</li>" +
-          "<li>explain how expectations can alter food evaluation;</li>" +
-          "<li>identify ways labels, words, images and atmosphere can direct attention;</li>" +
-          "<li>design a sensory activity that supports learning rather than distraction.</li>" +
-          "</ul>" +
-          "<h3>Sensory experience and the reward system</h3>" +
-          "<p>Eating is fundamentally multisensory — taste, smell, texture, appearance, expectation and " +
-          "context all contribute to how food is experienced. Sustainable or traditional foods do not " +
-          "automatically become attractive simply because they are local or healthy; visitors may need an " +
-          "experience that helps them discover flavour, preparation methods and meaning.</p>" +
-          "<h3>Expectations before tasting</h3>" +
-          "<p>Expectations are created by price information, brand, descriptions, prior reputation, visual " +
-          "presentation and the surrounding environment — the same sensory stimulus can be judged differently " +
-          "once expectations change. For educational design, this means the introduction to a tasting is part " +
-          "of the tasting.</p>" +
-          "<h3>Music, atmosphere and attention</h3>" +
-          "<p>Atmosphere can support an experience, but strong or distracting stimuli can pull attention away " +
-          "from the food itself. If the educational objective is careful tasting, the visitor needs enough " +
-          "attentional space to notice aroma, texture, flavour and differences between samples.</p>" +
-          "<div class=\"micro-quiz-slot\" data-micro-quiz-id=\"m1-l5-mq1\"></div>" +
-          "<h3>Labels and learned meaning</h3>" +
-          "<p>Nutritional, organic and fair-trade labels are signals that can shape choices — but a label is " +
-          "not automatically meaningful. Its effect depends on whether the consumer recognises it and " +
-          "understands the value it represents, which is why labels need to be connected with education, not " +
-          "just displayed.</p>" +
-          "<table><tr><th>Cue</th><th>Possible benefit</th><th>Risk if poorly used</th></tr>" +
-          "<tr><td>Menu wording</td><td>Directs attention to sensory or local qualities.</td><td>Vague or exaggerated claims.</td></tr>" +
-          "<tr><td>Images</td><td>Creates expectation and recognition.</td><td>Image does not match the real product.</td></tr>" +
-          "<tr><td>Music / atmosphere</td><td>Supports place identity and mood.</td><td>Distracts from the tasting.</td></tr>" +
-          "<tr><td>Labels / logos</td><td>Condenses information into a visible cue.</td><td>Visitors do not understand what it means.</td></tr>" +
-          "</table>" +
-          "<h3>Applied learning activity</h3>" +
-          "<p>Select one local product offered in two versions (two varieties, production methods, or ageing " +
-          "stages). Let participants observe first, then add a short explanation, then taste again and discuss " +
-          "what changed. (Worksheet 5.)</p>" +
-          "<h3>Key takeaways</h3>" +
-          "<ul>" +
-          "<li>Food perception combines sensory input with expectation and context.</li>" +
-          "<li>Atmosphere can support learning but can also distract attention.</li>" +
-          "<li>Words, images and labels shape expectations before tasting.</li>" +
-          "<li>Labels work best when consumers understand what they represent.</li>" +
-          "<li>A sensory activity should help visitors notice genuine differences.</li>" +
-          "</ul>" +
-          "<h3>Self-check</h3>" +
-          "<ul>" +
-          "<li>I can explain the main concept of this unit in my own words.</li>" +
-          "<li>I can apply the concept to one local or island agritourism example.</li>" +
-          "<li>I can distinguish observable practice from promotional claim.</li>" +
-          "<li>I can identify one practical improvement to a food or visitor experience.</li>" +
-          "</ul>" +
-          "<h3>Reflection</h3>" +
-          "<p>What sensory quality of a local product is difficult to communicate in text alone, and which " +
-          "label or certification used in your region needs more explanation for visitors? Write a 150–200 " +
-          "word response applying the unit to one real or hypothetical setting.</p>",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Describe the role of reward and sensory cues in the lecture's model of food choice.</li>
+<li>Explain how expectations can alter food evaluation.</li>
+<li>Identify ways labels, words, images and atmosphere can direct attention.</li>
+<li>Design a sensory activity that supports learning rather than distraction.</li>
+</ul>
+<h3>Introduction to unit</h3>
+<p>Eating is fundamentally multisensory. Flavour perception results from the integration of sensory information rather than from taste alone, with smell, vision, somatosensory information and other cues contributing to the overall experience of food (Spence, 2015). Food evaluation is also influenced by information that appears before consumption. Brands, prices, labels, packaging and other external signals can modify subjective food valuation and engage brain systems involved in value and reward processing (Motoki &amp; Suzuki, 2020). One particularly relevant example comes from Plassmann et al. (2008), who found that presenting wine with a higher stated price increased reported pleasantness and activity in the medial orbitofrontal cortex even though the price information had been experimentally manipulated. This unit therefore examines how sensation, reward, expectation, memory and contextual information interact during food experiences. Students will apply these principles to food tastings, restaurant menus, sustainability labels and agritourism experiences, while avoiding overly simplistic claims that a single brain region determines food choice.</p>
+<h3>Sensory experience and the reward system</h3>
+<p>The lecture introduces the reward circuit as a way to discuss why some foods and food-related cues attract attention and motivate behaviour. It connects eating with pleasure and with neural processes involved in preference and motivation. The teaching purpose is practical: agritourism operators need to understand that food is experienced through more than abstract information. Taste, smell, texture, appearance, expectation and context all contribute.</p>
+<h3>Immediate sensory cues</h3>
+<p>The lecture contrasts highly palatable, energy-dense foods with less immediately rewarding foods such as bitter herbs. The key point is that sustainable or traditional foods do not automatically become attractive simply because they are local or healthy. Visitors may need an experience that helps them discover flavour, preparation methods and meaning.</p>
+<h3>Expectations before tasting</h3>
+<p>Expectations can be created by price information, brand, descriptions, prior reputation, visual presentation and the surrounding environment. The lecture uses wine examples to show that the same sensory stimulus may be judged differently when expectations change. For educational design, this means that the introduction to a tasting is part of the tasting.</p>
+<h3>Music, atmosphere and attention</h3>
+<p>The lecture discusses background music as a contextual cue. It also warns that strong or distracting stimuli can pull attention away from the food itself. This creates a practical design principle: atmosphere can support the experience, but it should not dominate it. If the educational objective is careful tasting, the visitor needs enough attentional space to notice aroma, texture, flavour and differences between samples.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m1-l5-mq1"></div>
+<h3>Words and images as food cues</h3>
+<p>Food-related words and images can generate anticipatory reactions before the food is consumed. In agritourism, this matters because visitors encounter words and images in menus, signs, websites, social media and packaging. Descriptions should therefore be chosen deliberately. They can direct attention to origin, preparation, texture, seasonality or a sensory feature that the visitor can then test personally.</p>
+<h3>Labels and learned meaning</h3>
+<p>The lecture discusses nutritional labels, organic labels and fair-trade labels as examples of signals that can shape choices. A label is not automatically meaningful. Its effect depends partly on whether the consumer recognises it and understands the value it represents. This is why the lecture connects labels with education. A logo can summarise information, but prior learning may be needed for the logo to function as an informative cue.</p>
+<table><thead><tr><th>Cue</th><th>Possible benefit</th><th>Risk if poorly used</th></tr></thead><tbody><tr><td>Menu wording</td><td>Directs attention to sensory or local qualities.</td><td>Vague or exaggerated claims.</td></tr><tr><td>Images</td><td>Creates expectation and recognition.</td><td>Image does not match the real product.</td></tr><tr><td>Music/atmosphere</td><td>Supports place identity and mood.</td><td>Distracts from the tasting.</td></tr><tr><td>Labels/logos</td><td>Condenses information into a visible cue.</td><td>Visitors do not understand what the label means.</td></tr></tbody></table>
+<h3>Designing a sensory learning activity</h3>
+<ul>
+<li>Select one learning objective, for example distinguishing two local varieties or preparation methods.</li>
+<li>Present the samples in a simple sequence.</li>
+<li>Ask participants to observe colour, aroma, texture and flavour before giving a long explanation.</li>
+<li>Provide short, relevant information after the first observation.</li>
+<li>Repeat the tasting or comparison and ask what changed in the participant's attention.</li>
+<li>Conclude by connecting the sensory difference to production, origin, seasonality or use.</li>
+</ul>
+<h3>Sensory education in agritourism</h3>
+<p>Agritourism has an advantage because the sensory experience can be linked directly to a place of production. A visitor can see a crop, meet a producer, smell or taste a product, and then hear the explanation. This sequence combines perception with context. The lecture treats this as a route to stronger learning and memory than information delivered in isolation.</p>
+<h3>Applied learning activity: design a controlled sensory comparison</h3>
+<p>Select one local product that can be offered in two versions, for example two varieties, two production methods, two stages of ageing or two preparations. Define one difference you want participants to notice. Keep the rest of the activity as similar as possible so that the comparison remains meaningful.</p>
+<p>Prepare the first tasting without a long explanation. Ask participants to record appearance, aroma, texture and taste in a few words. Then provide a short explanation about origin, production or preparation. Repeat the tasting or discussion and ask what participants notice after receiving the information.</p>
+<p>Control the environment as far as practical. Keep music moderate, avoid unnecessary visual distractions, and use the same serving conditions when possible. If the activity includes a label or logo, explain what it represents before asking participants to interpret it.</p>
+<p>At the end, discuss whether the explanation changed attention, expectation or preference. The purpose is not to prove that one product is objectively better. It is to demonstrate how sensory experience and contextual information interact. The final worksheet should distinguish first impression, information provided, second observation and learning point.</p>
+<h3>Neuroscience link to the unit</h3>
+<h4>Homeostatic and hedonic influences on eating</h4>
+<p>Food intake is regulated by more than conscious preference. Contemporary reviews describe an interaction between homeostatic processes, which respond to energy status and signals from the body, and hedonic processes, which involve reward and pleasure. Sensory information such as sight, smell, taste and texture contributes to food-related responses in the central nervous system. This is why a neuroscience-of-food module needs to consider both physiology and the experience surrounding the food. For agritourism, this does not mean that operators should make medical claims about individual visitors. It means that sensory design matters. A local product can be introduced through appearance, aroma, texture and taste, and the operator can create conditions that help the visitor pay attention to those qualities. A well-designed tasting is therefore both a hospitality activity and a learning environment.</p>
+<h4>Labels as learned signals</h4>
+<p>A label can influence valuation only if the visitor understands or interprets the signal. Research on organic and Fair Trade labels shows that certification cues can alter willingness to pay, valuation and reported taste experience under experimental conditions. The effect is not simply the visual logo. The logo carries learned meaning about production, ethics or quality. This is highly relevant to agritourism because visitors may encounter local certifications, geographical indications or sustainability marks that are unfamiliar to them. The operator should not assume that the symbol communicates automatically. A short explanation can transform the label from decoration into information. The explanation should state what the label covers and avoid implying benefits that the certification does not establish.</p>
+<h4>Traffic-light labels and cognitive simplicity</h4>
+<p>Simplified nutrition labels are designed to reduce the cognitive effort required to interpret nutritional information. Experimental work using traffic-light labels has shown changes in food choice together with activity in frontal brain regions associated with control and evaluation. The wider lesson for this module is that presentation format changes how easy information is to process. This principle can be used beyond nutrition labels. A complex explanation of local sourcing can be replaced by a simple map. A long paragraph about seasonality can be summarised as a seasonal calendar. A complicated production chain can be converted into four visual steps. Visual simplification is useful when it makes accurate information easier to understand, not when it removes important qualifications.</p>
+<h4>Designing sensory information for the visitor</h4>
+<p>A strong tasting can use a sequence of cues rather than presenting everything at once. Begin with direct observation. Let the visitor look, smell or taste before giving detailed information. Then add one contextual cue, such as origin, production method or ageing. Invite the visitor to observe again. Finally, connect the sensory difference with the broader story of the product. This sequence makes expectation visible as part of the learning process. It also helps visitors distinguish what they perceived personally from what they learned from the guide. The activity is especially useful in a module about neuroscience because it demonstrates that perception is active and context-dependent.</p>
+<h3>Unit completion check</h3>
+<h4>Key takeaways</h4>
+<ul>
+<li>Food perception combines sensory input with expectation and context.</li>
+<li>Atmosphere can support learning but can also distract attention.</li>
+<li>Words, images and labels shape expectations before tasting.</li>
+<li>Labels work best when consumers understand what they represent.</li>
+<li>A sensory activity should help visitors notice genuine differences.</li>
+</ul>
+<h4>Self-check</h4>
+<ul>
+<li>I can explain the main concept of this unit in my own words.</li>
+<li>I can apply the concept to one local or island agritourism example.</li>
+<li>I can distinguish observable practice from promotional claim.</li>
+<li>I can identify one practical improvement to a food or visitor experience.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>What sensory quality of a local product is difficult to communicate in text alone?</li>
+<li>Which contextual cue in your current visitor experience may be distracting from the food?</li>
+<li>Which label or certification used in your region needs more explanation for visitors?</li>
+<li>Write a 150–200 word response applying the unit to one real or hypothetical agritourism or local-food setting.</li>
+</ul>
+<details class="self-study">
+<summary>Additional self-study notes</summary>
+<h4>The sensory sequence</h4>
+<p>A useful tasting sequence separates perception from explanation. First, participants observe the product without a long introduction. They can note appearance, smell, texture and taste. Second, the guide provides relevant information about origin or production. Third, participants taste or reflect again. This sequence allows them to notice how information changes attention. The method mirrors the lecture's interest in expectation and context. It also makes the activity educational because participants become aware of their own perception. Instead of being told what they should taste, they compare their first impression with the guided interpretation. The guide should avoid suggesting too many expected flavours before the first tasting, because this can narrow attention. A small number of prompts is usually enough.</p>
+<h4>Reward and learning</h4>
+<p>The lecture uses reward-system language to explain why some foods or cues are motivating. In practical teaching, the key point is that learning is easier when the experience is engaging. A sustainable product that is presented as a moral obligation may be less attractive than the same product offered through a pleasurable tasting, story or activity. Agritourism can combine immediate enjoyment with wider learning. A visitor tastes a well-prepared local ingredient and then learns how it is produced. The positive sensory experience gives the information a concrete reference point. This does not prove that the visitor will change long-term behaviour, but it creates a stronger learning condition than abstract explanation alone. Operators should therefore design for both enjoyment and understanding rather than treating them as opposites.</p>
+<h4>Atmosphere as a supporting cue</h4>
+<p>Sound, lighting, visual presentation and social setting can create a frame for food. The lecture discusses music as an example and also warns that excessive stimulation can distract attention. This creates a balance problem for experience design. A farm tasting may benefit from a quiet environment where natural sounds and the production setting already provide atmosphere. A cultural dinner may use music to reinforce place identity. In either case, the atmosphere should support the learning objective. If the goal is to compare subtle flavours, loud music or constant commentary may reduce concentration. A simple evaluation question is: does this element help the visitor notice the food or does it compete with it?</p>
+<h4>Labels as compressed information</h4>
+<p>A label can summarise a large amount of information in a small visual cue. Organic, fair-trade or geographical labels may signal production standards, origin or ethical principles. The lecture points out, however, that consumers need to understand the meaning behind the symbol. Agritourism offers a good environment for label education because the operator can connect the logo with a real practice. Instead of only showing a certification mark, the guide can explain what part of production it refers to and what it does not guarantee. This makes the label less abstract. Students should also distinguish official certification from informal marketing symbols. A self-created 'green' icon may look persuasive but may not communicate a defined standard. Clear source identification is therefore part of responsible education.</p>
+<h4>Words and menu descriptions</h4>
+<p>Menu descriptions can focus attention on origin, sensory qualities or preparation. The lecture notes that words themselves can trigger food-related responses. In practice, this means that descriptions should be chosen with purpose. A description such as 'farm tomato salad' is functional but limited. A more informative version might identify a local variety, season or preparation if these details are accurate and relevant. The wording should remain concise because a menu is not a textbook. Additional information can be offered through a short card, conversation or QR-linked resource if appropriate. The best description creates an expectation that the actual dish can meet. Overstated language damages trust.</p>
+<h4>Sensory accessibility</h4>
+<p>Not every visitor has the same sensory abilities, dietary needs or prior experience. A well-designed activity should therefore offer multiple ways to participate. A person who cannot consume a sample may still observe production, smell ingredients if appropriate, read information or participate in a discussion. Allergies and dietary restrictions should be handled clearly. This consideration is consistent with the module's wider emphasis on education. The objective is understanding, not forcing consumption. Alternative formats also make the activity more inclusive for children, older visitors or people with different levels of food knowledge. Planning for accessibility should be part of the activity design rather than an afterthought.</p>
+</details>
+`,
         video: {
           youtubeId: "5vL3Ef8jjZE",
           checkpoints: [
@@ -811,45 +933,101 @@ const modules: Module[] = [
       {
         id: "m1-l6",
         title: "1.6 Behaviour change, practical design and proficiency test",
-        content:
-          "<h3>From knowledge to action</h3>" +
-          "<p>Sustainable food behaviour is not produced by information alone — people choose under limits of " +
-          "attention, habit, expectations and immediate reward. Behaviour-change design in this module means " +
-          "creating conditions in which the sustainable option is <strong>understandable, visible, meaningful " +
-          "and easy to experience</strong>.</p>" +
-          "<h3>Five design principles</h3>" +
-          "<ul>" +
-          "<li><strong>Make the local option visible</strong> — show where food comes from, who produces it " +
-          "and how it is prepared.</li>" +
-          "<li><strong>Make learning experiential</strong> — use tasting, harvesting, cooking, observation or " +
-          "comparison rather than explanation alone.</li>" +
-          "<li><strong>Use useful and novel information</strong> — prioritise what the visitor can apply or " +
-          "remember.</li>" +
-          "<li><strong>Connect immediate experience with wider meaning</strong> — link taste and enjoyment " +
-          "with origin, sustainability, community or seasonality.</li>" +
-          "<li><strong>Extend learning beyond the visit</strong> — provide a takeaway, recipe, product, " +
-          "checklist or practical technique.</li>" +
-          "</ul>" +
-          "<h3>Behaviour change without manipulation</h3>" +
-          "<p>A responsible intervention follows four rules: the information is accurate; the visitor retains " +
-          "choice; the intended benefit is clear; and the intervention can be explained openly. Placing a " +
-          "local seasonal dish more visibly on a menu is an educational nudge if the menu states clearly what " +
-          "the dish is and why it is seasonal — presenting an imported product as local would be deceptive " +
-          "regardless of how effective the framing is.</p>" +
-          "<h3>Applied learning activity: behaviour-change mini project</h3>" +
-          "<p>Design a 30-minute educational food experience for a farm or agritourism site using one local " +
-          "ingredient and one sustainable behaviour as the focus — target visitor, learning objective, " +
-          "activity sequence, three key messages, one behaviour-change prompt, one take-home element, and one " +
-          "immediate evaluation question such as \"What was new?\" (Worksheet 6.)</p>" +
-          "<h3>Module summary</h3>" +
-          "<p>Across the module: the brain's reward circuit and limited rationality shape food choices by " +
-          "default (Units 1 and 4); food behaviour is embedded in social systems, not just individual diet " +
-          "(Unit 2); local ingredients can carry high-quality distinction through educational marketing (Unit " +
-          "3); sensory perception is actively constructed by expectation, atmosphere and labels (Unit 5); and " +
-          "all of this can be translated into concrete, responsible behaviour-change design for agritourism " +
-          "visitors (Unit 6). The six real case studies below (a cheese maker, a bread-reuse workshop, Roseto, " +
-          "a territory-led restaurant, a wild-fermentation brewer and a chef) show the same ideas in " +
-          "practice.</p>",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Translate the module concepts into practical behaviour-change activities.</li>
+<li>Use education, context and visitor participation to support informed choices.</li>
+<li>Create a simple behaviour-change intervention for an agritourism setting.</li>
+<li>Evaluate whether an activity is understandable, practical and linked to local food.</li>
+</ul>
+<h3>Introduction to unit</h3>
+<p>Understanding food choice becomes most useful when scientific knowledge can be translated into practical learning experiences. Food behaviour is influenced by a combination of sensory properties, subjective value, attention, social context and learned expectations rather than by information alone (Motoki &amp; Suzuki, 2020; Spence, 2015). This final unit integrates the concepts developed throughout the module and applies them to the design of sustainable food and agritourism experiences. Students will explore how guided tastings, farm-to-fork activities, transparent labels, product comparison, storytelling and direct sensory learning can direct attention towards aspects of food that visitors may otherwise overlook. The objective is to create conditions in which visitors can understand products more clearly, experience them directly and make more informed choices.</p>
+<h3>From knowledge to action</h3>
+<p>The previous units show that sustainable food behaviour is not produced by information alone. People make choices under limits of attention, habit, expectations and immediate reward. The lectures therefore point towards practical activities that combine information with experience. Behaviour-change design in this module means creating conditions in which the sustainable option is understandable, visible, meaningful and easy to experience.</p>
+<h3>Behaviour-change exercise: redesign a tasting</h3>
+<p>Start with a normal tasting and identify what the visitor currently does. Then add one educational element at a time. The purpose is not to overload the experience. The aim is to help the visitor notice a difference and connect it with a sustainable or local-food principle.</p>
+<ul>
+<li>Baseline: describe the current tasting in one paragraph.</li>
+<li>Target behaviour: define one realistic action, such as choosing a local seasonal product or reducing waste.</li>
+<li>Barrier: identify what makes the desired behaviour difficult, for example lack of knowledge, price expectations, unfamiliar taste or low visibility.</li>
+<li>Intervention: add one practical element, such as a comparison tasting, short story, label explanation, recipe or farm demonstration.</li>
+<li>Immediate feedback: ask what the visitor noticed or learned.</li>
+<li>Transfer: give one action that can be repeated after the visit.</li>
+</ul>
+<h3>Behaviour change without overloading the visitor</h3>
+<p>Because attention is limited, adding more information is not always better. A strong activity selects a small number of messages. The lecture's usefulness and novelty matrix can be applied here: remove information that is neither useful nor new; reduce information that is useful but already obvious; and focus on information that helps the visitor understand something distinctive.</p>
+<h3>Five designs principles</h3>
+<table><thead><tr><th>Principle</th><th>Application</th></tr></thead><tbody><tr><td>Make the local option visible</td><td>Show where the food comes from, who produces it and how it is prepared.</td></tr><tr><td>Make learning experiential</td><td>Use tasting, harvesting, cooking, observation or comparison rather than explanation alone.</td></tr><tr><td>Use useful and novel information</td><td>Prioritise information that the visitor can apply or remember.</td></tr><tr><td>Connect immediate experience with wider meaning</td><td>Link taste and enjoyment with origin, sustainability, community or seasonality.</td></tr><tr><td>Extend learning beyond the visit</td><td>Provide a takeaway, recipe, product, checklist or practical technique.</td></tr></tbody></table>
+<h3>Designing for remote and island contexts</h3>
+<p>Remote and island destinations may face limits in transport, supply, seasonality and infrastructure. These constraints can also strengthen the case for local production and local value chains. A behaviour-change activity should therefore be realistic for the territory. It can focus on seasonal ingredients, local fisheries, traditional preservation, waste reduction, community knowledge or direct producer-consumer relationships.</p>
+<h4>Evaluation checklist</h4>
+<ul>
+<li>Is the activity clearly linked to the assigned food or agritourism topic?</li>
+<li>Can a visitor understand the main message without specialist knowledge?</li>
+<li>Is the local product, practice or community connection visible?</li>
+<li>Does the activity involve observation, comparison or participation?</li>
+<li>Is the sustainability message specific rather than vague?</li>
+<li>Is the amount of information manageable?</li>
+<li>Can the visitor repeat or use something after the experience?</li>
+<li>Are claims and sources identified where needed?</li>
+</ul>
+<h3>Mini project activity</h3>
+<p>Design a 30-minute educational food experience for a farm, community tourism business or agritourism site. Use one local ingredient and one sustainable behaviour as the focus. Your plan should include: target visitor, learning objective, sensory or practical activity, three key messages, one behaviour-change prompt, and one take-home element.</p>
+<p>Suggested structure:</p>
+<ul>
+<li>Title of the experience</li>
+<li>Local ingredient or product</li>
+<li>Target group</li>
+<li>Learning objective</li>
+<li>Activity sequence</li>
+<li>Key messages</li>
+<li>Behaviour-change target</li>
+<li>How the visitor participates</li>
+<li>Take-home element</li>
+<li>How you will know whether the activity worked</li>
+</ul>
+<h3>Applied learning activity: create and test a small behaviour-change intervention</h3>
+<p>Choose one specific behaviour that a short agritourism activity could realistically influence. Examples include trying a local seasonal ingredient, recognising a local label, reusing one food item, selecting a farm-produced option or repeating a preparation method at home. Write the target as an observable action.</p>
+<p>Identify the main barrier. It may be lack of knowledge, unfamiliar taste, price expectations, low visibility, habit or complexity. Match the intervention to the barrier. If the barrier is unfamiliarity, use tasting. If the barrier is low visibility, redesign presentation. If the barrier is lack of knowledge, provide a short explanation or demonstration.</p>
+<p>Build a five-step activity: attention, experience, explanation, reflection and transfer. Keep the number of key messages to three or fewer. Decide how the visitor will participate and what they can take home. Then define one immediate evaluation question, such as 'What was new?' or 'Which action could you repeat after the visit?'</p>
+<p>Finally, review the intervention against the module principles. Is it local? Is it understandable? Is the sustainability message specific? Does the activity avoid information overload? Does it respect the visitor's choice? The final plan should be practical enough that a farm or tourism operator could test it on a small scale.</p>
+<h3>Neuroscience link</h3>
+<h4>From attention to action</h4>
+<p>A behaviour-change intervention can begin by asking which attribute currently dominates the visitor's attention. If the visitor chooses only by price, local origin may be invisible. If the visitor focuses only on familiarity, a traditional product may be rejected before tasting. If sustainability information is long and technical, the visitor may ignore it because the cognitive effort is too high. The first design task is therefore not “How do we persuade the visitor?” but “What information needs to become easier to notice and understand?” Attention cues can be simple: a local-origin marker on a menu, a seasonal calendar, a comparison tasting, a photograph of the producer, or a short explanation before the activity. Research in food decision-making shows that directing attention towards health attributes can change the weighting of those attributes during choice. In an agritourism context, the same general principle can be used to direct attention towards local production, seasonality or waste prevention without removing the visitor's freedom to choose.</p>
+<h4>Make sustainable value immediate</h4>
+<p>Sustainability is often communicated through delayed or abstract consequences, while taste and price are experienced immediately. A practical intervention can reduce this gap by making sustainable value part of the immediate experience. A visitor can taste a seasonal product, meet the producer, observe a reuse technique or compare two preparation methods. The sustainable message then has a sensory and social reference point. This is particularly useful in remote and island contexts. Local sourcing may be connected with resilience, transport constraints or cultural continuity, but these ideas can remain abstract if they are explained only through text. A practical activity makes the concept visible. The visitor sees the ingredient, the local process and the people involved.</p>
+<h4>Behaviour change without manipulation</h4>
+<p>Behavioural science can be used responsibly or irresponsibly. In this module, the objective is educational. The intervention should improve understanding and make relevant options visible, not conceal information or exploit cognitive biases. A responsible design follows four rules: the information is accurate; the visitor retains choice; the intended benefit is clear; and the intervention can be explained openly. For example, placing a local seasonal dish more visibly on a menu can be an educational nudge if the menu clearly states what the dish is and why it is seasonal. Presenting an imported product as local would be deceptive regardless of how effective the framing might be. The distinction is essential for agritourism because trust and authenticity are part of the value of the experience.</p>
+<h4>Evaluation: what can realistically be measured?</h4>
+<p>A short tourism activity can measure immediate outcomes more credibly than long-term dietary change. Useful immediate outcomes include recall of a key message, recognition of a local product, ability to explain a label, willingness to try a seasonal item, or successful completion of a waste-reduction technique. These outcomes can be assessed with one or two questions, a short observation or a simple before-and-after comparison. Long-term claims require stronger evidence. A visitor saying that they intend to buy more local food is not the same as demonstrating a lasting change in diet. The module should therefore teach students to match the strength of the conclusion to the measurement. This protects the credibility of both the educational activity and the business.</p>
+<h4>Mini intervention template</h4>
+<p>Step 1: define one observable target behaviour. Step 2: identify the main barrier. Step 3: choose one attention cue or practical experience. Step 4: deliver no more than three key messages. Step 5: give the visitor a chance to act during the experience. Step 6: provide one transferable takeaway. Step 7: measure one immediate learning or behaviour outcome.</p>
+<p>Example: target behaviour: recognise and choose a seasonal local vegetable. Barrier: the visitor does not know what is currently in season. Intervention: show a seasonal calendar, visit the garden, taste one preparation and explain why the menu changes. Takeaway: a one-page seasonal guide. Evaluation: ask the visitor to identify which of three vegetables is currently in season. The intervention is small, transparent and directly connected with the agritourism setting.</p>
+<h3>Unit completion check</h3>
+<h4>Key takeaways</h4>
+<ul>
+<li>Behaviour change is more likely when information is connected to experience.</li>
+<li>Keep messages specific and manageable.</li>
+<li>Use local products and real practices as the centre of the activity.</li>
+<li>Design for transfer: visitors should leave with something they can remember or repeat.</li>
+<li>Evaluation should check both learning and practical relevance.</li>
+</ul>
+<h4>Self check</h4>
+<ul>
+<li>I can explain the main concept of this unit in my own words.</li>
+<li>I can apply the concept to one local or island agritourism example.</li>
+<li>I can distinguish observable practice from promotional claim.</li>
+<li>I can identify one practical improvement to a food or visitor experience.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>What is one sustainable food behaviour that an agritourism experience can realistically influence?</li>
+<li>What is the main barrier to that behaviour in your context?</li>
+<li>What experience could make the desired behaviour easier to understand or remember?</li>
+<li>Write a 150–200 word response applying the unit to one real or hypothetical agritourism or local-food setting</li>
+</ul>
+<h3>Module summary</h3><p>Across the module: the brain's reward circuit and limited rationality shape food choices by default (Units 1 and 4); food behaviour is embedded in social systems, not just individual diet (Unit 2); local ingredients can carry high-quality distinction through educational marketing (Unit 3); sensory perception is actively constructed by expectation, atmosphere and labels (Unit 5); and all of this can be translated into concrete, responsible behaviour-change design for agritourism visitors (Unit 6). The six real case studies below (a cheese maker, a bread-reuse workshop, Roseto, a territory-led restaurant, a wild-fermentation brewer and a chef) show the same ideas in practice.</p>
+`,
         quiz: {
           questions: [
             {
@@ -1033,104 +1211,115 @@ const modules: Module[] = [
         id: "m1-mat8",
         type: "case-study",
         title: "Caciocavallo and transhumance — Luca Pallotta (Alto Molise)",
-        note: "Real interview — D3.2 Module 1 Case Studies — https://www.youtube.com/watch?v=YUVjLOUFzkM",
-        body:
-          "<p>Luca Pallotta presents Azienda Agricola Pallotta and Caseificio Pallotta, a farm and dairy in a " +
-          "high-altitude area of the central Apennines. The animals are Brown-breed cattle that graze, and the " +
-          "farm produces its own cereals and forage. The interview connects Caciocavallo with transhumance — " +
-          "the seasonal movement of livestock recognised by UNESCO as living cultural heritage — and with how " +
-          "the cheese was traditionally transported and hung for ageing. Among the products presented is " +
-          "\"Macchione\", a handmade 20 kg Caciocavallo aged 15 months, alongside Morbidone and Stracciata. The " +
-          "visitor receives more than a cheese sample: the product is connected with animals, grazing, " +
-          "farm-produced feed, place, ageing and a story about local tradition.</p>" +
-          "<p><strong>Student task:</strong> map the product story from farm inputs to the final cheese; " +
-          "design a comparison tasting using two of the products mentioned; identify which historical or " +
-          "technical claims in the interview would need independent verification before being presented as " +
-          "general fact.</p>",
+        url: "https://www.youtube.com/watch?v=YUVjLOUFzkM",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=YUVjLOUFzkM" target="_blank" rel="noopener">The story of Caciocavallo with Luca Pallotta</a></p>
+<p><strong>Case:</strong> Luca Pallotta presents Azienda Agricola Pallotta and Caseificio Pallotta in Alto Molise. The interview describes an agricultural and dairy business located in a high-altitude area of the central Apennines. Pallotta explains that the animals are Brown breed cattle, that they graze, and that cereals and forage used by the farm are produced by the business itself. The interview then connects the cheese with territorial history. Caciocavallo is described in relation to transhumance and to the way the cheese was transported and hung for ageing. The producer also presents several products, including a large Caciocavallo called Macchione, described as a handmade 20-kilogram cheese aged for 15 months, as well as Morbidone and Stracciata. The visitor does not receive only a cheese sample. The product is connected with animals, grazing, farm-produced feed, place, production practice, ageing and a story about local tradition. These elements can become part of an educational tasting or agritourism experience. The case also provides a useful exercise in responsible communication. Historical explanations, production claims and product characteristics should be presented accurately and verified from appropriate sources when they are used in final educational materials.</p>
+<h4>Student task</h4>
+<ul>
+<li>Map the product story from farm inputs to the final cheese using the information given in the interview.</li>
+<li>Which elements of the case create a connection between Caciocavallo and Alto Molise?</li>
+<li>Design a comparison tasting using two of the products mentioned in the interview. What should visitors observe before receiving the explanation?</li>
+<li>Explain how production information could change expectations about the product before tasting.</li>
+<li>Identify which historical or technical claims in the interview should be checked against an external source before publication.</li>
+</ul>
+<h4>Going further</h4>
+<p>A territorial food product is not defined only by geographical location. Its identity can emerge from the interaction of raw materials, farming practices, processing techniques, local knowledge and the way the product is narrated to visitors. Research on traditional Caciocavallo cheeses produced in southern Italy shows substantial diversity in manufacturing methods. Milk and rennet type, curd acidification and stretching, salting, ripening and smoking can all contribute to differences in the final product (Uzun et al., 2020). This makes production itself a useful part of an educational tasting. The link with transhumance should be presented with similar care. UNESCO recognises transhumance as living cultural heritage involving the seasonal movement of livestock together with knowledge, social practices and traditions transmitted across generations (UNESCO, 2023). That provides a reliable cultural framework, but it does not independently prove every specific historical explanation offered for the name, transport or origin of Caciocavallo. A good educational resource therefore separates documented heritage from producer-reported oral history. For practical analysis, students can classify product information into three groups: directly observable information, such as texture, shape, ageing time stated on the label or production site; producer-reported information, such as family history or remembered practices; and externally verifiable information, such as protected status, nutritional claims or historical origin. This distinction helps preserve the value of storytelling without presenting uncertain claims as established facts.</p>`,
       },
       {
         id: "m1-mat9",
         type: "case-study",
         title: "Pancotto: traditional bread reuse — chef Domenico Cilenti",
-        note: "Real workshop — D3.2 Module 1 Case Studies — https://www.youtube.com/watch?v=V61yP1lzzjI",
-        body:
-          "<p>Pancotto and related bread-based preparations are traditional ways of using bread that was no " +
-          "longer fresh — rather than discarding it, communities used it in pancotto, acquasale, bruschetta, " +
-          "frisella or vegetable fillings. The workshop uses seasonal vegetables (broccoli, turnip tops, " +
-          "potatoes, cabbage) and dried products such as Fave di Carpino when fresh produce is unavailable. " +
-          "Different parts of the bread get different uses — harder crusts for pancotto, softer crumb for " +
-          "fillings — and the activity is collaborative: participants prepare ingredients and combine them in " +
-          "the final dish.</p>" +
-          "<p><strong>Student task:</strong> list the ways the recipe changes by season; describe how the " +
-          "workshop teaches through doing rather than explanation; design a similar food-reuse workshop using " +
-          "a traditional ingredient from your own region.</p>",
+        url: "https://www.youtube.com/watch?v=V61yP1lzzjI",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=V61yP1lzzjI" target="_blank" rel="noopener">Real pancotto with chef Domenico Cilenti</a></p>
+<p><strong>Case:</strong> The workshop explains pancotto and related bread-based preparations as traditional ways of using bread that was no longer fresh. The script describes large loaves that had to last for several days and explains that bread was not simply discarded. It could be used in pancotto, acquasale, bruschetta, frisella or as part of fillings for vegetables and other preparations. Seasonality is central to the workshop. Different vegetables are used according to the period of the year. The transcript gives examples such as broccoli, turnip tops, potatoes, cabbage and other vegetables. When fresh products were unavailable, dried products could be used. The workshop also mentions Fave di Carpino as an example of a local preserved product. The practical activity is collaborative. Participants prepare different ingredients and then combine them in the final dish. The chef also explains that different parts of the bread could have different uses, with harder external parts used for pancotto and softer parts retained for fillings or gratins. The workshop explicitly connects this way of using food with sustainability and avoiding waste. This case demonstrates how a food-reuse practice can become an educational tourism activity in which participants cook, observe seasonality and directly experience how an older ingredient can be transformed.</p>
+<h4>Student task</h4>
+<ul>
+<li>Explain why pancotto is presented as a food-reuse practice in the workshop.</li>
+<li>List the examples in the script that show how the recipe changes according to season.</li>
+<li>Describe how the workshop uses learning by doing rather than only verbal explanation.</li>
+<li>Design a similar food-reuse workshop using one traditional ingredient or leftover food from your own region.</li>
+<li>Write one sustainability message for visitors that is supported directly by the practices demonstrated in this case.</li>
+</ul>
+<h4>Going further</h4>
+<p>Traditional reuse recipes are useful because they make an abstract sustainability concept visible. The food-waste hierarchy proposed by Papargyropoulou et al. (2014) prioritises prevention and reduction of avoidable waste before lower-value management options. A stale-but-edible ingredient that can still be safely transformed into another dish therefore illustrates a different logic from disposing of food and later trying to manage the waste. The professional kitchen perspective is also relevant. Research on chefs shows that food-waste management practices can develop through family experience, professional mentoring, workplace routines and accumulated practical competence, rather than through formal sustainability instruction alone (Filimonau et al., 2024). This makes a cooking workshop a particularly appropriate educational format: it teaches a practice rather than only communicating a slogan. Seasonality adds a second layer. Instead of teaching one fixed recipe, a facilitator can ask participants to build spring, summer, autumn and winter versions using locally available ingredients. The aim is not to claim that one version is historically 'correct', but to show how traditional cooking can adapt to agricultural cycles, preservation methods and household resources. Hospitality research also shows that food waste has multiple causes and intervention points, from purchasing and preparation to portioning and leftover handling (Dhir et al., 2020).</p>`,
       },
       {
         id: "m1-mat10",
         type: "case-study",
         title: "Roseto, Pennsylvania — food, social context and wellbeing",
-        note: "Real content — D3.2 Module 1 Case Studies — https://www.youtube.com/watch?v=jYoltS98cCo (related to Roseto)",
-        body:
-          "<p>Roseto, Pennsylvania was founded by migrants from Roseto Valfortore in southern Italy. " +
-          "Researchers observed unusually low cardiovascular disease there; diet, occupation, physical " +
-          "activity and alcohol did not fully explain the pattern, and the lecture highlights social cohesion " +
-          "and community support as the distinctive factor discussed. A later 50-year mortality comparison " +
-          "found Roseto's early advantage diminished as the community's traditional social structure changed " +
-          "(Egolf et al., 1992) — a reminder that the case is observational, not proof that social cohesion " +
-          "alone causes better health.</p>" +
-          "<p><strong>Student task:</strong> list the individual-level and the community-level explanations " +
-          "considered; explain in 150 words how this case changes how you would design a food or agritourism " +
-          "experience; identify one limitation of using a historical case to design a modern intervention.</p>",
+        url: "https://www.youtube.com/watch?v=jYoltS98cCo",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=jYoltS98cCo" target="_blank" rel="noopener">The culture of haute cuisine 2 (related to Roseto)</a></p>
+<p><strong>Case:</strong> The lecture describes Roseto, Pennsylvania, a community with roots in Roseto Valfortore in southern Italy. Researchers investigated observations of cardiovascular health in the community. The lecture explains that diet, occupation, physical activity and alcohol did not fully account for the pattern presented in the case, and it highlights social cohesion, family relationships and community support as the distinctive explanation discussed.</p>
+<h4>Student task</h4>
+<ul>
+<li>List the individual-level explanations considered in the case.</li>
+<li>List the social or community-level factors highlighted by the lecture.</li>
+<li>Draw a two-column map: 'individual factors' and 'system factors'.</li>
+<li>Explain in 150 words how this case changes the way you would design a food or agritourism experience.</li>
+<li>Identify one limitation of using a historical case to design a modern intervention.</li>
+</ul>
+<h4>Going further</h4>
+<p>Roseto is useful mainly because it challenges a purely individual interpretation of health and well-being. A later 50-year comparison of mortality rates reported that Roseto's earlier mortality advantage diminished over time, during a period in which the community's traditional social structure also changed (Egolf et al., 1992). The study is historically important, but it is observational. It does not establish that social cohesion alone caused the earlier cardiovascular pattern. Modern evidence supports the broader idea that social relationships are relevant to health without turning Roseto into a single-cause explanation. Holt-Lunstad et al. (2010), in a meta-analysis of 148 studies, found that stronger social relationships were associated with better survival outcomes. Later work argues for treating social connection as a public-health factor embedded in systems rather than as a simple individual behaviour (Holt-Lunstad, 2022). For agritourism, the defensible educational message is therefore not that communal meals prevent cardiovascular disease. The more appropriate lesson is that eating, leisure and well-being occur within social settings. Shared tables, interaction with producers, family-style activities and community participation can be analysed as part of the visitor experience, while health claims should remain proportionate to the evidence.</p>`,
       },
       {
         id: "m1-mat11",
         type: "case-study",
         title: "Locanda Mammì — territory, memory and waste reduction (Agnone, Alto Molise)",
-        note: "Real interview — D3.2 Module 1 Case Studies — https://www.youtube.com/watch?v=-i173REqCcM",
-        body:
-          "<p>Stefania Di Pasquo explains that Locanda Mammì began in her grandmother's country house and " +
-          "grew to represent the local territory ever more closely — the menu follows seasonality and a small " +
-          "vegetable garden. Concrete waste-reduction examples include potato peels used for broth, carrot " +
-          "peels as a crunchy component, and using different parts of an animal rather than only selected " +
-          "cuts. Dishes link food with memory and local history — one dessert is a reinterpretation of a " +
-          "farmer's breakfast using bread, wine and Caciocavallo.</p>" +
-          "<p><strong>Student task:</strong> identify five elements the restaurant uses to communicate the " +
-          "territory's identity; give three examples of waste reduction through culinary use; design one short " +
-          "educational activity for visitors using a product or practice from the case.</p>",
+        url: "https://www.youtube.com/watch?v=-i173REqCcM",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=-i173REqCcM" target="_blank" rel="noopener">Molise cuisine at Locanda Mammì</a></p>
+<p><strong>Case:</strong> The interview presents Locanda Mammì in Agnone, Alto Molise. Stefania Di Pasquo explains that the restaurant was created in her grandmother's country house and that, over time, she increasingly focused the restaurant on representing the local territory. She describes removing elements that did not fit that identity and building the restaurant experience around local products, family memory and the idea of a country home. The menu is linked closely with seasonality and local production. The interview describes a small vegetable garden and the use of products according to what is available. It also gives concrete examples of waste reduction: potato peels are used for broth, carrot peels can become a crunchy component, and different parts of an animal are used rather than purchasing only selected cuts. The tasting menus are designed to represent the territory. Examples mentioned in the interview include local cheeses, nettles and wild herbs, trout, local lamb and dishes connected with transhumance. Some dishes are explicitly linked with memory and local history. One dessert, for example, is built around bread, wine and Caciocavallo and is described as a reinterpretation of a farmer's breakfast. The restaurant experience communicates a place not only through ingredients, but also through the setting, the story of the family and the way dishes are presented.</p>
+<h4>Student task</h4>
+<ul>
+<li>Identify five elements used by Locanda Mammi to communicate the identity of the territory.</li>
+<li>Give three examples from the interview in which food waste or unused parts are reduced through culinary use.</li>
+<li>Choose one dish described in the case and explain how ingredients, story and sensory experience are combined.</li>
+<li>How might family memory and territorial storytelling influence a visitor's expectations before tasting a dish?</li>
+<li>Design one short educational activity for visitors using a product or practice described in the case.</li>
+</ul>
+<h4>Going further</h4>
+<p>Local food can function as a sensory representation of a destination. Sims (2009) found that local food may contribute to sustainable tourism by helping visitors connect products with the place and culture they are visiting. This does not make every use of the word 'local' automatically authentic; rather, it shows why origin and cultural context can become meaningful elements of a tourism experience. Memory is another relevant mechanism. Research on local-food tourism has linked memorable food experiences with place attachment and behavioural intentions (Tsai, 2016), while other work has examined how emotions elicited by local food can contribute to memories and attachment to place (Sthapit et al., 2017). Studies of food tourism also suggest that perceived food and atmosphere authenticity can evoke nostalgia (Li et al., 2021). These findings help explain why family objects, remembered recipes and stories may matter even when the recipe itself has been modernised. Students should nevertheless separate authenticity from historical purity. A restaurant can reinterpret a traditional dish while communicating clearly that it is a contemporary adaptation. Useful questions include: Is the ingredient actually local? Is the recipe documented or family-reported? What has been changed? Why was it changed? Is the adaptation explained to visitors? Transparent answers are often more educational than presenting an invented image of an unchanged past.</p>`,
       },
       {
         id: "m1-mat12",
         type: "case-study",
         title: "Istrian Wild Ale \"Karega\" — spontaneous fermentation (Aleš Marušič, 22Brewing)",
-        note: "Real interview — D3.2 Module 1 Case Studies — https://www.youtube.com/watch?v=SIk8RpJ6hFE",
-        body:
-          "<p>22Brewing, in Slovenian Istria, experiments with older and more unusual brewing approaches using " +
-          "ingredients from the surrounding environment: nearby juniper, local water, a small quantity of " +
-          "locally collected hops, spontaneous yeast, and long maturation in previously used wooden barrels. " +
-          "The resulting beer, Karega, is described as sweet, acidic and herbal, and many of the brewery's " +
-          "beers rest for at least a year. Spontaneous fermentation is more complex than \"yeast from the air\" " +
-          "— it involves successions of yeast and bacterial species and lower predictability than controlled " +
-          "fermentation — and \"local\" is a related but distinct idea from \"terroir\".</p>" +
-          "<p><strong>Student task:</strong> identify the elements connecting the beer with its territory; " +
-          "list the sensory terms used and how they could shape visitor expectations before tasting; design a " +
-          "short educational tasting using this beer, including one sensory prompt and one production fact.</p>",
+        url: "https://www.youtube.com/watch?v=SIk8RpJ6hFE",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=SIk8RpJ6hFE" target="_blank" rel="noopener">Beer brewing with Aleš Marušič from 22Brewing</a></p>
+<p><strong>Case:</strong> The interview presents a small brewing activity in Slovenian Istria. The producer explains that the idea was not to make only a standard beer, but to experiment with older and more unusual brewing approaches and with ingredients available in the surrounding environment. The beer described in the interview is an Istrian Wild Ale called Karega. Its label uses a goat, presented in the interview as a symbol connected with Istria. The producer describes the use of juniper growing nearby, local water, a small quantity of locally collected hops and spontaneous yeast from the surrounding environment. The beer is described as having sweet, acidic and wild-herb characteristics. The producer also discusses long maturation in previously used wooden barrels and explains that many of the beers are sour and are left to rest for at least one year. This slower production model is also linked in the interview with practical distribution considerations, because the producer does not operate a large distribution chain. The interview links product design with territory, local ingredients, fermentation, sensory identity and the practical conditions of a very small producer. It also provides material for discussing how an unfamiliar product can be explained to visitors through its ingredients, place of production and sensory characteristics.</p>
+<h4>Student task</h4>
+<ul>
+<li>Identify the elements in the case that connect the beer with its local territory.</li>
+<li>List the sensory terms used in the interview to describe the product. How could these terms shape visitor expectations before tasting?</li>
+<li>Separate the product's local-identity elements from the producer's practical production and distribution constraints.</li>
+<li>Design a short educational tasting activity using this beer as the example. Include one sensory prompt and one piece of information about local production.</li>
+<li>Identify which statements from the interview would need independent verification before being presented as general scientific or historical facts.</li>
+</ul>
+<h4>Going further</h4>
+<p>Spontaneous fermentation is more complex than the simple phrase 'yeast from the air' suggests. Traditional sour beers can involve successions of several yeast and bacterial species, including microorganisms that contribute organic acids and other sensory compounds. Such processes may also involve longer fermentation, lower predictability and more challenges in maintaining consistency than many controlled fermentations (Dysvik et al., 2020). The case also provides an opportunity to distinguish local ingredients from terroir. An ingredient can be locally harvested without proving that its geographical origin creates a unique sensory signature. Research on hops has found that growing region can affect hop chemistry and beer sensory characteristics, but the magnitude of these effects depends on variety and production conditions, and the authors themselves note that further research is needed (Van Holle et al., 2021). A useful tasting activity therefore avoids promising that participants will 'taste Istria' in a scientifically literal sense. Instead, it can ask them to record aroma, acidity, sweetness, bitterness and herbal notes before receiving contextual information, then discuss whether the production story changes their interpretation. Historical beer research also shows how local traditions can be adapted for contemporary commercial production, but such adaptation creates questions about continuity, authenticity and standardisation (Brata, 2017).</p>`,
       },
       {
         id: "m1-mat13",
         type: "case-study",
         title: "Menu design, seasonality and expectations — chef Giuseppe Di Iorio",
-        note: "Real interview — D3.2 Module 1 Case Studies — https://www.youtube.com/watch?v=JPPdwgpxQ9w",
-        body:
-          "<p>Giuseppe Di Iorio places seasonality first when designing a menu — seasonal products are at " +
-          "their best and support cost control — while adapting to customer needs such as lactose-free, vegan " +
-          "and vegetarian options. Since the COVID period he pays closer attention to food waste and portion " +
-          "control, treating the kitchen scale as a tool for respecting resources. On expectations, he notes " +
-          "that customers often check a restaurant's website or menu before arriving, so menu wording should " +
-          "be simple and tell the customer clearly what is in the dish — smell, taste, cleanliness, welcome " +
-          "and presentation all shape the experience before the first bite.</p>" +
-          "<p><strong>Student task:</strong> map a visitor journey in three stages (before arrival, " +
-          "arrival/service, tasting) and place the relevant expectations and cues in each; write a short, " +
-          "accurate menu description for one dish following Di Iorio's principles.</p>",
+        url: "https://www.youtube.com/watch?v=JPPdwgpxQ9w",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<p><strong>Video:</strong> <a href="https://www.youtube.com/watch?v=JPPdwgpxQ9w" target="_blank" rel="noopener">Conversation with chef Giuseppe di Iorio</a></p>
+<p><strong>Case:</strong> Giuseppe Di Iorio describes several factors involved in designing a restaurant menu. He places seasonality first, explaining that seasonal products can be at their best and can also support cost control. He also describes the need to adapt menus to different customer needs, including lactose-free, vegan and vegetarian options. A second theme is waste reduction. In the interview, Di Iorio connects changes made after the COVID period with greater attention to food waste and portion control. He describes the kitchen scale as an important tool because quantities need to be managed carefully and links this practice with respect for resources and sustainability. The interview is particularly relevant to the neuroscience and food-choice module because it discusses expectations. Di Iorio explains that menu descriptions should be simple and understandable and should clearly tell the customer what is in the dish. He notes that customers often look at a restaurant website or menu before arriving and therefore already form expectations. He also describes smell, taste, cleanliness, welcome and the presentation of dishes by service staff as parts of the overall restaurant experience. The case shows that food evaluation begins before the first bite. Information, atmosphere, service, prior expectations and sensory cues all contribute to how the customer approaches the meal.</p>
+<h4>Student task</h4>
+<ul>
+<li>Identify the factors that Di Iorio says should be considered when creating a menu.</li>
+<li>Create a simple visitor journey with three stages: before arrival, arrival/service and tasting. Place the relevant expectations and sensory cues from the interview in each stage.</li>
+<li>Explain how clear menu wording can influence expectations without changing the food itself.</li>
+<li>Select one dish and write a short menu description that is simple, accurate and informative, following the principles described in the interview.</li>
+<li>Which parts of the restaurant experience described in the case are food-related, and which are contextual cues surrounding the food?</li>
+</ul>
+<h4>Going further</h4>
+<p>The scientific importance of this case is the distinction between the food itself and product-extrinsic information. Before a customer tastes a dish, expectations may already have been shaped by the website, menu wording, price, images, reputation and information about ingredients or origin. Reviews of food-extrinsic cues show that such information can influence expected and experienced sensory properties, hedonic evaluation and consumption (Piqueras-Fiszman &amp; Spence, 2015; Motoki &amp; Suzuki, 2020). This does not mean that a description automatically makes a poor dish taste good. Expectation effects depend on context, prior experience and the relationship between what is promised and what is actually delivered. In an experimental wine study, for example, manipulated price information altered reported pleasantness and activity in a valuation-related brain region even though the wines themselves were controlled (Plassmann et al., 2008). This provides a strong demonstration that information surrounding a product can become part of the consumption experience. The physical restaurant environment is also relevant. Flavour perception is multisensory, and odour is especially important both before and during eating (Spence, 2015). Product-extrinsic smells can set expectations, while retronasal olfaction contributes directly to flavour experience (Spence, 2015b). For teaching purposes, however, it is safer to say that atmosphere, cleanliness, service and presentation shape the overall dining experience rather than claiming that any single contextual cue will produce a predictable change in taste. Menu communication can therefore be treated as an ethical design task. A useful description should be clear enough to prepare the customer for the dish, specific enough to communicate relevant ingredients or provenance, and restrained enough to avoid unsupported health, sustainability or quality claims. The objective is not to engineer an inflated expectation, but to align expectation with the actual experience.</p>`,
       },
       {
         id: "m1-mat14",
@@ -1155,19 +1344,168 @@ const modules: Module[] = [
           "identify one fact about a product in your own context that is both useful and likely new to a " +
           "visitor, and one that is obvious and should be skipped.</p>",
       },
+      {
+        id: "m1-mat15",
+        type: "case-study",
+        title: "Case studies overview: learning objectives, key takeaways and reflection",
+        note: "Real content — IVI D3.2 Module 1 Case Studies (version of 9 Nov 2026)",
+        body: `<h4>Learning objectives</h4>
+<ul>
+<li>Explain how local ingredients, production methods, cultural traditions and territorial narratives contribute to the identity and perceived value of food products.</li>
+<li>Analyse how seasonality, food reuse, social context, restaurant design and community practices can shape sustainable gastronomic and agritourism experiences.</li>
+<li>Evaluate how storytelling, memory, sensory information, menu wording and production knowledge can influence visitor expectations and food perception.</li>
+<li>Design a simple educational food or agritourism activity that combines local products, sustainability, sensory learning and responsible, evidence-based communication.</li>
+</ul>
+<p>Food can communicate much more than nutritional content. In tourism and gastronomy, a food product can become a way of encountering a landscape, a production system, a family history, a cultural practice or a local community. Research on food tourism shows that local foods can strengthen visitors' sense of connection with place, particularly when products are presented as part of a credible and meaningful local experience (Sims, 2009; Tsai, 2016). At the same time, food perception is not generated by taste alone. Flavour is multisensory, and expectations created before eating can affect how food and drink are evaluated (Piqueras-Fiszman &amp; Spence, 2015; Spence, 2015). This unit applies these ideas through six practical cases from Italy and Slovenia. The Caciocavallo case examines local production, transhumance and product storytelling. The Pancotto workshop shows how traditional food reuse and seasonality can become learning-by-doing activities. The Roseto case broadens the perspective from the individual to the social environment. Locanda Mammi illustrates how territory, family memory, local sourcing and waste reduction can shape a restaurant identity. The Istrian Wild Ale case explores local ingredients, spontaneous fermentation and small-scale production. Finally, Giuseppe Di Iorio's restaurant interview shows how menu design, seasonality, service, atmosphere and prior expectations can influence the customer experience before the first bite. Across this extra unit, students are asked to distinguish between three types of information: what can be directly observed, what is reported by a producer or lecturer, and what requires independent scientific or historical verification. This distinction is essential for responsible food communication. Stories can add value, but educational materials should not turn memories, traditions or promotional statements into scientific facts without evidence. The aim is therefore to combine territorial storytelling with critical thinking, sensory learning and transparent communication.</p>
+<h4>Key takeaways and reflection</h4>
+<h4>Key takeaways</h4>
+<ul>
+<li>Local food products communicate more than taste: ingredients, landscape, production methods, cultural practices and stories can all contribute to territorial identity.</li>
+<li>A producer story is valuable evidence about how a producer understands a product, but it is not automatically proof of a historical or scientific claim.</li>
+<li>Traditional reuse practices such as pancotto demonstrate that sustainability can be embedded in culinary heritage and learned through practice.</li>
+<li>Seasonality can shape ingredients, menus, visitor activities and food-waste strategies.</li>
+<li>Social context matters. The Roseto case is useful for thinking systemically, but it should not be presented as proof that social cohesion alone causes better cardiovascular health.</li>
+<li>Memory, nostalgia and perceived authenticity can contribute to memorable food-tourism experiences, but authenticity should be communicated transparently rather than romanticised.</li>
+<li>Spontaneous fermentation may involve complex microbial communities; 'local' and 'terroir' are related concepts but should not be treated as synonyms.</li>
+<li>Food evaluation begins before tasting. Menus, prices, labels, websites, service and atmosphere can create expectations that become part of the experience.</li>
+<li>Educational tastings are stronger when they separate observation from interpretation: first notice the product, then add contextual information and discuss what changes.</li>
+<li>Responsible gastronomic communication is accurate, transparent and proportionate to the evidence.</li>
+</ul>
+<h4>Reflection questions</h4>
+<ul>
+<li>Think of one food product strongly associated with your own region. Which parts of its identity come from the product itself, and which come from stories or expectations surrounding it?</li>
+<li>When does food storytelling become education, and when could it become misleading marketing?</li>
+<li>Could a traditional leftover-based recipe be more effective for teaching sustainability than a lecture about food waste? Explain.</li>
+<li>Which social factors in your own community influence how, where and with whom people eat?</li>
+<li>What could make a family-history restaurant feel authentic without presenting an artificial or romanticised past?</li>
+<li>Would knowing that a cheese is handmade, locally produced and aged for a long period change how you expect it to taste? Why?</li>
+<li>Should visitors receive detailed information before a tasting or after it? What can be learned from each sequence?</li>
+<li>How could a small producer communicate local identity without making claims that cannot be scientifically or historically substantiated?</li>
+<li>How can menu wording prepare a visitor for a dish without manipulating them?</li>
+<li>Design one visitor activity that combines sensory observation, local storytelling and a short evidence-checking exercise.</li>
+</ul>`,
+      },
+      {
+        id: "m1-mat16",
+        type: "checklist",
+        title: "Annex I – Practical checklist: designing an educational food tasting",
+        note: "Real content — IVI D3.2 Module 1, Annex I",
+        checklistItems: [
+          "Before the tasting — Choose one clearly local product or ingredient.",
+          "Before the tasting — Define one learning objective.",
+          "Before the tasting — Identify what visitors are likely to know already.",
+          "Before the tasting — Select one useful and novel piece of information.",
+          "Before the tasting — Prepare only the sensory cues needed for the activity.",
+          "Before the tasting — Check that sustainability or origin claims are specific and supportable.",
+          "During the tasting — Invite observation before explanation.",
+          "During the tasting — Direct attention to aroma, texture, flavour, appearance or preparation.",
+          "During the tasting — Use comparison where possible.",
+          "During the tasting — Keep background music and other distractions moderate.",
+          "During the tasting — Explain the local producer, origin or practice in short, clear language.",
+          "During the tasting — Ask one question that makes participants describe what they noticed.",
+          "After the tasting — Give one practical takeaway.",
+          "After the tasting — Offer a recipe, product, short guide or memory cue.",
+          "After the tasting — Connect the tasting with a sustainable behaviour.",
+          "After the tasting — Ask what participants learned.",
+          "After the tasting — Record what information was confusing or unnecessary for future improvement."
+        ],
+      },
+      worksheetMaterialM1("m1-mat17", "Annex II – Worksheet: food choice and behaviour-change planner", [
+        "Product or food experience",
+        "Target visitor",
+        "Current behaviour",
+        "Desired behaviour",
+        "Main barrier",
+        "Immediate driver: cost, taste, habit, brand, origin, other",
+        "Useful information the visitor may not know",
+        "Sensory or practical activity",
+        "Local/community connection",
+        "Take-home action",
+        "What part of the experience is most likely to change attention or understanding, and why?"
+      ]),
+      {
+        id: "m1-mat18",
+        type: "recommended-links",
+        title: "Annexes III–VI – Further reading: articles, books, films and podcasts",
+        note: "Real content — IVI D3.2 Module 1, Annexes III–VI",
+        body: `<h4>Further peer-review articles</h4>
+<ul>
+<li>Berridge, K. C. (2009). ‘Liking’ and ‘wanting’ food rewards: Brain substrates and roles in eating disorders. Physiology &amp; Behavior, 97(5), 537–550. <a href="https://doi.org/10.1016/j.physbeh.2009.02.044" target="_blank" rel="noopener">https://doi.org/10.1016/j.physbeh.2009.02.044</a></li>
+<li>McClure, S. M., Li, J., Tomlin, D., Cypert, K. S., Montague, L. M., &amp; Montague, P. R. (2004). Neural correlates of behavioral preference for culturally familiar drinks. Neuron, 44(2), 379–387. <a href="https://doi.org/10.1016/j.neuron.2004.09.019" target="_blank" rel="noopener">https://doi.org/10.1016/j.neuron.2004.09.019</a></li>
+<li>Grabenhorst, F., Rolls, E. T., &amp; Bilderbeck, A. (2008). How cognition modulates affective responses to taste and flavor: Top-down influences on the orbitofrontal and pregenual cingulate cortices. Cerebral Cortex, 18(7), 1549–1559. <a href="https://doi.org/10.1093/cercor/bhm185" target="_blank" rel="noopener">https://doi.org/10.1093/cercor/bhm185</a></li>
+<li>Köster, E. P. (2009). Diversity in the determinants of food choice: A psychological perspective. Food Quality and Preference, 20(2), 70–82. <a href="https://doi.org/10.1016/j.foodqual.2007.11.002" target="_blank" rel="noopener">https://doi.org/10.1016/j.foodqual.2007.11.002</a></li>
+<li>Smeets, P. A. M., Charbonnier, L., van Meer, F., van der Laan, L. N., &amp; Spetter, M. S. (2012). Food-induced brain responses and eating behaviour. Proceedings of the Nutrition Society, 71(4), 511–520. <a href="https://doi.org/10.1017/S0029665112000808" target="_blank" rel="noopener">https://doi.org/10.1017/S0029665112000808</a></li>
+<li>Ellis, A., Park, E., Kim, S., &amp; Yeoman, I. (2018). What is food tourism? Tourism Management, 68, 250–263. <a href="https://doi.org/10.1016/j.tourman.2018.03.025" target="_blank" rel="noopener">https://doi.org/10.1016/j.tourman.2018.03.025</a></li>
+<li>Björk, P., &amp; Kauppinen-Räisänen, H. (2016). Local food: A source for destination attraction. International Journal of Contemporary Hospitality Management, 28(1), 177–194. <a href="https://doi.org/10.1108/IJCHM-05-2014-0214" target="_blank" rel="noopener">https://doi.org/10.1108/IJCHM-05-2014-0214</a></li>
+<li>Everett, S., &amp; Aitchison, C. (2008). The role of food tourism in sustaining regional identity: A case study of Cornwall, South West England. Journal of Sustainable Tourism, 16(2), 150–167. <a href="https://doi.org/10.2167/jost696.0" target="_blank" rel="noopener">https://doi.org/10.2167/jost696.0</a></li>
+<li>Reynolds, C., Goucher, L., Quested, T., Bromley, S., Gillick, S., Wells, V. K., Evans, D., Koh, L., Kanyama, A. C., Katzeff, C., Svenfelt, Å., &amp; Jackson, P. (2019). Review: Consumption-stage food waste reduction interventions – What works and how to design better interventions. Food Policy, 83, 7–27. <a href="https://doi.org/10.1016/j.foodpol.2019.01.009" target="_blank" rel="noopener">https://doi.org/10.1016/j.foodpol.2019.01.009</a></li>
+<li>Cadario, R., &amp; Chandon, P. (2020). Which healthy eating nudges work best? A meta-analysis of field experiments. Marketing Science, 39(3), 465–486. <a href="https://doi.org/10.1287/mksc.2018.1128" target="_blank" rel="noopener">https://doi.org/10.1287/mksc.2018.1128</a></li>
+<li>Food and Agriculture Organization of the United Nations. (2019). The state of food and agriculture 2019: Moving forward on food loss and waste reduction. <a href="https://doi.org/10.4060/CA6030EN" target="_blank" rel="noopener">https://doi.org/10.4060/CA6030EN</a></li>
+</ul>
+<h4>Recommended books</h4>
+<ul>
+<li>Shepherd, G. M. (2011). Neurogastronomy: How the brain creates flavor and why it matters. Columbia University Press.</li>
+<li>Spence, C., &amp; Piqueras-Fiszman, B. (2014). The perfect meal: The multisensory science of food and dining. Wiley-Blackwell.</li>
+<li>Shepherd, R., &amp; Raats, M. (Eds.). (2006). The psychology of food choice. CABI.</li>
+<li>Montanari, M. (2006). Food is culture (A. Sonnenfeld, Trans.). Columbia University Press.</li>
+<li>Hall, C. M., Sharples, L., Mitchell, R., Macionis, N., &amp; Cambourne, B. (Eds.). (2003). Food tourism around the world: Development, management and markets. Butterworth-Heinemann.</li>
+<li>Prescott, J. (2012). Taste matters: Why we like the foods we do. Reaktion Books.</li>
+<li>Schatzker, M. (2015). The Dorito effect: The surprising new truth about food and flavor. Simon &amp; Schuster.</li>
+<li>Pollan, M. (2013). Cooked: A natural history of transformation. Penguin Press.</li>
+</ul>
+<h4>Recommended films and documentary series</h4>
+<ul>
+<li>Gelb, D. (Director). (2011). Jiro dreams of sushi [Documentary film]. Magnolia Pictures.</li>
+<li>Chef’s Table. (2015–present). [Documentary series]. Netflix.</li>
+<li>Salt Fat Acid Heat. (2018). [Documentary limited series]. Netflix.</li>
+<li>Cooked. (2016). [Documentary limited series]. Netflix.</li>
+<li>The Mind of a Chef. (2012–2017). [Television documentary series]. PBS.</li>
+<li>Chester, J. (Director). (2018). The biggest little farm [Documentary film]. FarmLore Films.</li>
+<li>Rawal, S. (Director). (2020). Gather [Documentary film]. First Nations Development Institute / Illumine Running.</li>
+<li>Dweck, M., &amp; Kershaw, G. (Directors). (2020). The truffle hunters [Documentary film]. Sony Pictures Classics.</li>
+<li>Baldwin, G. (Director). (2014). Just eat it: A food waste story [Documentary film]. Peg Leg Films.</li>
+</ul>
+<h4>Recommended podcasts</h4>
+<ul>
+<li>Graber, C., &amp; Twilley, N. (Hosts). (2014–present). Gastropod [Audio podcast].</li>
+<li>BBC Radio 4. (n.d.). The Food Programme [Radio programme / podcast].</li>
+<li>American Public Media. (n.d.). The Splendid Table [Audio podcast].</li>
+<li>Heritage Radio Network. (n.d.). A Taste of the Past [Audio podcast].</li>
+<li>BBC World Service. (n.d.). The Food Chain [Audio podcast].</li>
+</ul>`,
+      },
     ],
     references: [
-      "D3.2 — Scripts, audioguides and educational materials: Module 1, Neurosciences of Food (Igor Vitale International srl / IVI)",
+      "D3.2 — Scripts, audioguides and educational materials: Module 1, Neurosciences of Food — scripts, learning material and annexes (Igor Vitale International srl / IVI, version of 9 Nov 2026)",
       "D3.2 Module 1 — Proficiency Test (Igor Vitale International srl / IVI)",
-      "Spence, C. (2015). Multisensory flavor perception. Cell, 161(1), 24–35",
-      "Motoki, K. & Suzuki, S. (2020). Reprint of: Toward a deeper understanding of the sensory and psychological factors that influence food choice",
-      "Hare, T.A., Camerer, C.F. & Rangel, A. (2009). Self-control in decision-making involves modulation of the vmPFC valuation system. Science, 324(5927), 646–648",
-      "Plassmann, H., O'Doherty, J., Shiv, B. & Rangel, A. (2008). Marketing actions can modulate neural representations of experienced pleasantness. PNAS, 105(3), 1050–1054",
-      "Egolf, B., Lasker, J., Wolf, S. & Potvin, L. (1992). The Roseto effect: a 50-year comparison of mortality rates. American Journal of Public Health, 82(8), 1089–1092",
-      "Holt-Lunstad, J., Smith, T.B. & Layton, J.B. (2010). Social relationships and mortality risk: a meta-analytic review. PLoS Medicine, 7(7), e1000316",
-      "UNESCO (2023). Transhumance, the seasonal droving of livestock — Representative List of the Intangible Cultural Heritage of Humanity",
-      "Sims, R. (2009). Food, place and authenticity: local food and the sustainable tourism experience. Journal of Sustainable Tourism, 17(3), 321–336",
-      "Papargyropoulou, E. et al. (2014). The food waste hierarchy as a framework for the management of food surplus and food waste. Journal of Cleaner Production, 76, 106–115",
+      "Bråtå, H. O. (2017). Local traditions as a means for commercial production of historical beers: The case of Vossaøl, Norway. Norsk Geografisk Tidsskrift–Norwegian Journal of Geography, 71(5), 301–312. https://doi.org/10.1080/00291951.2017.1395909",
+      "Campos, A., Port, J. D., & Acosta, A. (2022). Integrative hedonic and homeostatic food intake regulation by the central nervous system: Insights from neuroimaging. Brain Sciences, 12(4), 431. https://doi.org/10.3390/brainsci12040431",
+      "Cruwys, T., Bevelander, K. E., & Hermans, R. C. J. (2015). Social modeling of eating: A review of when and why social influence affects food intake and choice. Appetite, 86, 3–18. https://doi.org/10.1016/j.appet.2014.08.035",
+      "Dhir, A., Talwar, S., Kaur, P., & Malibari, A. (2020). Food waste in hospitality and food services: A systematic literature review and framework development approach. Journal of Cleaner Production, 270, 122861. https://doi.org/10.1016/j.jclepro.2020.122861",
+      "Dysvik, A., La Rosa, S. L., De Rouck, G., Rukke, E.-O., Westereng, B., & Wicklund, T. (2020). Microbial dynamics in traditional and modern sour beer production. Applied and Environmental Microbiology, 86(14), e00566-20. https://doi.org/10.1128/AEM.00566-20",
+      "Egolf, B., Lasker, J., Wolf, S., & Potvin, L. (1992). The Roseto effect: A 50-year comparison of mortality rates. American Journal of Public Health, 82(8), 1089–1092. https://doi.org/10.2105/AJPH.82.8.1089",
+      "Enax, L., Krapp, V., Piehl, A., & Weber, B. (2015). Effects of social sustainability signaling on neural valuation signals and taste-experience of food products. Frontiers in Behavioral Neuroscience, 9, 247. https://doi.org/10.3389/fnbeh.2015.00247",
+      "European Commission. (2020). A Farm to Fork Strategy for a fair, healthy and environmentally-friendly food system (COM(2020) 381 final). https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020DC0381",
+      "Filimonau, V., Sezerel, H., Ashton, M., Kubal-Czerwińska, M., Bhaskara, G. I., & Ermolaev, V. A. (2024). How chefs develop the practice to manage food waste in professional kitchens. International Journal of Hospitality Management, 119, 103712. https://doi.org/10.1016/j.ijhm.2024.103712",
+      "Hare, T. A., Camerer, C. F., & Rangel, A. (2009). Self-control in decision-making involves modulation of the vmPFC valuation system. Science, 324(5927), 646–648. https://doi.org/10.1126/science.1168450",
+      "Hare, T. A., Malmaud, J., & Rangel, A. (2011). Focusing attention on the health aspects of foods changes value signals in vmPFC and improves dietary choice. Journal of Neuroscience, 31(30), 11077–11087. https://doi.org/10.1523/JNEUROSCI.6383-10.2011",
+      "Holt-Lunstad, J. (2022). Social connection as a public health issue: The evidence and a systemic framework for prioritizing the ‘social’ in social determinants of health. Annual Review of Public Health, 43, 193–213. https://doi.org/10.1146/annurev-publhealth-052020-110732",
+      "Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. PLOS Medicine, 7(7), e1000316. https://doi.org/10.1371/journal.pmed.1000316",
+      "Li, X., Kong, W. H., & Yang, F. X. (2021). Authentic food experiences bring us back to the past: An investigation of a local food night market. Journal of Travel & Tourism Marketing, 38(3), 233–246. https://doi.org/10.1080/10548408.2021.1902910",
+      "Motoki, K., & Suzuki, S. (2020). Extrinsic factors underlying food valuation in the human brain. Frontiers in Behavioral Neuroscience, 14, 131. https://doi.org/10.3389/fnbeh.2020.00131",
+      "Papargyropoulou, E., Lozano, R., Steinberger, J. K., Wright, N., & Ujang, Z. B. (2014). The food waste hierarchy as a framework for the management of food surplus and food waste. Journal of Cleaner Production, 76, 106–115. https://doi.org/10.1016/j.jclepro.2014.04.020",
+      "Piqueras-Fiszman, B., & Spence, C. (2015). Sensory expectations based on product-extrinsic food cues: An interdisciplinary review of the empirical evidence and theoretical accounts. Food Quality and Preference, 40, 165–179. https://doi.org/10.1016/j.foodqual.2014.09.013",
+      "Plassmann, H., O’Doherty, J., Shiv, B., & Rangel, A. (2008). Marketing actions can modulate neural representations of experienced pleasantness. Proceedings of the National Academy of Sciences of the United States of America, 105(3), 1050–1054. https://doi.org/10.1073/pnas.0706929105",
+      "Sims, R. (2009). Food, place and authenticity: Local food and the sustainable tourism experience. Journal of Sustainable Tourism, 17(3), 321–336. https://doi.org/10.1080/09669580802359293",
+      "Spence, C. (2015a). Multisensory flavor perception. Cell, 161(1), 24–35. https://doi.org/10.1016/j.cell.2015.03.007",
+      "Spence, C. (2015b). Leading the consumer by the nose: On the commercialization of olfactory design for the food and beverage sector. Flavour, 4, Article 31. https://doi.org/10.1186/s13411-015-0041-1",
+      "Sthapit, E., Björk, P., & Coudounaris, D. N. (2017). Emotions elicited by local food consumption, memories, place attachment and behavioural intentions. Anatolia, 28(3), 363–380. https://doi.org/10.1080/13032917.2017.1322111",
+      "Timothy, D. J., & Ron, A. S. (2013). Understanding heritage cuisines and tourism: Identity, image, authenticity, and change. Journal of Heritage Tourism, 8(2–3), 99–104. https://doi.org/10.1080/1743873X.2013.767818",
+      "Tsai, C.-T. S. (2016). Memorable tourist experiences and place attachment when consuming local food. International Journal of Tourism Research, 18(6), 536–548. https://doi.org/10.1002/jtr.2070",
+      "UNESCO. (2023). Transhumance, the seasonal droving of livestock. Representative List of the Intangible Cultural Heritage of Humanity. https://ich.unesco.org/en/RL/transhumance-the-seasonal-droving-of-livestock-01964",
+      "Uzun, P., Serrapica, F., Masucci, F., Barone, C. M. A., Yildiz, H., Grasso, F., & Di Francia, A. (2020). Diversity of traditional Caciocavallo cheeses produced in Italy. International Journal of Dairy Technology, 73(1), 234–243. https://doi.org/10.1111/1471-0307.12640",
+      "Van Holle, A., Muylle, H., Haesaert, G., Naudts, D., De Keukeleire, D., Roldán-Ruiz, I., & Van Landschoot, A. (2021). Relevance of hop terroir for beer flavour. Journal of the Institute of Brewing, 127(3), 238–247. https://doi.org/10.1002/jib.648",
+      "Zhang, X., Liu, Y., Gu, Y., Wang, S., & Chen, H. (2020). Red for ‘Stop’: ‘Traffic-light’ nutrition labels decrease unhealthy food choices by increasing activity and connectivity in the frontal lobe. Nutrients, 12(1), 128. https://doi.org/10.3390/nu12010128",
     ],
   },  {
     id: "m2",

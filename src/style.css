@@ -258,6 +258,30 @@ h3 {
   font-weight: 600;
 }
 
+.lesson-content a,
+.material-body a,
+.references-list li {
+  overflow-wrap: anywhere;
+}
+
+.lesson-content details.self-study {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--sidebar-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.lesson-content details.self-study > summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.lesson-content details.self-study[open] > summary {
+  margin-bottom: 0.5rem;
+}
+
 .module-intro {
   background: var(--sidebar-bg);
   border: 1px solid var(--border);
