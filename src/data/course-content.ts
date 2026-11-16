@@ -131,46 +131,46 @@ function worksheetMaterialM3(id: string, title: string, fields: string[]): Suppl
   };
 }
 
-/** Glossary from the NUS Module 5 document ("Samoan Culture of Food — Farm to table", Glossary). */
+/** Glossary from the final NUS D3.2 "Samoan Food Culture" scripts & annexes (pronunciation in brackets). */
 const MODULE5_GLOSSARY: Array<{ term: string; definition: string }> = [
-  { term: "Fa'a Samoa", definition: "The Samoan way of life" },
-  { term: "Aiga", definition: "Extended family" },
-  { term: "Matai", definition: "Chief or titleholder who represents and leads a family" },
-  { term: "Nu'u", definition: "Village" },
-  { term: "Fono", definition: "Village council" },
-  { term: "Lotu", definition: "Church or worship" },
-  { term: "Tulafale", definition: "Orator chief, who often speaks for a chief or host at formal events" },
-  { term: "Fa'aaloalo", definition: "Respect" },
-  { term: "Alofa", definition: "Love, care, compassion" },
-  { term: "Tautua", definition: "Service to family, village and church" },
-  { term: "To'ona'i", definition: "The Sunday feast after church" },
-  { term: "Umu", definition: "Traditional earth oven using heated stones and leaves" },
-  { term: "Talo", definition: "Taro" },
-  { term: "Ta'amu", definition: "Giant taro" },
-  { term: "Ulu", definition: "Breadfruit" },
-  { term: "Fa'i", definition: "Banana" },
-  { term: "Ufi", definition: "Yam" },
-  { term: "Niu", definition: "Coconut" },
-  { term: "Lu'au", definition: "Young taro leaves" },
-  { term: "Palusami", definition: "Taro leaves baked with coconut cream" },
-  { term: "Oka", definition: "Raw fish marinated in citrus juice, with coconut cream" },
-  { term: "Koko Samoa", definition: "Samoan cocoa drink made from roasted local cocoa" },
-  { term: "Panipopo", definition: "Sweet bread rolls baked in coconut cream" },
-  { term: "Pisupo", definition: "Tinned corned beef" },
-  { term: "Palolo", definition: "Marine worm that rises once a year and is eaten as a delicacy" },
-  { term: "'Ava", definition: "Kava; the ceremonial drink served in order of rank" },
-  { term: "'Ie toga", definition: "Fine mats exchanged at important family events" },
-  { term: "Fa'alavelave", definition: "Family event or obligation involving the exchange of food, fine mats and money" },
-  { term: "Fa'ato'aga", definition: "Plantation" },
-  { term: "Malaga", definition: "Journey or visiting party" },
-  { term: "Sa", definition: "Evening prayer time observed in villages" },
-  { term: "Umete", definition: "Wooden bowl" },
-  { term: "Alia", definition: "Large double-hulled canoe" },
+  { term: "Fa'a Samoa (Fah-ah Sah-moh-ah)", definition: "The Samoan way of life" },
+  { term: "Aiga (Eye-ngah)", definition: "Extended family" },
+  { term: "Matai (MAH-tie)", definition: "Chief or titleholder who represents and leads a family" },
+  { term: "Nu'u (NOO-oo)", definition: "Village" },
+  { term: "Fono (FOH-noh)", definition: "Village council" },
+  { term: "Lotu (LOH-too)", definition: "Church or worship" },
+  { term: "Tulafale (too-lah-FAH-leh)", definition: "Orator chief, who often speaks for a chief or host at formal events" },
+  { term: "Fa'aaloalo (fah-ah-loh-AH-loh)", definition: "Respect" },
+  { term: "Alofa (ah-LOH-fah)", definition: "Love, care, compassion" },
+  { term: "Tautua (tow-TOO-ah)", definition: "Service to family, village and church" },
+  { term: "To'ona'i (toh-oh-NAH-ee)", definition: "The Sunday feast after church" },
+  { term: "Umu (OO-moo)", definition: "Traditional earth oven using heated stones and leaves" },
+  { term: "Talo (TAH-loh)", definition: "Taro" },
+  { term: "Ta'amu (tah-AH-moo)", definition: "Giant taro" },
+  { term: "Ulu (OO-loo)", definition: "Breadfruit" },
+  { term: "Fa'i (FAH-ee)", definition: "Banana" },
+  { term: "Ufi (OO-fee)", definition: "Yam" },
+  { term: "Niu (NEE-oo)", definition: "Coconut" },
+  { term: "Lu'au (loo-AH-oo)", definition: "Young taro leaves" },
+  { term: "Palusami (pah-loo-SAH-mee)", definition: "Taro leaves baked with coconut cream" },
+  { term: "Oka (OH-kah)", definition: "Raw fish marinated in citrus juice, with coconut cream" },
+  { term: "Koko Samoa (KOH-koh sah-moh-AH)", definition: "Samoan cocoa drink made from roasted local cocoa" },
+  { term: "Panipopo (pah-nee-POH-poh)", definition: "Sweet bread rolls baked in coconut cream" },
+  { term: "Pisupo (pee-soo-POH)", definition: "Tinned corned beef" },
+  { term: "Palolo (pah-LOH-loh)", definition: "Marine worm that rises once a year and is eaten as a delicacy" },
+  { term: "'Ava (AH-vah)", definition: "Kava; the ceremonial drink served in order of rank" },
+  { term: "'Ie toga (EE-eh TOH-ngah)", definition: "Fine mats exchanged at important family events" },
+  { term: "Fa'alavelave (fah-ah-lah-veh-LAH-veh)", definition: "Family event or obligation involving the exchange of food, fine mats and money" },
+  { term: "Fa'ato'aga (fah-ah-toh-AH-ngah)", definition: "Plantation" },
+  { term: "Malaga (mah-LAH-ngah)", definition: "Journey or visiting party" },
+  { term: "Sa (SAH)", definition: "Evening prayer time observed in villages" },
+  { term: "Umete (oo-MEH-the)", definition: "Wooden bowl" },
+  { term: "Alia (ah-LEE-ah)", definition: "Large double-hulled canoe" },
   { term: "Pasifika Whole of Life", definition: "A holistic cultural framework emphasising balance, respect and community" },
   { term: "Agritourism", definition: "Tourism focused on farming, food and cultural experiences" },
   { term: "Benefit-sharing", definition: "Agreed distribution of income, credit and decisions with the community" },
-  { term: "Climate change", definition: "Long-term changes in the Earth's climate that affect people, plants, animals and the environment" },
-  { term: "Climate-smart", definition: "Farming and using resources in ways that prepare for climate change, protect the environment and support future food production" },
+  { term: "Climate change", definition: "Long-term changes in the Earth's climate that affect people, plants, animals, and the environment" },
+  { term: "Climate-smart", definition: "Farming and using resources in ways that prepare for climate change, protect the environment, and support future food production" },
   { term: "Commensality", definition: "Eating together as a social act" },
   { term: "Cultural appropriation", definition: "Using a culture's elements without credit, consent or fair benefit" },
   { term: "Farm-to-table", definition: "A short, transparent chain from producer to plate" },
@@ -194,7 +194,7 @@ function worksheetMaterialM5(id: string, title: string, fields: string[]): Suppl
     id,
     type: "worksheet",
     title,
-    note: "Real, fillable worksheet — NUS Module, Supplementary material S3",
+    note: "Real, fillable worksheet — NUS D3.2 \"Samoan Food Culture\", Practical worksheets and learner activities",
     worksheetFields: fields,
   };
 }
@@ -3767,122 +3767,185 @@ Claim: "Totally Cholesterol-Free!"
   },
   {
     id: "m5",
-    title: "Module 5: Samoan Culture of Food (NUS)",
+    title: "Module 5: Samoan Food Culture (NUS)",
     owner: "NUS",
     intro:
-      "Food in Samoa is far more than nourishment. It expresses respect, hospitality and belonging, and it ties " +
-      "families to the land and sea they care for. This module introduces Samoan food culture as a living " +
-      "heritage: the values of fa'a Samoa that shape how food is served and shared, the root crops, seafood and " +
-      "coconut at the heart of the traditional diet, the umu and the ceremonies around it, and the health and " +
-      "climate challenges facing the food system today. You will then explore how entrepreneurship, " +
-      "agritourism and farm-to-table experiences can bring people back to nutritious local food, support " +
-      "farmers and keep traditions alive, and you will design a respectful food experience of your own.",
+      "Food in Samoa is far more than nourishment. It is an expression of fa'a Samoa, identity, respect, " +
+      "hospitality, family and community, connecting people to the land, the ocean and the traditional knowledge " +
+      "that have supported Samoan communities for generations. This module introduces Samoan food culture as a " +
+      "living heritage and examines the roles of traditional crops, particularly taro and coconut, in diets, " +
+      "agriculture, culture and livelihoods, together with the nutritional value of traditional foods. It then " +
+      "explores entrepreneurship based on local foods, follows food from plantation to plate through agritourism " +
+      "and farm-to-table experiences, and closes with safeguarding Samoa's food heritage: protecting traditional " +
+      "crops, recipes, preparation methods, knowledge and stories, and passing them on to future generations.",
     lessons: [
       {
         id: "m5-l1",
-        title: "5.1 Food and Fa'a Samoa: Respect, Hospitality and Community",
+        title: "5.1 Introduction to Samoan Food Culture",
         content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
 <ul>
-<li>explain how food represents respect, hospitality, collective responsibility and identity in fa'a Samoa;</li>
+<li>explain how food represents respect, hospitality, collective responsibility and identity in <em>fa'a Samoa</em>;</li>
 <li>describe the significance of serving chiefs, church leaders and other leaders first, and what this order says about social structure;</li>
 <li>identify locally grown and harvested foods as the cultural foundation of Samoan meals;</li>
 <li>explain why visitors to a Samoan community need to understand food protocol.</li>
 </ul>
-<p><em>Key terms:</em> fa'a Samoa, aiga, matai, nu'u, fa'aaloalo, alofa, tautua, to'ona'i, foodways, commensality.</p>
 
 <h3>Why start with food?</h3>
 <p>Think about the last meal that mattered to you. It was probably important not because of the calories, but
 because of who was there, who cooked it and what it meant. Scholars call the whole set of practices around food
-— growing, gathering, preparing, serving, sharing and remembering — <strong>foodways</strong>. Foodways are
-learned, not inherited, which is why a dish can feel ordinary to the host and extraordinary to a guest. A taro
-leaf, a coconut or a fish is a biological fact, but it is also a symbol: everyday food in one setting, a gift that
-honours someone in another. Visitors therefore do not simply buy a meal — they receive meanings, and anyone who
-hosts visitors shares a piece of culture that belongs to someone.</p>
+(growing, gathering, preparing, serving, sharing and remembering) <strong>foodways</strong>. Foodways are learned,
+not biologically inherited, which is why a dish can feel ordinary to the host and extraordinary to a guest.</p>
+<p>A taro leaf, a coconut or a fish is a biological fact, but it is also a symbol. In one setting it is everyday
+food; in another it is a gift that honours someone; in a third it may be avoided. The ingredient does not change,
+but its meaning does. When you look at food in Samoa, you see more than nourishment: you see respect, hospitality
+and shared responsibility. Visitors therefore do not simply buy a meal — they receive meanings, and anyone who
+hosts visitors, designs a food trail or sells local produce shares a piece of culture that belongs to someone.</p>
 
-<h3>Fa'a Samoa in brief</h3>
+<h3>Fa'a Samoa and food culture</h3>
 <p><em>Fa'a Samoa</em> means "the Samoan way", the way of life that organises family, village, church and land:</p>
 <ul>
-<li>the <strong>aiga</strong> (extended family) is the basic unit of life, often spanning many households and generations;</li>
-<li>the <strong>matai</strong> system gives each family and village leadership — matai hold titles on behalf of the family, represent it in the village council (<em>fono</em>) and are responsible for its welfare and land;</li>
-<li>the <strong>nu'u</strong> (village) is governed by its fono and by committees, including women's committees;</li>
-<li>the church (<em>lotu</em>) is central to village life, and Sunday worship shapes the weekly rhythm of meals.</li>
+<li><strong>The <em>aiga</em> (extended family)</strong> is the basic unit of life. A family includes many households and often many generations, linked to a family <em>matai</em>.</li>
+<li><strong>The <em>matai</em> system</strong> gives each family and village a structure of leadership. <em>Matai</em> hold titles on behalf of the family, represent it in the village council (<em>fono</em>) and are responsible for its welfare and land.</li>
+<li><strong>The <em>nu'u</em> (village)</strong> is governed by its <em>fono</em> and by committees, including women's committees and groups of untitled men and women, each with duties.</li>
+<li><strong>The church (<em>lotu</em>)</strong> is central to village life. Church leaders and ministers are respected figures, and Sunday worship shapes the weekly rhythm of meals.</li>
 </ul>
-<p>Three values run through all of these, and all three appear at the table:</p>
+<p>Three values run through all of these, and you will see all three at the table:</p>
 <table>
 <thead><tr><th>Value</th><th>Meaning</th><th>How it appears in food</th></tr></thead>
 <tbody>
-<tr><td>Fa'aaloalo</td><td>Respect</td><td>Serving the right people first, in the right way; not eating before others are served</td></tr>
-<tr><td>Alofa</td><td>Love, care, compassion</td><td>Cooking for the family, feeding visitors well, sharing with those in need</td></tr>
-<tr><td>Tautua</td><td>Service</td><td>Younger or untitled members cooking, serving and working the plantation for the family and its leaders</td></tr>
+<tr><td><em>Fa'aaloalo</em></td><td>Respect</td><td>Serving the right people first, in the right way; not eating before others are served</td></tr>
+<tr><td><em>Alofa</em></td><td>Love, care, compassion</td><td>Cooking for the family, feeding visitors well, sharing with those in need</td></tr>
+<tr><td><em>Tautua</em></td><td>Service</td><td>Younger or untitled members cooking, serving and working the plantation for the family and its leaders</td></tr>
 </tbody>
 </table>
-<p>The NUS outline adds the <strong>Pasifika Whole of Life</strong> framework, which stresses balance, respect and
-community — and food is one of the clearest places where this balance becomes visible.</p>
+<p>The NUS agritourism outline adds a wider idea, the <em>Pasifika Whole of Life</em> framework, which stresses
+balance, respect and community. Food is one of the clearest places where this balance becomes visible.</p>
+
 <div class="micro-quiz-slot" data-micro-quiz-id="m5-l1-mq1"></div>
 
 <h3>Food as respect: who is served first?</h3>
-<p>At formal meals and gatherings, the people honoured with the first and best food are (1) high chiefs and chiefs
-(matai), (2) church leaders and ministers, and (3) government leaders and other officials. The order is not a
-ranking of human worth: it acknowledges the responsibilities leaders carry for the family, the church and the
-community. Orators (<em>tulafale</em>) often speak for the host or chief when food is presented, and those who
-serve — often younger, untitled family members — show tautua through their work.</p>
-<p>The pattern is flexible in ways that reveal its logic. On <strong>White Sunday</strong> (Lotu a Tamaiti),
-children are the guests of honour and are served first by the adults; a visiting party (<em>malaga</em>) is
-likewise honoured through food. Two practical points: serving order is observed, not improvised — guests wait to
-be invited to eat; and respect includes quality and quantity — the best portions go to those being honoured.</p>
-
-<h3>Hospitality, generosity and collective responsibility</h3>
-<p>A family that receives guests is expected to feed them well, often with more than they can eat. Generosity
-brings honour; failing to host properly can bring embarrassment. Eating together as a social act is called
-<strong>commensality</strong>, and the weekly Sunday feast, the <strong>to'ona'i</strong>, is its best-known
-example: after church, families gather for the main meal of the week, often prepared in an umu. Generosity is
-also reciprocal — families give and, over time, receive.</p>
-<p>Many tasks behind a meal are shared: working the plantation (<em>fa'ato'aga</em>), fishing on the reef,
-gathering coconuts, preparing the umu and cooking. Collective responsibility has two sides: a
-<strong>strength</strong> (nobody is left without food, and knowledge passes on by working together) and a
-<strong>pressure</strong> (large gatherings and obligations can be costly for families). A good learner holds both
-facts in mind.</p>
-
-<h3>Food and identity</h3>
-<p>For Samoans at home and abroad, food is a marker of identity. Taro, palusami (taro leaves baked with coconut
-cream) or <em>oka</em> (raw fish with coconut cream) bring back memories of family and village; for the diaspora in
-New Zealand, Australia and the United States, cooking an umu or sharing a Sunday meal keeps fa'a Samoa alive far
-from home. Identity is also tied to the environment: the table cannot be understood without the plantation, the
-reef and the forest (Lesson 5.2).</p>
-
-<h3>Why this matters for agritourism</h3>
+<p>At formal meals and gatherings, the people honoured with the first and best food are:</p>
+<ol>
+<li><strong>High chiefs and chiefs (<em>matai</em>)</strong> — serving chiefs first reflects social hierarchy and respect at mealtimes;</li>
+<li><strong>Church leaders and ministers</strong> — serving them first is a symbol of respect in food service;</li>
+<li><strong>Government leaders and other officials</strong> — leaders in the modern state are also honoured as guests.</li>
+</ol>
+<p>The order is not a ranking of human worth. It acknowledges the responsibilities that leaders carry for the
+family, the church and the community. Orators (<em>tulafale</em>) often speak for the host or the chief when food
+is presented, and those who serve — often the younger and untitled members of the family — show <em>tautua</em>
+through their work.</p>
+<p>The pattern is flexible in ways that reveal its logic. On White Sunday (<em>Lotu a Tamaiti</em>), the day of the
+children's church service, children are the guests of honour and are served first by the adults. In the same way,
+visitors from outside the village (a <em>malaga</em> or visiting party) are honoured guests whose welcome is
+expressed through food.</p>
 <ul>
-<li><strong>Brief visitors before they arrive</strong> — how food is served, why leaders are served first, what behaviour is expected.</li>
-<li><strong>Do not stage hierarchy as a show without agreement</strong> — if it is demonstrated, the community decides how and says clearly that it is a demonstration.</li>
-<li><strong>Let hosts tell their own stories</strong> — the people who hold the knowledge explain what food means.</li>
-<li><strong>Honour the meaning, not only the menu.</strong></li>
-</ul>
-<p><strong>In practice — a village lunch for visitors.</strong> A coastal village receives eight visitors for a
-farm-to-table lunch. The host family explains beforehand that the matai and the pastor will be welcomed first,
-that visitors will be served after them and that everyone waits for a short blessing. Visitors help carry food
-from the umu, learn the names of the dishes and afterwards ask how the plantation and the reef supply the table.
-<em>Which parts express respect, which hospitality, and what could an unbriefed visitor misunderstand?</em></p>
-
-<h3>Learning activity: Food protocol — "Do and Don't"</h3>
-<p>Decide whether each behaviour is <em>Respectful</em>, <em>Needs guidance</em> or <em>Disrespectful</em>, and
-explain why: a visitor begins eating before the blessing; waits until the hosts invite them to eat; asks about an
-unfamiliar food respectfully; refuses food without explaining politely; interrupts the person presenting the food;
-helps carry food when invited; takes the best portion before others are served.</p>
-
-<h3>Key points</h3>
-<ul>
-<li>In fa'a Samoa, food represents respect, hospitality, collective responsibility and identity.</li>
-<li>Serving chiefs, church leaders and government leaders first reflects social structure and the responsibilities leaders carry.</li>
-<li>The Sunday to'ona'i and other communal meals reinforce family and village bonds.</li>
-<li>Visitors receive meanings as well as meals, which makes briefing and consent essential in agritourism.</li>
+<li><strong>Serving order is observed, not improvised.</strong> If you are a guest, wait to be invited to eat and follow the lead of your hosts.</li>
+<li><strong>Respect includes the quality and quantity of food.</strong> The best portions, the freshest fish and the most carefully prepared dishes go to those being honoured.</li>
 </ul>
 
-<h3>Self-check</h3>
+<h3>Hospitality and generosity</h3>
+<p>Hospitality is one of the first things visitors notice in Samoa, and food is the main way it is expressed. A
+family that receives guests is expected to feed them well, often with more than they can eat. Generosity brings
+honour to the family. Meals are usually communal; eating together as a social act is called
+<em>commensality</em>, and Samoan meals are a very clear example.</p>
+<p>The weekly Sunday feast, the <em>to'ona'i</em>, is the best-known example. After church, families gather for the
+main meal of the week, often prepared in an <em>umu</em> (earth oven). It is a time of rest, thanksgiving and
+togetherness, and it ensures that elders, children and visitors share the same table. Weddings, funerals, title
+ceremonies and church events also depend on food. Generosity is reciprocal: families give, and over time they
+receive. This circulation of food, labour and gifts helps hold the community together.</p>
+
+<h3>Collective responsibility</h3>
+<p>Many tasks behind a meal are shared. Families work their plantations (<em>fa'ato'aga</em>), fish on the reef and
+in the lagoon, gather coconuts, prepare the <em>umu</em> and cook. Responsibilities are often divided by age and
+gender, and village committees may organise food for community events. This teamwork demonstrates <em>tautua</em>
+and strengthens family and community relationships. It has two sides:</p>
 <ul>
-<li>What do fa'aaloalo, alofa and tautua mean, and how does each show up in a meal?</li>
-<li>Name three groups who are traditionally served first at formal meals.</li>
-<li>Why is serving order different on White Sunday?</li>
-<li>Give one strength and one pressure of collective responsibility for food.</li>
+<li><strong>Strength:</strong> nobody is left without food, and knowledge about growing, fishing and cooking is passed on by working together.</li>
+<li><strong>Pressure:</strong> large gatherings and obligations can be costly for families, and preparing food for ceremonies may compete with other household needs.</li>
+</ul>
+
+<h3>Food and Samoan identity</h3>
+<p>For Samoans at home and abroad, food is a marker of identity. A plate of taro, <em>palusami</em> (taro leaves
+baked with coconut cream) or <em>oka</em> (raw fish with citrus and coconut cream) can bring back memories of family
+and village. For the Samoan diaspora in New Zealand, Australia and the United States, cooking an <em>umu</em> or
+sharing a Sunday meal is a way of keeping <em>fa'a Samoa</em> alive far from home. Identity is also tied to the
+environment: traditional Samoan food culture relies on locally grown and harvested root crops, vegetables, fruits
+and seafood — the subject of lesson 5.2.</p>
+
+<h3>The umu: cooking is more than a method</h3>
+<p>The NUS presentation describes the <em>umu</em> as an earth oven that uses heated stones and leaves to slow-cook
+food, preserving nutrients and flavour. Just as importantly, the <em>umu</em> is a social event: it gathers family
+members around a shared task, follows a rhythm of roles and timing, and produces food that is shared with the whole
+household and guests. It is usually prepared in the early morning, especially on Sundays before church, or the day
+before a major event. Each family has its own way; the steps below are an introduction, not a recipe.</p>
+<ol>
+<li><strong>Prepare the fire and the stones.</strong> Firewood is stacked in a shallow pit or on the ground, volcanic stones are placed on top, and the fire burns until the stones are very hot.</li>
+<li><strong>Prepare the food.</strong> Taro, breadfruit and bananas are peeled or cleaned, fish and meat are seasoned or wrapped, and taro leaves are filled with coconut cream and folded into parcels (<em>palusami</em>).</li>
+<li><strong>Clear the embers and arrange the stones.</strong> The burning wood is raked away and the hot stones are spread out evenly.</li>
+<li><strong>Load the oven.</strong> Sturdier foods such as root crops usually go in first, followed by wrapped and more delicate foods; layers of leaves separate food from stones and keep it moist.</li>
+<li><strong>Cover and cook.</strong> The food is covered with more leaves (banana leaves and coconut fronds are common) and cloths or mats to hold in the steam, and cooks slowly, often for an hour or more.</li>
+<li><strong>Open and serve.</strong> The covers are lifted carefully and the food is served first to those being honoured, following the serving order above.</li>
+</ol>
+<p><strong>Roles.</strong> In many families the fire, stones and oven and the main foods are mainly handled by men,
+while women prepare many of the wrapped dishes, the coconut cream and the table, and children and young people help
+with fetching, carrying and cleaning. These roles are flexible and vary between families. Other traditional
+methods include boiling, roasting over an open fire, wrapping food in leaves, preparing raw fish with citrus and
+coconut cream, and fermenting breadfruit for storage; food is shared from woven baskets, leaves and wooden bowls
+(<em>umete</em>).</p>
+
+<h3>Food culture and agritourism</h3>
+<p>Agritourism invites visitors into places where food is grown and shared, so visitors meet food protocols
+directly. Tourism practitioners should:</p>
+<ul>
+<li><strong>Brief visitors before they arrive</strong> — explain how food is served, why leaders are served first and what behaviour is expected;</li>
+<li><strong>respect village protocols and cultural values</strong> — serving order is part of real social life; if it is demonstrated for visitors, the community decides how and says clearly that it is a demonstration;</li>
+<li><strong>let local families and knowledge holders tell their own stories</strong>;</li>
+<li><strong>honour the meaning, not only the menu</strong> — promote traditional foods while protecting their cultural meanings.</li>
+</ul>
+<p><strong>In practice: a village lunch for visitors.</strong> A small agritourism group in a coastal village receives
+eight visitors for a farm-to-table lunch. Before the meal, the host family explains that the village <em>matai</em>
+and the pastor will be welcomed first, that visitors will be served after them and that everyone will wait until a
+short blessing is said. The visitors help carry food from the <em>umu</em> and learn the names of the dishes; after
+the meal the host answers questions about how the plantation and the reef supply the table. <em>Which parts of this
+lunch express respect, which hospitality, and what could be misunderstood by a visitor who had not been
+briefed?</em></p>
+
+<h3>Applied learning activity: observation, role play and scenario</h3>
+<p><strong>1. Observe and identify — "What happens at a to'ona'i?"</strong> During a demonstration (or a recorded
+one), observe the preparation and presentation of food, the use of the <em>umu</em>, the locally grown or harvested
+foods, who prepares and serves, who is welcomed or served first, how food is presented to leaders and visitors, the
+prayer or blessing, how people sit and eat together and how food is shared. For each of these — prayer/blessing,
+food preparation, <em>umu</em>, serving order, serving visitors, sharing food, eating together — note <em>what
+happened</em> and its <em>cultural meaning</em>.</p>
+<p><strong>2. Role play — "Preparing for a to'ona'i".</strong> In groups, take the roles of <em>matai</em>,
+pastor, village representative, host family, untitled men and women, young people serving food, visitors, a farmer
+and a tourism guide. <em>Scenario:</em> a village is hosting eight visitors for a Sunday <em>to'ona'i</em>; they have
+never experienced a Samoan communal meal. Demonstrate: welcoming the visitors; explaining the food; preparing and
+presenting it; acknowledging leaders; serving appropriately; explaining when visitors should eat; sharing the meal;
+and explaining the cultural meaning of the food.</p>
+<p><strong>3. Group activity — the umu.</strong> In groups of four to six, put the six steps of the <em>umu</em> in
+order, identify family roles, discuss why the <em>umu</em> is more than a cooking technique, list at least three
+safety and hygiene practices, and present a short poster or talk. Use the <em>umu</em> group activity template in
+the supplementary materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Food is more than nourishment: Samoan food represents culture, traditions, values and identity.</li>
+<li><em>Fa'a Samoa</em> guides food practices: the <em>aiga</em>, <em>matai</em>, <em>nu'u</em> and <em>lotu</em> influence how food is prepared, served and shared.</li>
+<li>Serving arrangements reflect respect for <em>matai</em>, church leaders, children (on White Sunday) and honoured guests.</li>
+<li>Hospitality shows generosity: sharing food, particularly at the <em>to'ona'i</em>, strengthens relationships and welcomes visitors.</li>
+<li>Families and communities work together to grow, harvest, prepare and share food.</li>
+<li>Foods such as taro, coconut, <em>palusami</em> and <em>oka</em> connect Samoans to their land, sea, ancestors and heritage.</li>
+<li>Sharing traditional food experiences lets visitors appreciate Samoan culture while respecting local customs.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain the meaning of <em>fa'a Samoa</em> and the importance of <em>aiga</em>, <em>matai</em>, <em>nu'u</em> and <em>lotu</em>?</li>
+<li>Can I explain the importance of the <em>to'ona'i</em> and of collective responsibility in food preparation?</li>
+<li>How does sharing food demonstrate love, respect and hospitality?</li>
+<li>How could you share Samoan food culture with visitors through agritourism, and what is one cultural value you will take away from this unit?</li>
 </ul>`,
         video: {
           youtubeId: "6-8PTVWURdY",
@@ -3920,8 +3983,9 @@ helps carry food when invited; takes the best portion before others are served.<
           ],
         },
         aiSummaryPrompt:
-          "Write a short reflection (100–150 words): how does food reflect respect in fa'a Samoa? Use at least two " +
-          "examples from this lesson (for example serving order, the to'ona'i or White Sunday).",
+          "Write a short reflection (100–150 words): how does food express respect, hospitality and collective " +
+          "responsibility in fa'a Samoa? Use at least two examples from this lesson (for example serving order, " +
+          "the to'ona'i, White Sunday or the umu).",
         microQuizzes: [
           {
             id: "m5-l1-mq1",
@@ -3933,126 +3997,190 @@ helps carry food when invited; takes the best portion before others are served.<
       },
       {
         id: "m5-l2",
-        title: "5.2 Land, Sea and Seasons: The Local Ingredients of Samoa",
+        title: "5.2 Traditional Crops (Taro and Coconut) and Their Role",
         content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
 <ul>
 <li>list the main root crops, fruits, leafy vegetables, coconut products and seafood of the traditional Samoan diet;</li>
 <li>explain what each food group contributes to nutrition;</li>
 <li>describe how the plantation, the reef and the forest supply the Samoan table through the year;</li>
 <li>explain how customary land and village rules shape access to food resources;</li>
-<li>identify pressures on local food supply, and why they matter for agritourism.</li>
+<li>identify pressures on local food supply, including climate change, and why they matter for agritourism.</li>
 </ul>
-<p><em>Key terms:</em> talo, ta'amu, ulu, fa'i, niu, fa'ato'aga, customary land, staple food, palolo, sense of place.</p>
 
 <h3>An island food system</h3>
-<p>Samoa is a group of volcanic islands — Upolu and Savai'i and several smaller ones — with warm temperatures,
-high rainfall, fertile soils, coral reefs and lagoons. A traditional village is organised around three zones:</p>
+<p>Samoa is a group of volcanic islands in the tropical Pacific, with two large islands, Upolu and Savai'i, and
+several smaller ones. Warm temperatures, high rainfall, fertile volcanic soils, coral reefs and lagoons give the
+islands a rich natural larder. A traditional village is organised around three zones:</p>
 <ul>
-<li><strong>the sea in front</strong> — reef, lagoon and open ocean, for fish, octopus, shellfish and seaweed;</li>
-<li><strong>the village in the middle</strong> — houses, family gardens, coconut palms and fruit trees;</li>
-<li><strong>the plantation and forest behind</strong> — the fa'ato'aga, with root crops and bananas, and the forest, for timber, leaves and wild foods.</li>
+<li><strong>the sea in front</strong> — reef, lagoon and open ocean, from which fish, octopus, shellfish and seaweed are gathered;</li>
+<li><strong>the village in the middle</strong> — houses, family gardens, coconut palms and fruit trees close to the home;</li>
+<li><strong>the plantation and forest behind</strong> — the <em>fa'ato'aga</em>, where root crops, bananas and other food crops are grown, and the forest, which supplies timber, leaves and wild foods.</li>
 </ul>
-<p>A traditional meal is the end of a short chain that starts a few hundred metres from where it is eaten. This
-link between food and place is sometimes called <strong>terroir</strong> or <strong>sense of place</strong>. In
-Samoa it is not guaranteed by a label; it is held in family knowledge and in the village rules that govern land
-and sea.</p>
+<p>A traditional meal is the end of a short chain that starts a few hundred metres from where it is eaten. This link
+between food and its place is sometimes called <em>terroir</em> or <em>sense of place</em>. In Samoa it is not
+guaranteed by a label; it is held in family knowledge and in the village rules that govern land and sea.</p>
 
-<h3>Root crops: the energy foods</h3>
+<h3>Taro (talo)</h3>
+<p>Taro (<em>Colocasia esculenta</em>) is one of Samoa's most important traditional staple foods. It is grown in
+family plantations and provides energy for everyday meals and special occasions.</p>
 <ul>
-<li><strong>Talo (taro)</strong> — the best-known staple; the corm is boiled or baked in the umu, and taro is a prestige food in many ceremonies.</li>
-<li><strong>Ta'amu (giant taro)</strong> — a large, hardy root crop.</li>
-<li><strong>Ulu (breadfruit)</strong> — a tree crop baked, boiled or fried; traditionally some was fermented and stored in pits for lean times.</li>
-<li><strong>Fa'i (bananas)</strong> — eaten green (boiled or baked) and ripe.</li>
-<li><strong>Ufi (yams)</strong> and other root crops complement these staples.</li>
+<li><strong>Food and nutrition:</strong> taro provides carbohydrates for energy, fibre and some minerals.</li>
+<li><strong>Traditional cooking:</strong> the corm is boiled or cooked in the <em>umu</em>.</li>
+<li><strong>Taro leaves (<em>lu'au</em>):</strong> young leaves are cooked with coconut cream to prepare <em>palusami</em>.</li>
+<li><strong>Cultural importance:</strong> taro is a prestige food, served at family gatherings, celebrations and ceremonies.</li>
+<li><strong>Family livelihoods:</strong> families grow taro for household use, sharing and selling at local markets.</li>
 </ul>
-<p><strong>A lesson in resilience — the taro blight of 1993.</strong> Taro was Samoa's main staple and an export
-crop until taro leaf blight spread rapidly across the islands in 1993 and devastated production. Farmers and
-researchers responded with new crops and resistant varieties, and families relied more on bananas, breadfruit and
-giant taro. The lesson: a food system that depends on one crop is fragile, and traditional diversity is a form of
-food security.</p>
+<p>Other staples complement taro: <em>ta'amu</em> (giant taro), <em>ulu</em> (breadfruit, baked, boiled or fried,
+and traditionally also fermented and stored in pits to help families through lean times), <em>fa'i</em> (bananas,
+eaten green or ripe) and <em>ufi</em> (yams). Tree crops such as breadfruit and coconut give a lasting source of food
+for relatively little labour.</p>
+<p><strong>A lesson in resilience: the taro blight of 1993.</strong> Taro was Samoa's main staple and an export crop
+until taro leaf blight spread rapidly across the islands in 1993 and devastated production. Farmers and researchers
+responded with new crops and resistant varieties, and families relied more on bananas, breadfruit and giant taro.
+The episode shows that a food system that depends on one crop is fragile, and that traditional diversity is a form
+of food security.</p>
+
 <div class="micro-quiz-slot" data-micro-quiz-id="m5-l2-mq1"></div>
 
-<h3>Leaves, fruits, coconut and the sea</h3>
-<p>Taro leaves (<em>lu'au</em>) are a staple vegetable — cooked with coconut cream and wrapped, they become
-<strong>palusami</strong>. Papaya, mango, pineapple, bananas and citrus add vitamins and variety. The simple
-three-part pattern: <strong>root crops for energy, fruits and vegetables for vitamins, seafood for protein and
-minerals such as iron</strong>.</p>
-<p>The <strong>coconut</strong> (<em>niu</em>) is at the heart of the kitchen: drinking water, coconut cream,
-cooking oil, leaves, shells and fibre, and copra as a cash product. Coconut cream and oil are nutritious but
-energy-dense; in a traditional diet they flavoured fibre-rich meals balanced by physical work — used in large
-quantities with processed foods and little exercise, they add to weight gain.</p>
-<p>From the <strong>sea</strong> come fish, octopus, shellfish, crabs and seaweed, gathered on the reef at low
-tide, by net, line and trap, and by deep-sea fishing. The <strong>palolo</strong>, a marine worm that rises from
-the reef once a year (usually October or November, a few nights after the full moon), shows how food, the moon and
-the seasons are tied together in local knowledge. Under community-based fisheries management, many villages make
-bylaws and set aside reserves. Pigs (<em>pua'a</em>) and chickens (<em>moa</em>) are closely associated with
-feasts and gifts and were traditionally eaten less often than vegetables and seafood.</p>
+<h3>Coconut (niu): the tree of life</h3>
+<p>Coconut (<em>Cocos nucifera</em>) is often called the tree of life because almost every part has a practical use
+in Samoan households:</p>
+<ul>
+<li><strong>coconut water</strong> — a refreshing natural drink;</li>
+<li><strong>coconut cream</strong> — squeezed from grated flesh, used in <em>palusami</em>, fish dishes and desserts;</li>
+<li><strong>coconut oil</strong> — used for cooking and traditional skin and hair care;</li>
+<li><strong>leaves</strong> — woven into baskets, mats and other household items;</li>
+<li><strong>shells and fibre</strong> — household materials and other practical uses;</li>
+<li><strong>family income</strong> — dried coconut (copra) has long been a cash product.</li>
+</ul>
+<p>Coconut cream and oil provide energy but are high in saturated fat. A traditional diet used them as flavouring in
+meals rich in vegetables and fibre, balanced by physical work; they should be used in appropriate amounts as part of
+a balanced diet (see lesson 5.3).</p>
 
-<h3>Land, tenure and who decides</h3>
-<p>About four-fifths of land in Samoa is <strong>customary land</strong>, held by families under the authority of
-their matai and not bought and sold like freehold property. A family decides what is grown and who may enter; a
-farm visit usually needs agreement from the family or village; and benefits must be shared in ways they find fair.
-<strong>You cannot design a farm-to-table experience on customary land without the consent of the people who hold
-it.</strong></p>
-
-<h3>Seasons, climate risk and pressures</h3>
-<p>Samoa has a wetter season (about November–April, overlapping with the cyclone season) and a drier season
-(about May–October). Cyclones in 1990 and 1991 showed how quickly crops, breadfruit trees and reefs can be
-damaged; climate change adds heavier storms, drought, warmer seas and rising seas. Local food supply is also under
-pressure from cheap imports, young people moving away from the plantation, the time cost of fresh food and
-environmental damage. Markets such as the Fugalei Fresh Produce Market in Apia show the other side: places where
-growers sell directly and visitors can meet producers.</p>
-
+<h3>The role of taro and coconut in Samoan life</h3>
 <table>
-<thead><tr><th>Food group</th><th>Examples</th><th>Main contribution</th><th>Cultural note</th></tr></thead>
+<thead><tr><th>Area</th><th>Taro</th><th>Coconut</th></tr></thead>
 <tbody>
-<tr><td>Root crops and starchy fruits</td><td>talo, ta'amu, ulu, fa'i, ufi</td><td>Carbohydrates, energy, fibre</td><td>Staples at daily meals and feasts</td></tr>
-<tr><td>Leafy vegetables</td><td>lu'au, garden greens</td><td>Vitamins, minerals, fibre</td><td>Palusami is a signature dish</td></tr>
-<tr><td>Fruits</td><td>papaya, mango, pineapple, banana, citrus</td><td>Vitamins, fibre</td><td>Eaten fresh, in desserts, as snacks</td></tr>
-<tr><td>Seafood</td><td>fish, octopus, shellfish, seaweed, palolo</td><td>Protein, minerals such as iron</td><td>Seasonal and community-managed</td></tr>
-<tr><td>Coconut products</td><td>drinking nut, cream, oil</td><td>Energy, flavour</td><td>Used in many dishes; portion size matters</td></tr>
-<tr><td>Animal foods</td><td>pork, chicken</td><td>Protein, fat</td><td>Linked to ceremonies and festive meals</td></tr>
+<tr><td>Nutrition</td><td>Provides energy and fibre</td><td>Provides energy and fat</td></tr>
+<tr><td>Food preparation</td><td>Boiled, baked and cooked in the <em>umu</em></td><td>Used for cream, water and oil</td></tr>
+<tr><td>Culture</td><td>Important in ceremonies and feasts</td><td>Essential in traditional food preparation</td></tr>
+<tr><td>Economy</td><td>Grown for family use and sale</td><td>Used for household products and income</td></tr>
+<tr><td>Agritourism</td><td>Visitors can experience taro planting and harvesting</td><td>Visitors can learn coconut harvesting and cream preparation</td></tr>
 </tbody>
 </table>
 
-<h3>Why this matters for agritourism</h3>
+<h3>The wider table: leaves, fruit, sea and festive foods</h3>
+<table>
+<thead><tr><th>Food group</th><th>Examples</th><th>Main contribution</th><th>Cultural note</th></tr></thead>
+<tbody>
+<tr><td>Root crops and starchy fruits</td><td><em>talo, ta'amu, ulu, fa'i, ufi</em></td><td>Carbohydrates, energy, fibre</td><td>Staples at daily meals and feasts</td></tr>
+<tr><td>Leafy vegetables</td><td>Taro leaves (<em>lu'au</em>) and garden greens</td><td>Vitamins, minerals, fibre</td><td><em>Palusami</em> is a signature dish</td></tr>
+<tr><td>Fruits</td><td>Papaya, mango, pineapple, banana, citrus</td><td>Vitamins, fibre</td><td>Eaten fresh, in desserts and as snacks</td></tr>
+<tr><td>Seafood</td><td>Fish, octopus, shellfish, seaweed, <em>palolo</em></td><td>Protein, minerals such as iron</td><td>Seasonal and community-managed</td></tr>
+<tr><td>Coconut products</td><td>Drinking nut, cream, oil</td><td>Energy, flavour</td><td>Used in many dishes; portion size matters</td></tr>
+<tr><td>Animal foods</td><td>Pork (<em>pua'a</em>), chicken (<em>moa</em>)</td><td>Protein, fat</td><td>Closely linked to ceremonies and festive meals</td></tr>
+</tbody>
+</table>
+<p>The <em>palolo</em>, a marine worm that rises from the reef once a year (usually in October or November, a few
+nights after the full moon), shows how food, the moon and the seasons are tied together in local knowledge. Under
+Samoa's community-based fisheries management approach, villages make bylaws, set aside reserves and decide who may
+fish and what they may take — customary governance protecting food resources.</p>
+
+<h3>Land, tenure, seasons and pressures</h3>
+<p>About four-fifths of land in Samoa is customary land, held by families under the authority of their
+<em>matai</em> and not bought and sold like freehold property. A family decides what is grown on its land and who may
+enter it, so a farm visit or plantation tour usually needs agreement from the family or village, and benefits need
+to be shared in ways they find fair. <strong>You cannot design a farm-to-table experience on customary land without
+the consent of the people who hold it.</strong></p>
+<p>Samoa has a wetter season from about November to April, overlapping with the cyclone season, and a drier season
+from about May to October; severe cyclones in 1990 and 1991 showed how quickly crops, breadfruit trees and reefs can
+be damaged. Other pressures on local food supply include competition from cheap, storable imports, fewer people
+working the plantation as young people move for education and work, the time needed to grow and cook fresh food,
+and storms, disease and reef damage. Markets such as the Fugalei Fresh Produce Market in Apia show the other side:
+places where growers sell directly to consumers and visitors can meet food producers.</p>
+
+<h3>Taro and coconut in agritourism</h3>
+<p>Agritourism operators can organise plantation tours that show how taro is planted and harvested, demonstrate how
+coconut cream is traditionally prepared, introduce visitors to dishes such as <em>palusami</em>, explain the cultural
+and nutritional importance of these crops, and encourage visitors to buy local produce. Good practice: show the full
+chain (sea, plantation, kitchen, table), name the people, follow the seasons and respect land and sea rules.</p>
+<p><strong>In practice: from plantation to table.</strong> A family welcomes visitors to their plantation and
+introduces them to taro and coconut trees. Visitors learn how taro is harvested, how coconut cream is prepared and
+how both are used to make <em>palusami</em>, and then share the meal with the host family. The host says clearly
+which areas are family gardens that visitors may enter, and which are not. <em>What does a visitor learn about the
+sense of place on this walk? What would you ask the family before including it in a tourism programme?</em></p>
+
+<h3>Climate change and sustainability</h3>
+<p><strong>Climate change</strong> refers to long-term changes in temperature, rainfall, sea levels and weather
+patterns, which affect farming, fishing, food production and tourism. <strong>Sustainability</strong> means using
+natural resources responsibly so that they meet people's needs today without reducing the ability of future
+generations to meet theirs. Climate change can affect taro, coconut and the whole food system through:</p>
 <ul>
-<li>Show the full chain: sea, plantation, kitchen and table.</li>
-<li>Name the people: the family, the village and the person who taught the recipe.</li>
-<li>Follow the seasons: serve what is in season rather than relying on imports.</li>
-<li>Respect land and sea rules: ask first, follow village bylaws, avoid damaging gardens or reefs.</li>
+<li><strong>higher temperatures</strong> affecting crop growth and livestock;</li>
+<li><strong>heavy rainfall and flooding</strong> damaging plantations and roads and washing away fertile soil;</li>
+<li><strong>drought</strong> reducing water for crops and animals;</li>
+<li><strong>cyclones and strong winds</strong> destroying coconut trees, taro, fruit trees and infrastructure;</li>
+<li><strong>sea-level rise and saltwater intrusion</strong> affecting coastal gardens and freshwater supplies;</li>
+<li><strong>changing ocean conditions</strong> affecting fish and other marine food resources;</li>
+<li><strong>pests and diseases</strong> under changing conditions, and higher food prices and food insecurity when crops are damaged.</li>
 </ul>
-<p><strong>In practice — a plantation walk.</strong> A family farm invites visitors to walk the plantation before
-lunch: taro and giant taro at different stages, a breadfruit tree, banana plants, how the family decides what to
-plant and how the village protects the lagoon. Visitors help harvest taro leaves, and the host says clearly which
-areas are family gardens visitors may enter and which are not.</p>
 
-<h3>Learning activity: Food map and seasonal calendar</h3>
-<p>For ten local foods (e.g. coconut, taro, banana, breadfruit, cassava, tuna, reef fish, octopus, taro leaves,
-papaya), note the main source (land/plantation or sea), who produces or collects it, its season and its food group
-(Worksheet C). Then, with a family member or neighbour, list five foods and the months when they are best
-available.</p>
+<h3>Traditional knowledge, modern practice and food solutions</h3>
+<table>
+<thead><tr><th>Traditional practices</th><th>Modern sustainable practices</th></tr></thead>
+<tbody>
+<tr><td>Growing different crops together</td><td>Compost and organic fertilisers</td></tr>
+<tr><td>Seasonal planting and harvesting knowledge</td><td>Collecting and storing rainwater; better soil and water management</td></tr>
+<tr><td>Traditional preservation (drying, smoking, fermenting)</td><td>Improved food storage and processing; food safety and hygiene</td></tr>
+<tr><td>Selecting crops suited to local environments</td><td>Climate-resilient crop varieties; agroforestry and mixed cropping</td></tr>
+<tr><td>Protecting family plantations and natural resources</td><td>Sustainable fishing and farming; renewable energy such as solar</td></tr>
+<tr><td>Sharing knowledge between generations through <em>aiga</em> and <em>nu'u</em></td><td>Climate-smart farming</td></tr>
+</tbody>
+</table>
+<p>Combining traditional knowledge with modern science and technology can strengthen Samoa's food security and
+protect traditional crops. Practical food solutions include planting more taro, coconut and other locally adapted
+crops; composting and tree planting; rainwater harvesting; buying local produce; reducing food waste and reusing
+by-products; protecting forests, rivers, reefs and coasts; and developing local food products. For agritourism these
+solutions can themselves become visitor experiences: farm tours, food-growing activities, composting demonstrations
+and workshops on local food preservation.</p>
 
-<h3>Self-check</h3>
+<h3>Applied learning activity: from local food map to food waste challenge</h3>
+<ol>
+<li><strong>Local food map</strong> — identify local foods, where they come from, who produces or collects them, their availability and their food group.</li>
+<li><strong>Seasonal food calendar</strong> — record when five local foods are most available and compare with a family member, neighbour or classmate.</li>
+<li><strong>Protecting local foods</strong> — discuss which local food is under pressure and suggest practical ways to protect it.</li>
+<li><strong>Food waste challenge</strong> — identify common sources of food waste at home, school, farms or tourism businesses; suggest three ways to reduce it and explain the environmental and economic benefits.</li>
+</ol>
+
+<h3>Key takeaways</h3>
 <ul>
-<li>Which three zones structure a traditional Samoan village food system?</li>
-<li>What does each of root crops, vegetables and fruits, and seafood mainly provide?</li>
-<li>Why did the 1993 taro blight matter for food security?</li>
-<li>Why must agritourism planners ask permission before using customary land?</li>
+<li>Taro (<em>talo</em>) is a traditional staple that provides energy and fibre and is central to meals, gatherings and ceremonies.</li>
+<li>Coconut (<em>niu</em>) is the tree of life: its parts are used for food, cooking, household materials, traditional practices and income.</li>
+<li>Taro and coconut support livelihoods and cultural identity, and offer agritourism opportunities such as plantation tours and cooking demonstrations.</li>
+<li>Climate change threatens traditional crops through heat, drought, flooding, cyclones and saltwater intrusion.</li>
+<li>Traditional knowledge (seasonal planting, mixed cropping, preservation) and sustainable farming (composting, rainwater harvesting, resilient crops) protect the future food supply.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain the importance of taro and identify the different uses of coconut?</li>
+<li>Why does customary land matter when planning a farm visit?</li>
+<li>How can climate change affect the availability of traditional Samoan foods, and what can farmers do about it?</li>
+<li>How can young people help preserve traditional crops and promote sustainable agriculture?</li>
 </ul>`,
         aiSummaryPrompt:
-          "Write a short summary (100–150 words): name three Samoan staple foods with the main nutrition benefit " +
-          "of each, and explain in one or two sentences what a visitor would learn about the \"sense of place\" on " +
-          "a plantation walk.",
+          "Write a short summary (100–150 words): why are taro and coconut important to Samoan food, culture and " +
+          "livelihoods, and how can traditional knowledge and sustainable practices protect them from climate change?",
         microQuizzes: [
           {
             id: "m5-l2-mq1",
-            question: "What did the 1993 taro leaf blight show about Samoa's food system?",
+            question: "What did the 1993 taro leaf blight teach about Samoa's food system?",
             options: [
-              "Dependence on one crop is fragile, and crop diversity is a form of food security",
-              "Taro cannot be grown in Samoa",
-              "Imported food is always more reliable than local food",
-              "Breadfruit is more vulnerable to disease than taro",
+              "That a food system relying on one crop is fragile, and crop diversity is a form of food security",
+              "That taro cannot be grown in Samoa at all",
+              "That imported rice is always the safest staple",
+              "That breadfruit and bananas were no longer eaten",
             ],
             correctIndex: 0,
           },
@@ -4060,140 +4188,162 @@ available.</p>
       },
       {
         id: "m5-l3",
-        title: "5.3 The Umu and the Samoan Table: Food Preparation, Ceremony and Food Heritage",
+        title: "5.3 Samoan Food and Nutrition",
         content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
 <ul>
-<li>describe the umu (earth oven) cooking method step by step, including the roles people play;</li>
-<li>name and describe several traditional Samoan dishes and the occasions on which they are served;</li>
-<li>explain the role of food in ceremonies and exchanges, including the Sunday feast;</li>
-<li>explain why food knowledge is living cultural heritage, and what threatens it;</li>
-<li>use the open, adapted or private test to decide what could be shared with visitors.</li>
+<li>explain why the traditional Samoan diet is regarded as nutritious, and where it needs a more careful look;</li>
+<li>describe the nutrition transition in Samoa and its main causes;</li>
+<li>identify obesity, type 2 diabetes, hypertension and heart disease as health outcomes linked to dietary change;</li>
+<li>explain the risk of losing traditional knowledge of farming, fishing and cooking;</li>
+<li>propose healthy practical choices based on local foods, without blaming individuals.</li>
 </ul>
-<p><em>Key terms:</em> umu, palusami, oka, to'ona'i, fa'alavelave, 'ava, intangible cultural heritage, staged authenticity.</p>
 
-<h3>Cooking is more than a method</h3>
-<p>The NUS presentation describes the umu as an earth oven that uses heated stones and leaves to slow-cook food,
-preserving nutrients and flavour. That is correct, but the most important point is that <strong>the umu is also a
-social event</strong>: it gathers family members around a shared task, follows a rhythm of roles and timing, and
-produces food shared with the whole household and guests. Other methods sit alongside it: boiling, roasting over
-fire or hot stones, wrapping food in leaves, preparing raw fish with citrus and coconut cream, and fermenting
-breadfruit for storage. Food is served from woven baskets, leaves and wooden bowls (<em>umete</em>).</p>
+<h3>What made the traditional diet nutritious?</h3>
+<p>Traditional Samoan food is based on fresh, local and seasonal ingredients. A typical meal combines a starchy root
+crop or breadfruit, a leafy vegetable, fish or other seafood, and fruit, with coconut as a flavouring. The NUS
+presentation summarises the pattern as root crops for carbohydrates and energy, fresh fruits and vegetables for
+vitamins, and fresh seafood for protein and minerals such as iron. Key features were:</p>
+<ul>
+<li><strong>Whole, unprocessed foods</strong> — foods went from garden or sea to the kitchen with little processing.</li>
+<li><strong>Variety</strong> — root crops, leaves, fruits and seafood supplied energy, vitamins, protein and minerals.</li>
+<li><strong>Fibre</strong> — root crops, fruits and vegetables support healthy digestion.</li>
+<li><strong>Low added sugar and salt</strong> — flavour came from coconut, citrus, herbs, smoke and leaves.</li>
+<li><strong>Gentle cooking</strong> — the <em>umu</em>, boiling and steaming used little added fat and kept nutrients and flavour.</li>
+<li><strong>Physical activity</strong> — gardening, fishing, carrying and cooking meant that most people were active every day.</li>
+</ul>
+<p>The NUS presentation puts it this way: traditional meals were balanced with physical activity, which supported
+strong bodies and helped prevent diet-related illness. The pathway from plate to health is:
+<strong>Food → Nutrients → Digestion → Absorption → Transportation → Utilisation → Health</strong>.</p>
+<p><strong>A more careful look.</strong> It is easy to romanticise the past. Coconut cream, pork and feast foods are
+energy-dense, so moderation, activity and the overall pattern mattered; traditional life was not free of illness or
+hardship; and a diet is a pattern, not a single food — it is the mix of foods, portion sizes and lifestyle that
+determines health.</p>
 
-<h3>The umu step by step</h3>
-<p>An umu is usually prepared in the early morning, especially on Sundays before church, or the day before a major
-event. Each family has its own way — treat this as an introduction, not a recipe.</p>
-<ol>
-<li><strong>Prepare the fire and the stones</strong> — firewood is stacked in a shallow pit or on the ground, volcanic stones are placed on top, and the fire burns until the stones are very hot.</li>
-<li><strong>Prepare the food</strong> — taro, breadfruit and bananas are peeled or cleaned, fish and meat seasoned or wrapped, and taro leaves filled with coconut cream and folded into palusami parcels.</li>
-<li><strong>Clear the embers and arrange the stones</strong> — burning wood is raked away and the hot stones spread evenly.</li>
-<li><strong>Load the oven</strong> — sturdier foods such as root crops first, then wrapped and more delicate items, with layers of leaves separating food from stones.</li>
-<li><strong>Cover and cook</strong> — banana leaves, coconut fronds and cloths or mats hold in the steam; the umu cooks slowly, often for an hour or more.</li>
-<li><strong>Open and serve</strong> — the covers are lifted carefully and food is served first to those being honoured (Lesson 5.1).</li>
-</ol>
-<p><strong>Roles.</strong> In many families men mainly prepare the fire, stones and oven, women prepare many
-wrapped dishes, the coconut cream and the table, and young people fetch, carry and clean. Roles are flexible and
-are part of what young people learn by taking part. <strong>Why people value it:</strong> slow steaming uses very
-little added fat, keeps juices and flavour, gives a smoky, earthy taste and feeds many people at once.
-<strong>Safety:</strong> hot stones and open fires carry a real risk of burns — anyone leading an umu for visitors
-must keep a safe distance, prepare food hygienically and manage children carefully.</p>
+<h3>The nutrition transition</h3>
+<p>In recent decades Samoa, like many Pacific countries, has experienced a <em>nutrition transition</em>: a shift
+from traditional diets of local foods towards diets with many imported and processed foods, such as tinned corned
+beef (<em>pisupo</em>), instant noodles, white rice and bread, fatty cuts of imported meat and sugary drinks.
+Imported products have partly replaced locally produced fruits, vegetables and meat. The drivers are not simply a
+matter of personal choice:</p>
+<table>
+<thead><tr><th>Driver</th><th>What it means</th></tr></thead>
+<tbody>
+<tr><td>Imports and trade</td><td>Imported foods became widely available and often cheap, especially shelf-stable and fatty products</td></tr>
+<tr><td>Cash economy</td><td>Families rely more on cash income and shops, and less on subsistence production</td></tr>
+<tr><td>Time and convenience</td><td>Processed food is quick to prepare; traditional food takes time to grow, harvest and cook</td></tr>
+<tr><td>Urbanisation and migration</td><td>People moving to Apia or overseas have less land and fewer chances to garden or fish</td></tr>
+<tr><td>Reduced physical activity</td><td>Motor transport and desk work reduce daily energy use</td></tr>
+<tr><td>Marketing and food environment</td><td>Shops, advertising and school canteens may promote processed food more than local produce</td></tr>
+<tr><td>Cost and availability of local foods</td><td>Fresh fish and local vegetables can be more expensive or harder to find than imports</td></tr>
+</tbody>
+</table>
+
 <div class="micro-quiz-slot" data-micro-quiz-id="m5-l3-mq1"></div>
 
-<h3>A table of Samoan dishes</h3>
+<h3>Health consequences</h3>
+<p>A diet high in processed foods, sugar, salt and unhealthy fats, combined with lower physical activity, raises the
+risk of <em>non-communicable diseases</em> (NCDs): <strong>obesity</strong>, <strong>type 2 diabetes</strong>,
+<strong>hypertension (high blood pressure)</strong> and <strong>heart disease</strong>. These conditions burden
+individuals, families, communities and the health system. Over three decades of population surveys, for example,
+obesity among Samoan men aged 25 to 64 was reported to rise from about 28% in 1978 to about 53% in 2013, with levels
+among women higher still. Survey methods and definitions differ between studies, so treat any single figure with
+care and check the most recent national survey (for example WHO STEPS and the Samoa Demographic and Health Survey)
+before quoting numbers.</p>
+<p><strong>A note on language:</strong> obesity and diabetes have many causes, including genetics, history, poverty,
+food prices and lifestyle. Use respectful language and focus on conditions and solutions — healthy choices and
+supportive environments — not on blaming individuals.</p>
+
+<h3>Cultural consequences: losing knowledge</h3>
+<p>The NUS presentation highlights that younger generations risk losing knowledge of traditional farming, fishing and
+cooking practices. When traditional foods are no longer regularly grown, prepared or shared, skills that are learned
+by doing may not pass on; food-related language, stories and names of crops, fishing grounds and seasons may
+disappear; fewer crop varieties are grown; and connections between food, family, culture and place weaken. Health
+and culture cannot be separated: a strategy that improves nutrition without respecting culture is unlikely to last,
+and one that preserves culture without caring about health is incomplete.</p>
+
+<h3>Case study: the turkey tail policy</h3>
+<p>Turkey tails are a fatty cut of poultry that was cheap and widely imported to Pacific countries, including Samoa.
+In 2007, concerned about obesity and related disease, Samoa banned their import. When Samoa negotiated to join the
+World Trade Organization, the ban became a trade issue and Samoa agreed to remove it as part of its accession
+(accession took place in 2012, and the import ban was repealed in 2013). The government then used other tools,
+including import duties and nutrition policy and education. The case shows that price and availability shape diets
+as much as culture and taste; that governments may use bans, taxes, education or support for local foods, each with
+costs and benefits; that public health goals can conflict with trade rules and commercial interests; and that local
+foods compete poorly if they cost more than cheap imports. <em>Which policy tools would you choose to promote
+healthier eating while respecting culture and livelihoods, and why?</em></p>
+
+<h3>A traditional and a modern plate</h3>
+<p>A simplified teaching comparison — not a statement that every traditional meal is healthy or every modern meal
+is not:</p>
 <table>
-<thead><tr><th>Dish</th><th>Main ingredients</th><th>How it is made</th><th>Typical occasion</th></tr></thead>
+<thead><tr><th>Aspect</th><th>Traditional meal (<em>umu</em>-baked taro, fish, <em>palusami</em>, fruit)</th><th>Modern processed meal (instant noodles, tinned meat, sugary drink)</th></tr></thead>
 <tbody>
-<tr><td>Palusami</td><td>Taro leaves, coconut cream</td><td>Leaves filled with cream, wrapped and baked in the umu</td><td>Sunday meal, feasts</td></tr>
-<tr><td>Umu-baked root crops</td><td>Taro, breadfruit, bananas, giant taro</td><td>Baked in the earth oven</td><td>Everyday and ceremonial meals</td></tr>
-<tr><td>Oka</td><td>Raw fish, citrus juice, coconut cream, onion</td><td>Fish marinated in citrus, mixed with coconut cream</td><td>Meals, guests</td></tr>
-<tr><td>Baked pork or chicken</td><td>Pork or chicken</td><td>Cooked in the umu</td><td>Feasts, ceremonies</td></tr>
-<tr><td>Koko Samoa</td><td>Roasted local cocoa, hot water, sugar</td><td>Roasted cocoa ground, shaped into balls and dissolved in hot water</td><td>Breakfast and everyday drink</td></tr>
-<tr><td>Panipopo</td><td>Flour, sugar, coconut cream</td><td>Sweet bread rolls baked in coconut cream</td><td>Breakfast, church events</td></tr>
+<tr><td>Processing</td><td>Fresh or lightly prepared</td><td>Highly processed and packaged</td></tr>
+<tr><td>Fibre and vitamins</td><td>Higher: root crops, leaves, fruit</td><td>Usually lower</td></tr>
+<tr><td>Added sugar and salt</td><td>Low</td><td>Often high</td></tr>
+<tr><td>Fat</td><td>From coconut and fish; moderate in typical portions</td><td>Often higher in saturated fat</td></tr>
+<tr><td>Cost</td><td>Depends on whether grown at home or bought</td><td>Often cheap per serving</td></tr>
+<tr><td>Preparation</td><td>Slower, shared task</td><td>Quick, often eaten alone</td></tr>
+<tr><td>Social and cultural value</td><td>High: shared, local, tied to knowledge</td><td>Low</td></tr>
+<tr><td>Environmental footprint</td><td>Local, low packaging</td><td>Imported, packaged, higher waste</td></tr>
 </tbody>
 </table>
-<p>Food culture adapts: <em>pisupo</em> (tinned corned beef) is now common and sometimes added to palusami, and
-<em>sapasui</em>, a noodle dish with Chinese influence, is served at celebrations. These adaptations are part of
-living heritage, but they also raise health questions (Lesson 5.4).</p>
 
-<h3>Food in ceremony and exchange</h3>
+<h3>Healthy choices based on local foods</h3>
+<p>"Back to traditional food" is a growing idea across the Pacific. Practical steps include:</p>
 <ul>
-<li><strong>The Sunday feast (to'ona'i)</strong> — the main meal of the week after church, often cooked in the umu.</li>
-<li><strong>Life events</strong> — weddings, funerals, the bestowal of a matai title and church events are marked with large shared meals.</li>
-<li><strong>Family exchanges (fa'alavelave)</strong> — relatives contribute food, fine mats (<em>'ie toga</em>), money and labour, and gifts are returned in due course: an obligation as well as a source of pride.</li>
-<li><strong>The 'ava ceremony</strong> — the ceremonial drink of 'ava (kava) is served in strict order of rank, setting the tone of respect.</li>
-<li><strong>Church occasions</strong> — White Sunday, Christmas and fundraising events involve special foods and shared meals.</li>
+<li>fill more of the plate with vegetables, leafy greens, fruit and fish, with root crops such as taro and breadfruit as the energy food;</li>
+<li>use coconut cream and oil in moderate amounts, and choose baking, steaming or boiling over frequent frying;</li>
+<li>drink water and unsweetened drinks instead of sugary drinks;</li>
+<li>keep processed and tinned foods for occasional use, and look for lower-salt options;</li>
+<li>plant a home or community garden, even a small one;</li>
+<li>stay active through walking, gardening, fishing and sport;</li>
+<li>follow the national dietary guidelines and advice from the Ministry of Health or a nutrition professional for individual needs.</li>
 </ul>
-<p>Because these events cost money and effort, a visitor experience should never reduce a ceremony to a menu.</p>
+<p><em>This is general educational information, not personal medical advice.</em> Individual choices work best when
+the wider environment supports them: affordable local produce, accessible markets, school canteens with healthy
+meals, and community events that include local foods. Policies, businesses and agritourism can all contribute —
+agritourism promotes local foods to visitors and communities, builds traditional cooking and farming skills, creates
+income for farmers and encourages hotels and restaurants to buy local produce (lesson 5.5).</p>
 
-<h3>Food as living heritage</h3>
-<p>UNESCO uses the term <strong>intangible cultural heritage</strong> for living knowledge, skills and practices
-passed from one generation to the next. The palusami recipe is only a small part of it: heritage also includes
-selecting the stones, building the fire, judging when the umu is ready, wrapping the leaves, sharing the food in
-the right order and saying the words of thanks. It is fragile when knowledge is not passed on, when practices are
-shortened or staged, or when materials change (foil for leaves, gas for stones, tinned for fresh). Culture is not a
-museum — the important question is <strong>who decides, and whether the community benefits</strong>.</p>
+<h3>Applied learning activity: from traditional meal to food diary</h3>
+<ol>
+<li><strong>Traditional meal vs fast food</strong> — compare a traditional Samoan meal with a modern fast-food meal: ingredients; vegetables, fruit, fibre and protein; sugar, salt and fat; cost and availability; family, culture and hospitality.</li>
+<li><strong>Class debate</strong> — motion: <em>"Returning to traditional Samoan foods and food practices is the best way to improve health in Samoa today."</em> Team A agrees, Team B disagrees; discuss nutrition, cost, availability, family and culture, modern food choices and health.</li>
+<li><strong>Healthy eating poster</strong> — "Healthy Eating in Samoa Today": a healthy plate using local foods, one tip for families and one for schools (in English or Samoan).</li>
+<li><strong>Three-day food diary</strong> — record everything you eat and drink, who you ate with and where it came from, and mark each item as <em>local and fresh</em>, <em>local and processed</em> or <em>imported and processed</em>. The purpose is to understand your food environment, not to judge.</li>
+</ol>
 
-<h3>What can be shared with visitors? The open, adapted and private test</h3>
-<table>
-<thead><tr><th>Circle</th><th>Question</th><th>Examples for discussion</th></tr></thead>
-<tbody>
-<tr><td>Open</td><td>Is this open to sharing with visitors as it is?</td><td>A palusami cooking demonstration or an umu meal prepared for visitors; a plantation walk; tasting koko Samoa</td></tr>
-<tr><td>Adapted</td><td>Can it be shared only in a modified form?</td><td>A shortened welcome with food; an 'ava ceremony explained clearly as a demonstration; a lunch inspired by a feast</td></tr>
-<tr><td>Private</td><td>Is it private or sacred?</td><td>Title-bestowal ceremonies, funeral meals, family protocols and any practice the family or village asks to keep private</td></tr>
-</tbody>
-</table>
-<p>The right answer always comes from the family and village that hold the practice, not from a tour operator or a
-textbook. This connects to <strong>staged authenticity</strong> (Dean MacCannell): a performance that looks like
-everyday life but is arranged for visitors. Staging is not wrong — a cooking class is staged — but it becomes a
-problem when it is hidden, or when private life is exposed without agreement. Honest labelling ("this is a
-demonstration prepared for visitors") protects guests and hosts.</p>
-
-<h3>Women, men, youth and elders</h3>
-<p>Elders hold knowledge of how things used to be done; women often hold deep knowledge of gardens, reef gathering,
-wrapped dishes and everyday cooking; men often lead umu preparation and plantation work; and young people carry the
-future of the practice. Agritourism is fairer and more sustainable when all of these groups take part in planning,
-are paid for their work and are credited for their knowledge. (Module 6 explores women's leadership and
-entrepreneurship in more depth.)</p>
-
-<h3>In practice: a half-day umu experience</h3>
-<table>
-<thead><tr><th>Time</th><th>Step</th><th>Visitor role</th></tr></thead>
-<tbody>
-<tr><td>Early morning</td><td>Gathering firewood and preparing the stones</td><td>Watch and help with simple tasks</td></tr>
-<tr><td>Morning</td><td>Preparing taro, breadfruit, fish and palusami</td><td>Peel, wrap and ask questions</td></tr>
-<tr><td>Morning</td><td>Loading and covering the umu</td><td>Observe from a safe distance</td></tr>
-<tr><td>Late morning</td><td>Welcome and a short story about the family and the food</td><td>Listen and ask questions</td></tr>
-<tr><td>Midday</td><td>Opening the umu, blessing and shared meal</td><td>Eat together, following the host's lead</td></tr>
-<tr><td>Afternoon</td><td>Farewell and feedback</td><td>Share comments</td></tr>
-</tbody>
-</table>
-<p>All steps are led by the host family. <em>Which parts belong in the open circle? What would the family need to
-decide before offering it?</em></p>
-
-<h3>Learning activity: Three circles</h3>
-<p>List five food practices in your community. Place each in the open, adapted or private circle and write who in
-the community should make the decision (Worksheet A). Optional group task: create a 30–60 second Reel showing the
-six stages of the umu in the correct order, with captions, respectful filming and at least one cultural
-explanation.</p>
-
-<h3>Self-check</h3>
+<h3>Key takeaways</h3>
 <ul>
-<li>Why is the umu described as both a cooking method and a social event?</li>
-<li>What are the main ingredients of palusami?</li>
-<li>What does intangible cultural heritage mean, and why is food knowledge a good example?</li>
-<li>What are the three circles, and who answers the questions?</li>
+<li>Traditional Samoan foods are nutritious because they are fresh, local and seasonal: root crops, vegetables, fruits, fish and coconut.</li>
+<li>A balanced diet and an active lifestyle support good health.</li>
+<li>The nutrition transition to imported and processed foods is linked to NCDs such as obesity, type 2 diabetes, hypertension and heart disease.</li>
+<li>Food changes also affect culture and knowledge of farming, fishing, cooking and customs.</li>
+<li>Healthy eating means balanced, culturally appropriate choices, combining local foods with suitable modern foods while limiting sugar, salt and unhealthy fats.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain why traditional Samoan food can be nutritious, and what the nutrition transition means?</li>
+<li>How much of my usual food is local and fresh compared with imported or processed?</li>
+<li>What are the main differences between the foods our grandparents ate and the foods commonly eaten today?</li>
+<li>How could I design a visitor experience that promotes healthy Samoan food while supporting local farmers?</li>
 </ul>`,
         aiSummaryPrompt:
-          "Write a short summary (about 150 words): describe the six steps of the umu method, name two roles people " +
-          "play, and explain why the umu is also a social event.",
+          "Write a short summary (100–150 words): what is the nutrition transition in Samoa, what drives it, and " +
+          "what are its health and cultural consequences? Suggest two practical, non-blaming ways that local foods " +
+          "can support healthier diets.",
         microQuizzes: [
           {
             id: "m5-l3-mq1",
-            question: "In the umu, which foods usually go onto the hot stones first?",
+            question: "Which statement about the drivers of the nutrition transition is most accurate?",
             options: [
-              "Sturdier foods such as root crops",
-              "Delicate wrapped foods such as palusami",
-              "Raw fish for oka",
-              "Koko Samoa",
+              "It is driven by many factors — imports, the cash economy, convenience, migration, marketing and cost — not simply personal choice",
+              "It is caused only by individuals choosing unhealthy food",
+              "It happened because traditional crops can no longer grow in Samoa",
+              "It is caused mainly by too much physical activity",
             ],
             correctIndex: 0,
           },
@@ -4201,151 +4351,130 @@ explanation.</p>
       },
       {
         id: "m5-l4",
-        title: "5.4 Food, Nutrition and Climate: Healthy and Sustainable Food Futures",
+        title: "5.4 Entrepreneurship and Food Culture",
         content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
 <ul>
-<li>explain why the traditional Samoan diet is regarded as nutritious, and where it needs a more careful look;</li>
-<li>describe the nutrition transition in Samoa, its main causes, and its health and cultural consequences;</li>
-<li>propose healthy practical choices based on local foods, without blaming individuals;</li>
-<li>explain the impacts of climate change on Samoa's food system and agritourism;</li>
-<li>recommend sustainable, climate-resilient food practices that combine traditional knowledge with modern approaches.</li>
+<li>explain the role of entrepreneurship in preserving and promoting Samoa's traditional food culture;</li>
+<li>identify local food business opportunities and value-added products that use Samoan crops and traditional foods;</li>
+<li>describe climate-smart, sustainable and food-waste reduction practices that can be applied in agritourism;</li>
+<li>identify opportunities for local farmers, food producers and communities to participate in and benefit from agritourism.</li>
 </ul>
-<p><em>Key terms:</em> nutrition transition, processed food, non-communicable disease (NCD), food security, food
-environment, climate change, sustainability, climate resilience, food solutions.</p>
 
-<h3>Part A — Food and nutrition</h3>
-<h4>What made the traditional diet nutritious?</h4>
-<p>A typical traditional meal combines a starchy root crop or breadfruit, a leafy vegetable, fish or other
-seafood, and fruit, with coconut as flavouring. Its key features were whole, unprocessed foods; variety; fibre; low
-added sugar and salt (flavour from coconut, citrus, herbs, smoke and leaves); gentle cooking in the umu or by
-boiling; and daily physical activity in gardening, fishing, carrying and cooking. The NUS presentation summarises
-this by saying traditional meals were balanced with physical activity, which supported strong bodies.</p>
-<p><strong>A more careful look.</strong> It is easy to romanticise the past: coconut cream, pork and feast foods
-are energy-dense; traditional life was not free of illness or hardship; and a diet is a <em>pattern</em> — the mix
-of foods, portions and lifestyle determines health, not a single food.</p>
+<h3>The role of entrepreneurship in preserving food culture</h3>
+<p>Entrepreneurship can help protect Samoan food culture while creating income and employment for local communities
+from their traditional foods, crops and cultural knowledge. Agritourism connects farmers and food producers directly
+with visitors and local consumers. Examples of food-related businesses include:</p>
+<ul>
+<li>farm tours and farm-to-table meals;</li>
+<li>local cafés and restaurants, and traditional food catering;</li>
+<li>fresh fruit and vegetable stalls;</li>
+<li>traditional cooking classes and food experiences for tourists;</li>
+<li>local juices, jams and preserves;</li>
+<li>coconut, cocoa and vanilla products;</li>
+<li>selling local products at markets, hotels and resorts.</li>
+</ul>
+<p>Entrepreneurs can sell fresh produce, prepare and sell traditional foods, create food experiences for visitors,
+supply local food to hotels and restaurants, and develop packaged local food products. These businesses increase the
+value of locally produced food and create employment.</p>
 
-<h4>The nutrition transition</h4>
-<p>In recent decades Samoa, like many Pacific countries, has experienced a <strong>nutrition transition</strong>:
-a shift from traditional diets of local foods towards diets with many imported and processed foods — tinned corned
-beef (pisupo), instant noodles, white rice and bread, fatty imported meat and sugary drinks. This is not simply a
-matter of personal choice. Drivers include imports and trade (cheap, shelf-stable products), the cash economy,
-time and convenience, urbanisation and migration, reduced physical activity, marketing and the food environment,
-and the cost and availability of fresh local food.</p>
-<div class="micro-quiz-slot" data-micro-quiz-id="m5-l4-mq1"></div>
-
-<h4>Health and cultural consequences</h4>
-<p>The transition is linked to rising <strong>non-communicable diseases (NCDs)</strong>: obesity, type 2 diabetes,
-hypertension and heart disease, which burden families, communities and the health system. Population surveys found
-obesity among Samoan men aged 25–64 rising from about 28% in 1978 to about 53% in 2013, with levels among women
-higher still. Survey methods differ, so check the most recent national survey (e.g. WHO STEPS, Samoa Demographic
-and Health Survey) before quoting numbers. <strong>A note on language:</strong> obesity and diabetes have many
-causes — genetics, history, poverty, food prices and lifestyle. Use respectful language and focus on conditions
-and solutions, not on blaming people.</p>
-<p>The change in diet is also a change in knowledge: younger generations risk losing traditional farming, fishing
-and cooking practices. Skills are learned by doing, language and stories follow food, crop diversity declines and
-identity weakens. A strategy that improves nutrition without respecting culture is unlikely to last, and one that
-preserves culture without caring about health is incomplete.</p>
-
-<h4>Case study: the turkey tail policy</h4>
-<p>Turkey tails, a cheap and fatty imported cut, became widely eaten in Samoa. In 2007, concerned about obesity,
-Samoa banned their import. During negotiations to join the World Trade Organization the ban became a trade issue;
-Samoa joined in 2012 and the ban was repealed in 2013, after which the government used import duties and nutrition
-policy and education instead. The case shows that price and availability shape diets as much as taste, that public
-health goals can conflict with trade rules, and that local foods compete poorly if they cost more than cheap
-imports. <em>Which policy tools would you choose to promote healthier eating while respecting culture and
-livelihoods?</em></p>
-
-<h4>A traditional and a modern plate</h4>
+<h3>Value-added products</h3>
+<p><strong>Value addition</strong> means processing or improving a local product so that it becomes more useful,
+attractive or valuable and can be sold at a higher price.</p>
 <table>
-<thead><tr><th>Aspect</th><th>Traditional meal (umu-baked taro, fish, palusami, fruit)</th><th>Modern processed meal (instant noodles, tinned meat, sugary drink)</th></tr></thead>
+<thead><tr><th>Local crop</th><th>Value-added product</th></tr></thead>
 <tbody>
-<tr><td>Processing</td><td>Fresh or lightly prepared</td><td>Highly processed and packaged</td></tr>
-<tr><td>Fibre and vitamins</td><td>Higher</td><td>Usually lower</td></tr>
-<tr><td>Added sugar and salt</td><td>Low</td><td>Often high</td></tr>
-<tr><td>Fat</td><td>From coconut and fish; moderate in typical portions</td><td>Often higher in saturated fat</td></tr>
-<tr><td>Cost</td><td>Depends on whether grown at home or bought</td><td>Often cheap per serving</td></tr>
-<tr><td>Social and cultural value</td><td>High: shared, local, tied to knowledge</td><td>Low</td></tr>
-<tr><td>Environmental footprint</td><td>Local, low packaging</td><td>Imported, packaged, more waste</td></tr>
+<tr><td>Taro</td><td>Chips, flour, packaged cooked taro</td></tr>
+<tr><td>Banana</td><td>Chips, flour, banana bread</td></tr>
+<tr><td>Coconut</td><td>Oil, cream, milk, soap</td></tr>
+<tr><td>Breadfruit</td><td>Flour, chips</td></tr>
+<tr><td>Pineapple and other fruits</td><td>Juice, jam, dried fruit</td></tr>
+<tr><td>Cocoa</td><td>Cocoa products, chocolate</td></tr>
+<tr><td>Cassava</td><td>Chips, flour</td></tr>
 </tbody>
 </table>
-<p>This is a simplified teaching comparison, not a claim that every traditional meal is healthy or every modern
-meal is not.</p>
+<p>Value-added products can reduce food losses, create new businesses and increase farmers' income.</p>
 
-<h4>Healthy choices based on local foods</h4>
+<div class="micro-quiz-slot" data-micro-quiz-id="m5-l4-mq1"></div>
+
+<h3>Climate-smart and sustainable practices</h3>
+<p>Climate-smart agritourism uses farming and tourism practices that help businesses adapt to climate change while
+protecting Samoa's natural resources:</p>
 <ul>
-<li>fill more of the plate with vegetables, leafy greens, fruit and fish, with root crops as the energy food;</li>
-<li>use coconut cream and oil in moderation, and choose baking, steaming or boiling over frying;</li>
-<li>choose water and unsweetened drinks instead of sugary drinks;</li>
-<li>keep processed and tinned foods for occasional use and look for lower-salt options;</li>
-<li>plant a home garden, even a small one, and keep active;</li>
-<li>follow national dietary guidelines and Ministry of Health advice for individual needs.</li>
+<li>growing climate-resilient crops;</li>
+<li>using compost and organic materials to improve soil;</li>
+<li>collecting rainwater and reducing unnecessary water use;</li>
+<li>using renewable energy such as solar power;</li>
+<li>planting trees and protecting rivers and coastal areas;</li>
+<li>using environmentally friendly farming methods;</li>
+<li>reducing plastic use in tourism businesses;</li>
+<li>buying food locally to reduce transport and emissions.</li>
 </ul>
-<p>This is general educational information, not personal medical advice. Individual choices work best when the
-wider environment supports them — affordable local produce, accessible markets, healthy school canteens and
-community events that include local foods.</p>
+<p>These practices help protect Samoa's land, water, biodiversity and food systems for future generations.</p>
 
-<h3>Part B — Climate change and food culture sustainability</h3>
-<p><strong>Climate change</strong> refers to long-term changes in temperature, rainfall, sea levels and weather
-patterns. <strong>Sustainability</strong> means using natural resources responsibly so they meet today's needs
-without reducing the ability of future generations to meet theirs — using water and land carefully, protecting soil
-and coasts, growing local and seasonal crops, reducing harmful chemicals and food waste, using renewable energy and
-supporting local producers.</p>
-<h4>Climate impacts on the Samoan food system</h4>
+<h3>Food waste and its environmental impacts</h3>
+<p>Food waste occurs when food that could have been eaten or used is thrown away — on farms, during processing, in
+restaurants, hotels, markets and households. Food waste:</p>
 <ul>
-<li>higher temperatures affect crop growth and livestock;</li>
-<li>heavy rainfall and flooding damage crops, farms and roads, while drought reduces water for crops and animals;</li>
-<li>cyclones and strong winds destroy farms, fruit trees and infrastructure;</li>
-<li>sea-level rise and saltwater intrusion affect coastal farms and freshwater;</li>
-<li>changing ocean conditions affect fish and other marine foods;</li>
-<li>crop damage can raise food prices and increase food insecurity.</li>
+<li>wastes the water, land, energy and labour used to produce food;</li>
+<li>increases household and business costs;</li>
+<li>produces greenhouse gases when food decomposes in landfills;</li>
+<li>attracts pests and creates unpleasant smells;</li>
+<li>increases the amount of waste entering the environment.</li>
 </ul>
-<h4>Traditional knowledge and modern practice</h4>
-<p>Traditional knowledge — seasonal planting and harvest times, choosing crops suited to local conditions, the umu,
-preserving food by drying and smoking, using local plants and marine resources, and sharing food through aiga and
-nu'u — can be strengthened by climate-smart farming, better water management, sustainable fishing, food safety and
-hygiene, improved storage and processing, and solar energy. Combining the two protects food culture while improving
-food security.</p>
-<h4>Food solutions</h4>
-<p>Practical solutions include climate-resilient and locally adapted crops, compost, rainwater harvesting,
-agroforestry and mixed cropping, buying local, reducing food waste, value-added products and renewable energy. For
-agritourism, these solutions can themselves become visitor experiences: farm tours, cooking demonstrations,
-food-growing activities, composting demonstrations and workshops on local food preservation.</p>
+<p>Agritourism businesses can reduce waste by following a simple sequence:
+<strong>Plan quantities → Store properly → Use leftovers safely → Compost → Educate visitors</strong>.</p>
 
-<h3>Learning activities</h3>
+<h3>Opportunities for farmers, producers and communities</h3>
+<p>Agritourism creates opportunities to earn income from local food, culture and natural resources:</p>
 <ul>
-<li><strong>Traditional meal vs. fast food:</strong> compare a Sunday to'ona'i with a takeaway meal using the table above — ingredients, fibre, salt and sugar, cost, and connection to family and hospitality.</li>
-<li><strong>Climate scenario:</strong> "A cyclone has damaged a village's taro and banana crops and cut the road to the market." What food problems follow, how are families and tourists affected, and how could the community recover and prepare for the next cyclone?</li>
-<li><strong>Sustainability sorting:</strong> sort composting, overfishing, rainwater harvesting, burning plastic, growing local crops, solar energy, excessive pesticide use and buying imports when local food exists into sustainable or unsustainable, and suggest alternatives.</li>
+<li>supplying fresh food to hotels, restaurants and resorts;</li>
+<li>selling products directly to tourists and at farmers' markets;</li>
+<li>offering farm tours, cultural experiences and traditional cooking demonstrations;</li>
+<li>producing and selling value-added foods;</li>
+<li>working with hotels and tour operators, and developing community-based tourism;</li>
+<li>forming farmer or community cooperatives;</li>
+<li>promoting products through social media and online platforms.</li>
 </ul>
 
-<h3>Key points</h3>
+<h3>Applied learning activity: from traditional food business to food waste audit</h3>
+<ol>
+<li><strong>Traditional food business idea</strong> — in pairs, choose one traditional Samoan food and develop a one-page business idea: the food or product, target customers, how it will be prepared and presented, and how the business will preserve Samoan food culture.</li>
+<li><strong>Local food business opportunities</strong> — in small groups, identify five opportunities in your village or community; for each, note the product or service, target customer, local resources needed and possible income.</li>
+<li><strong>Sustainable farm or food business checklist</strong> — visit or observe a farm, garden or food business and identify two sustainable practices already used, two that could be improved and one new climate-smart practice that could be introduced.</li>
+<li><strong>Food waste audit</strong> — observe a household, school kitchen, farm or food business for one day and record the types and approximate amounts of food wasted, the reasons, and how the waste could be reduced, reused or composted.</li>
+</ol>
+
+<h3>Key takeaways</h3>
 <ul>
-<li>The traditional Samoan diet is based on fresh, local, seasonal foods, cooked gently and balanced by activity.</li>
-<li>The nutrition transition is driven by price, convenience, trade, urbanisation and changing lifestyles, and is linked to rising NCDs.</li>
-<li>Healthy choices need a supportive food environment as well as individual action.</li>
-<li>Climate change threatens crops, reefs and food security; traditional knowledge combined with climate-smart practice builds resilience.</li>
+<li>Entrepreneurship can preserve food culture by turning traditional foods, recipes and knowledge into sustainable businesses.</li>
+<li>Local food businesses create income for farmers, producers, families and communities from locally available resources.</li>
+<li>Value addition increases the value of local crops — taro into chips or flour, coconut into oil or cream, fruit into juice, jam or dried products.</li>
+<li>Climate-smart practices protect Samoa's land, water, biodiversity and food resources.</li>
+<li>Reducing food waste saves resources and money through planning, storage, reuse, portion control and composting.</li>
+<li>Agritourism connects food, culture and business through farm tours, cooking demonstrations, farm-to-table meals and cultural food activities.</li>
 </ul>
 
-<h3>Self-check</h3>
+<h3>Self-check and reflection</h3>
 <ul>
-<li>What is the nutrition transition? Name four health conditions linked to it.</li>
-<li>Give three drivers of the shift that are not simply personal choice.</li>
-<li>Name three climate change impacts on Samoa's food system.</li>
-<li>Give two food solutions that could also become agritourism experiences.</li>
+<li>Can I explain value addition and give two examples using Samoan crops?</li>
+<li>What traditional Samoan food could I turn into a small business, and who would my customers be?</li>
+<li>How could that business help preserve Samoan culture and traditional food knowledge?</li>
+<li>What is one type of food waste in my community that could be reduced or turned into something useful?</li>
 </ul>`,
         aiSummaryPrompt:
-          "Write a short summary (100–150 words): explain the nutrition transition in Samoa with two of its causes " +
-          "and two health consequences, and suggest one climate-smart, local-food solution a village could also " +
-          "offer to visitors.",
+          "Write a short business idea (100–150 words) based on one traditional Samoan food or crop: the product, " +
+          "the target customers, how it adds value, one climate-smart or waste-reduction practice, and how it helps " +
+          "preserve Samoan food culture.",
         microQuizzes: [
           {
             id: "m5-l4-mq1",
-            question: "Which of these is a driver of Samoa's nutrition transition that is NOT simply personal choice?",
+            question: "Which of these is an example of value addition?",
             options: [
-              "Cheap, widely available imported and shelf-stable foods",
-              "A lack of interest in taste",
-              "Higher daily physical activity",
-              "More time available for gardening",
+              "Turning taro into chips or flour for sale",
+              "Leaving bananas to rot in the plantation",
+              "Selling imported tinned meat at the market",
+              "Throwing away surplus coconuts",
             ],
             correctIndex: 0,
           },
@@ -4353,153 +4482,266 @@ food-growing activities, composting demonstrations and workshops on local food p
       },
       {
         id: "m5-l5",
-        title: "5.5 From Plantation to Plate: Entrepreneurship, Agritourism and Safeguarding Food Heritage",
-        content: `<h3>Learning objectives</h3>
-<ul>
-<li>explain how entrepreneurship can preserve and promote Samoa's traditional food culture through local food businesses and value-added products;</li>
-<li>define agritourism and farm-to-table, and explain with examples how they link health, culture and livelihoods in Samoa;</li>
-<li>map a simple value chain from plantation to plate and identify who benefits;</li>
-<li>design a respectful, healthy and sustainable food experience and audit it against consent and benefit-sharing criteria.</li>
-</ul>
-<p><em>Key terms:</em> value-added product, agritourism, farm-to-table, Farm to Fork, gastronomy tourism, value
-chain, leakage, consent, benefit-sharing, cultural appropriation.</p>
+        title: "5.5 From Plantation to Plate: Agritourism, Farm-to-Table and Safeguarding Food Heritage",
+        content: `<p>This lesson covers two learning units of the NUS module: <strong>Part A</strong> — agritourism and
+farm-to-table in Samoa (Unit 5), and <strong>Part B</strong> — safeguarding food heritage in Samoa (Unit 6), which
+brings the whole module together in a capstone design task.</p>
 
-<h3>Part A — Entrepreneurship and food culture</h3>
-<p>Samoa has many opportunities for small businesses based on locally produced food, and agritourism connects
-farmers and food producers directly with visitors and local consumers: farm tours and farm-to-table meals, local
-food cafés, traditional catering, fruit and vegetable stalls, coconut, cocoa and vanilla products, juices, jams and
-preserves, cooking classes, and sales to markets, hotels and resorts.</p>
-<p><strong>Value addition</strong> means processing or improving a local product so it can be sold at a higher
-price: taro → chips, flour or packaged cooked taro; banana → chips, flour or banana bread; coconut → oil, cream,
-milk or soap; breadfruit → flour or chips; pineapple and other fruits → juice, jam or dried fruit; cocoa → cocoa
-products and chocolate; cassava → chips or flour. Value-added products reduce food losses and give farmers extra
-income.</p>
-<p><strong>Climate-smart agritourism</strong> uses resilient crops, compost, rainwater, solar power, tree planting,
-less plastic and local buying. <strong>Food waste</strong> wastes the water, land, energy and labour used to
-produce food, raises costs and produces greenhouse gases in landfills; businesses can reduce it by planning
-quantities, storing food properly, using leftovers safely, composting and educating visitors. Farmers and
-communities can take part by supplying hotels and restaurants, selling directly to tourists, joining farmers'
-markets, offering farm tours and cooking demonstrations, forming cooperatives and promoting products online.</p>
-<p><strong>Samoan examples to explore:</strong> Ifieleele Plantation, Sunshine Pacific Farm, Aleisa Coffee Samoa
-and the Savaia Giant Clam Sanctuary (see the module's supplementary materials).</p>
+<h3>Learning objectives</h3>
+<p>By the end of this lesson, you will be able to:</p>
+<ul>
+<li>define agritourism and farm-to-table, and explain their role in Samoa;</li>
+<li>describe examples of agritourism and gastronomy tourism initiatives in Samoa and the Pacific;</li>
+<li>explain five ways agritourism can promote healthy food, culture and livelihoods, and the conditions needed for each;</li>
+<li>map a simple value chain from plantation to plate and identify who benefits;</li>
+<li>identify the main challenges facing agritourism in island contexts;</li>
+<li>apply principles of consent, respect, health and sustainability to design a food experience for visitors;</li>
+<li>plan a healthy, culturally appropriate menu, audit an experience for community benefit and present a proposal.</li>
+</ul>
+
+<h3>Part A — Agritourism and farm-to-table in Samoa</h3>
+
+<h3>What is agritourism?</h3>
+<p>Agritourism connects agriculture and tourism. Visitors go to farms, plantations and rural communities to see how
+food is grown, learn how it is prepared, take part in activities and eat fresh local food. Typical activities
+include farm and plantation tours; hands-on harvesting and food preparation; traditional cooking demonstrations such
+as an <em>umu</em>; tasting sessions and cooking classes; market visits and meetings with producers; food trails
+linking several stops; and farm or village stays. Agritourism overlaps with <em>gastronomy tourism</em> (food or
+culinary tourism), <em>cultural tourism</em> and <em>ecotourism</em>; many Samoan experiences combine all four,
+because food connects land, culture and community.</p>
+
+<h3>Farm-to-table and the Farm to Fork approach</h3>
+<p><em>Farm-to-table</em> describes a short, transparent chain from the producer to the plate:
+<strong>Farm → Harvest → Prepare → Cook → Serve → Visitor</strong>. It promotes fresh local food, supports local
+farmers, keeps more income within communities, helps visitors understand where their food comes from and reduces
+reliance on imported foods.</p>
+<p>The AGRI-TOUR project, an Erasmus+ capacity-building initiative linking universities in the Pacific and Europe
+("Agriculture-Tourism Alliance: From Farm to Fork Strategy Applied in the Pacific Island Countries"), is inspired by
+the European Union's <em>Farm to Fork Strategy</em>, which aims for fairer, healthier and more environmentally
+friendly food systems. The approach fits the Samoan context well because local food is already deeply tied to
+culture and place.</p>
+
+<h3>Agritourism in Samoa</h3>
+<ul>
+<li><strong>2016 — policy discussions.</strong> The Samoa Tourism Authority (STA), with regional partners, held an agritourism policy-setting workshop; recommendations included an action plan bringing together food tourism, health tourism, local culinary development, village tours and private plantation tours.</li>
+<li><strong>2025 onwards — food and gastronomy tourism workshops.</strong> In November 2025 the Pacific Tourism Organisation (SPTO) and STA hosted a Gastronomy Tourism Workshop in Samoa on localising cuisine in the visitor experience, developing food trails and integrating culinary heritage into sustainable itineraries. The National University of Samoa presented its agritourism training, research and innovation; participants discussed a national agritourism strategy, and STA announced plans for a dedicated taskforce.</li>
+<li><strong>Regional work.</strong> UN Tourism, FAO and SPTO have run regional programmes on gastronomy tourism in Pacific Island countries, bringing producers and tourism operators together.</li>
+</ul>
+<p>In practice, Samoan agritourism includes food and gastronomy workshops, farm visits, cocoa plantation tours and
+local producer experiences, food trails showcasing traditional ingredients, <em>umu</em> demonstrations, and
+partnerships in which hotels and restaurants buy local produce. These developments are still evolving; check the
+latest information from STA, SPTO and the Ministry of Agriculture and Fisheries.</p>
+
 <div class="micro-quiz-slot" data-micro-quiz-id="m5-l5-mq1"></div>
 
-<h3>Part B — Agritourism and farm-to-table in Samoa</h3>
-<p><strong>Agritourism</strong> connects agriculture and tourism: visitors go to farms, plantations and rural
-communities to see how food is grown, learn how it is prepared, take part and eat fresh local food — farm and
-plantation tours, hands-on harvesting, umu demonstrations, tastings and cooking classes, market visits, food trails
-and village stays. It overlaps with <strong>gastronomy tourism</strong> (food-linked experiences), cultural tourism
-and ecotourism. <strong>Farm-to-table</strong> describes a short, transparent chain from producer to plate. The
-AGRI-TOUR project — "Agriculture-Tourism Alliance: From Farm to Fork Strategy Applied in the Pacific Island
-Countries" — is inspired by the EU's <strong>Farm to Fork Strategy</strong> for fairer, healthier and more
-environmentally friendly food systems.</p>
-<p><strong>Agritourism in Samoa</strong> has developed through a 2016 Samoa Tourism Authority (STA) policy workshop
-that recommended an agritourism action plan, and a Gastronomy Tourism Workshop hosted by the Pacific Tourism
-Organisation (SPTO) and STA in November 2025, where the National University of Samoa presented its agritourism
-training and research and STA announced plans for a dedicated taskforce. In practice it includes cocoa plantation
-tours, food trails, umu demonstrations and partnerships in which hotels and restaurants buy local produce.</p>
+<h3>Five ways agritourism can promote healthy food</h3>
 <table>
-<thead><tr><th>How agritourism helps</th><th>What happens</th><th>What is needed</th></tr></thead>
+<thead><tr><th>How agritourism helps</th><th>What happens</th><th>What is needed for it to work</th></tr></thead>
 <tbody>
-<tr><td>1. Encourages local, fresh food</td><td>Visitors and communities eat fresh crops, fruit and local fish</td><td>Reliable supply, quality, fair prices</td></tr>
-<tr><td>2. Educates visitors and locals</td><td>People learn the value of traditional foods and cooking skills</td><td>Skilled hosts, accurate nutrition information</td></tr>
-<tr><td>3. Supports farmers and food systems</td><td>Income for farmers, more demand, stronger food security</td><td>Fair payment, regular orders, inclusive planning</td></tr>
-<tr><td>4. Preserves traditional knowledge</td><td>Umu cooking, indigenous crops and practices are valued</td><td>Community consent, elders and youth involved</td></tr>
-<tr><td>5. Shifts demand towards healthy food</td><td>Hotels and restaurants buy more local ingredients</td><td>Procurement agreements, chef training, food safety</td></tr>
+<tr><td>1. Encourages local, fresh food</td><td>Visitors and communities see and eat fresh crops, vegetables, fruit and locally caught fish</td><td>Reliable supply, quality, fair prices</td></tr>
+<tr><td>2. Educates visitors and locals</td><td>People learn the nutritional value of traditional foods, balanced diets and traditional cooking skills</td><td>Skilled hosts, accurate nutrition information</td></tr>
+<tr><td>3. Supports farmers and food systems</td><td>Income for farmers, more demand for local produce, stronger food security</td><td>Fair payment, regular orders, inclusive planning</td></tr>
+<tr><td>4. Preserves traditional knowledge</td><td><em>Umu</em> cooking, indigenous crops and food practices are valued and practised</td><td>Community consent, involvement of elders and youth</td></tr>
+<tr><td>5. Shifts demand towards healthy food</td><td>Hotels and restaurants buy more local ingredients, reducing reliance on imported processed food</td><td>Procurement agreements, chef training, food safety</td></tr>
 </tbody>
 </table>
-<p><strong>A realistic view.</strong> Agritourism is a useful tool, not a miracle cure: it is small in scale,
-benefits shrink through <strong>leakage</strong> (income leaving the local economy through imported food or outside
-owners), benefits can be unequal, seasons and shocks disrupt it, and poorly designed experiences can commercialise
-what should stay private. Island challenges also include skills, quality standards, transport and cold storage
-(especially in Savai'i and outer areas), land consent and coordination between agriculture, fisheries, tourism,
-health and village authorities.</p>
+<p><strong>A realistic view.</strong> Agritourism is a useful tool, not a miracle cure. Tourism alone cannot change a
+national diet; <em>leakage</em> shrinks local benefits when hotels import most of their food or profits leave the
+community; unequal benefits can create tension; visitor numbers and harvests fall after storms or global shocks; and
+poorly designed experiences may commercialise or stage things that should remain private.</p>
 
-<h4>Following one product: cocoa from plantation to plate</h4>
+<h3>Following one product: from plantation to plate</h3>
+<p>A value chain shows each step that turns a crop into a product and who takes part. Cocoa is a good example
+because Samoan cocoa tours are a recognised part of agritourism. This is a generic teaching model; use real details
+from a named farm, with its consent, when you complete the activity.</p>
 <table>
-<thead><tr><th>Step</th><th>What happens</th><th>Visitor opportunity</th></tr></thead>
+<thead><tr><th>Step</th><th>What happens</th><th>Who is involved</th><th>Visitor opportunity</th></tr></thead>
 <tbody>
-<tr><td>Growing</td><td>Cocoa trees tended on family land</td><td>Walk through the plantation</td></tr>
-<tr><td>Harvesting</td><td>Ripe pods picked and opened</td><td>Try opening a pod</td></tr>
-<tr><td>Fermenting and drying</td><td>Beans fermented and dried</td><td>See and smell the process</td></tr>
-<tr><td>Roasting and grinding</td><td>Dried beans roasted and ground</td><td>Watch and taste</td></tr>
-<tr><td>Making and serving</td><td>Ground cocoa turned into koko Samoa or chocolate</td><td>Taste and buy</td></tr>
-<tr><td>Selling</td><td>Sold at markets, shops and to visitors</td><td>Buy directly from the producer</td></tr>
+<tr><td>Growing</td><td>Cocoa trees are tended on family land</td><td>Farm family</td><td>Walk through the plantation</td></tr>
+<tr><td>Harvesting</td><td>Ripe pods are picked and opened</td><td>Family members, helpers</td><td>Try opening a pod</td></tr>
+<tr><td>Fermenting and drying</td><td>Beans are fermented and dried</td><td>Farm family</td><td>See and smell the process</td></tr>
+<tr><td>Roasting and grinding</td><td>Dried beans are roasted and ground</td><td>Family or local processor</td><td>Watch and taste</td></tr>
+<tr><td>Making and serving</td><td>Ground cocoa becomes <em>koko Samoa</em> or chocolate and is served</td><td>Family, producer groups</td><td>Taste and buy</td></tr>
+<tr><td>Selling</td><td>Products are sold at markets, shops and to visitors</td><td>Producer, shops, tourism businesses</td><td>Buy directly from the producer</td></tr>
 </tbody>
 </table>
-<p>At each step ask <strong>who earns, who decides, who carries the work and who is named</strong>.</p>
+<p>At each step, ask <strong>who earns, who decides, who carries the work and who is named</strong>. These four
+questions are the basis of the benefit audit in Part B.</p>
 
-<h3>Part C — Designing a respectful, healthy and sustainable food experience</h3>
-<h4>Six guiding principles</h4>
+<h3>Hotels, restaurants and local sourcing</h3>
+<p>One of the largest farm-to-table opportunities is the link between farmers and hotels, restaurants and cafés.
+Buying local fruit, vegetables, root crops, seafood, cocoa and coconut products creates stable demand, keeps money in
+the economy and exposes visitors to local food. It needs agreements on volume, quality, timing and price; reliable
+transport and storage, including cooling for fish and fresh produce; food safety and hygiene training for producers
+and chefs; seasonal menus; and honest labelling so guests know what is local. Chefs can also help change taste: if
+local dishes are presented well and priced fairly, visitors and residents are more likely to choose them.</p>
+
+<h3>Challenges for agritourism in island contexts</h3>
+<ul>
+<li><strong>Capacity and skills</strong> — training in hospitality, hygiene, storytelling and business management.</li>
+<li><strong>Quality and standards</strong> — consistent quality and safe food.</li>
+<li><strong>Supply and seasonality</strong> — crops and catches vary, and storms disrupt supply.</li>
+<li><strong>Transport and infrastructure</strong> — roads, markets, cold storage and communications, especially in Savai'i and outer areas.</li>
+<li><strong>Land and consent</strong> — customary land requires agreement from families and villages.</li>
+<li><strong>Coordination</strong> — agriculture, fisheries, tourism, health and village authorities must work together.</li>
+<li><strong>Fair benefit-sharing</strong> and <strong>climate and disaster risk</strong>.</li>
+</ul>
+
+<h3>In practice: a one-day Samoan food trail</h3>
+<p>An illustrative planning example, not an existing programme:</p>
+<table>
+<thead><tr><th>Stop</th><th>Activity</th><th>Local partner</th><th>Healthy food message</th></tr></thead>
+<tbody>
+<tr><td>1. Morning market</td><td>Meet growers, buy ingredients</td><td>Market vendors</td><td>Fresh, seasonal produce</td></tr>
+<tr><td>2. Plantation</td><td>Harvest taro and taro leaves</td><td>Farm family</td><td>Where root crops and greens come from</td></tr>
+<tr><td>3. Cocoa farm</td><td>Follow the bean to <em>koko Samoa</em></td><td>Cocoa farmers</td><td>Value from processing locally</td></tr>
+<tr><td>4. Village lunch</td><td>Prepare and eat an <em>umu</em> meal</td><td>Village women's committee and host family</td><td>Balanced plate with local foods</td></tr>
+<tr><td>5. Reef or lagoon</td><td>Learn about village fisheries rules</td><td>Village fisheries committee</td><td>Sustainable seafood</td></tr>
+<tr><td>6. Closing talk</td><td>Share what was learned</td><td>Host family</td><td>Back to traditional food</td></tr>
+</tbody>
+</table>
+
+<h3>Applied learning activity (Part A): value chain mapping</h3>
 <ol>
-<li><strong>Consent first</strong> — the family and village that hold the knowledge, land and sea decide whether and how to take part; consent is informed, given before planning, and can be withdrawn.</li>
-<li><strong>Respect for protocol and meaning</strong> — serving order, blessings, dress and ceremonies are honoured; what is private stays private.</li>
-<li><strong>Honesty about what is staged.</strong></li>
-<li><strong>Healthy, local and seasonal food.</strong></li>
-<li><strong>Environmental care</strong> — land, reef and water are protected, and waste is kept low.</li>
-<li><strong>Fair benefit</strong> — income, credit and decisions are shared with those who do the work and hold the knowledge, including women, young people and elders.</li>
+<li><strong>Value chain mapping</strong> — choose one product (cocoa, coconut, taro, fish, banana) and map its journey from plantation or sea to plate; mark who gains and who may lose at each step, and where a visitor could join.</li>
+<li><strong>Field trip or virtual visit</strong> — visit a cocoa plantation, farm or farm-to-table initiative, or watch a recorded visit (see the farm videos in the supplementary materials); note three things the host did well and one question for the host.</li>
+<li><strong>Four questions on an initiative</strong> — for one agritourism initiative, answer: who earns, who decides, who carries the burden, who is credited?</li>
 </ol>
-<p>Sustainability has three dimensions that must hold together: <strong>environmental</strong> (buy local, avoid
-single-use plastic, follow fisheries rules, limit group size), <strong>economic</strong> (fair prices, written
-benefit-sharing, local hosts) and <strong>cultural</strong> (consent, elders and youth involved, correct names and
-stories). A project that protects soil but takes recipes without permission is not sustainable — nor is one that
-earns money but harms the reef.</p>
-<p><strong>The experience.</strong> Memorable experiences involve visitors actively (Pine and Gilmore's "experience
-economy"). A simple structure: (1) welcome and protocol briefing, (2) place and story told by a host, (3) hands-on
-activity, (4) shared meal served by custom, (5) farewell, local products and feedback. Send visitors a short
-briefing in advance (greetings, serving order, modest dress, asking before photographs, quiet times such as Sunday
-worship and evening prayer, <em>sa</em>). Keep groups small. Build the menu around root crops, greens, fruit and
-fish, use coconut cream moderately, offer water or coconut water, ask about allergies and dietary or religious needs,
-and follow food safety rules.</p>
-<p><strong>Ethics.</strong> <strong>Cultural appropriation</strong> means using a culture's recipes, names,
-designs or stories without credit, consent or fair benefit. Good practice: ask first, record who gave consent,
-credit recipes and stories to named families or villages, share income, and respect a "no".</p>
-<p><strong>The benefit audit.</strong> Test any activity with four questions — <strong>who earns, who decides, who
-carries the burden, who is credited?</strong> — then score the planning checklist (yes / partly / no) and write
-three actions to improve the weakest items. After each event, gather feedback, keep simple records and review at
-least once a year with the family and village; if a practice causes discomfort, remove it.</p>
+
+<h3>Part B — Safeguarding food heritage in Samoa</h3>
+
+<h3>From understanding to designing</h3>
+<p>Safeguarding Samoa's food heritage means protecting the knowledge, traditions, practices, foods and cultural
+values that connect people to their land, sea, families and communities, so that families and communities remain the
+owners and storytellers of their food heritage while gaining meaningful benefits. Safeguarding does not mean keeping
+traditions unchanged; it means respecting their cultural value while keeping them relevant and sustainable. In this
+part you act as a planner who helps a family or village design a food experience that is respectful, healthy and
+sustainable.</p>
+
+<h3>Six guiding principles</h3>
+<ol>
+<li><strong>Consent first.</strong> The family and village that hold the knowledge, land and sea decide whether and how to take part. Consent is informed, given before planning begins, and open to withdrawal.</li>
+<li><strong>Respect for protocol and meaning.</strong> Serving order, blessings, dress, behaviour and ceremonies are honoured; what is private stays private.</li>
+<li><strong>Honesty about what is staged.</strong> Visitors are told what is a demonstration and what is real daily life.</li>
+<li><strong>Healthy, local and seasonal food</strong>, in line with lesson 5.3.</li>
+<li><strong>Environmental care.</strong> Land, reef and water are protected, and waste is kept low.</li>
+<li><strong>Fair benefit.</strong> Income, credit and decision-making are shared with those who do the work and hold the knowledge, including women, young people and elders.</li>
+</ol>
+
+<h3>Three dimensions of sustainability</h3>
+<table>
+<thead><tr><th>Dimension</th><th>Questions to ask</th><th>Practical measures</th></tr></thead>
+<tbody>
+<tr><td>Environmental</td><td>Does it protect soil, water, reef, forest and climate?</td><td>Buy local, avoid single-use plastic (use leaves, woven baskets and reusable items), reduce food waste, follow village fisheries rules, limit group size</td></tr>
+<tr><td>Economic</td><td>Does it provide fair income and local jobs?</td><td>Pay fair prices to producers, written benefit-sharing, train local hosts, keep money in the village</td></tr>
+<tr><td>Cultural</td><td>Does it keep traditions alive and respect dignity?</td><td>Community consent, elders and youth involved, correct names and stories, clear limits on what is shared</td></tr>
+</tbody>
+</table>
+<p>A project that protects soil but takes recipes without permission is not sustainable. A project that earns money
+but harms the reef is not sustainable either.</p>
+
+<h3>Designing the visitor experience</h3>
+<p>Researchers on the experience economy, such as Pine and Gilmore, argue that memorable experiences involve
+visitors actively. A simple structure for a two-hour or half-day programme:</p>
+<ol>
+<li><strong>Welcome</strong> — a greeting, a short blessing if the family wishes, and a brief introduction to protocol;</li>
+<li><strong>Place and story</strong> — a walk through the plantation, village or reef, and a story told by a host;</li>
+<li><strong>Hands-on activity</strong> — harvesting, preparing or cooking under the guidance of hosts;</li>
+<li><strong>Shared meal</strong> — served following local custom, with guests and hosts eating together;</li>
+<li><strong>Farewell and feedback</strong> — thanks, an opportunity to buy local products and a short feedback conversation.</li>
+</ol>
+<p><strong>Storytelling rules:</strong> stories are honest, agreed in advance and credited to the families and
+villages that hold them; do not invent legends to make a dish seem more exotic. <strong>Visitor briefing:</strong>
+before arrival, explain how to greet, who is served first, when to wait before eating, modest dress, asking before
+taking photographs, quiet times such as Sunday worship and evening prayers (<em>sa</em>), and how to say thank you.
+<strong>Group size and pace:</strong> small groups, a slow pace and time for conversation protect both hosts and the
+experience.</p>
+
+<h3>A healthy menu for visitors and hosts</h3>
+<ul>
+<li>build the plate around local root crops, leafy greens, vegetables, fruit and fish;</li>
+<li>use coconut cream in moderation, and consider baking, steaming and grilling in place of frying;</li>
+<li>offer water, fresh coconut water or unsweetened drinks instead of sugary drinks;</li>
+<li>end the meal with fruit or a lightly sweetened local dessert;</li>
+<li>label dishes and ingredients, and ask about allergies, dietary and religious needs in advance;</li>
+<li>explain the nutrition story — why each food is included and what it provides;</li>
+<li>follow food safety rules for storage, handwashing and cooking temperatures.</li>
+</ul>
+<p>The aim is not to change tradition for tourists, but to show how traditional foods already offer a healthy base.</p>
+
+<h3>Ethics: credit, consent and cultural appropriation</h3>
+<p><em>Cultural appropriation</em> means using a culture's elements — recipes, names, designs or stories — without
+credit, consent or fair benefit. In food tourism it appears when a business sells a family dish under its own name;
+a village's name or sacred story is used in marketing without agreement; photographs of people, sacred items or
+ceremonies are used without permission; or an outside operator profits while the community receives little. Good
+practice is simple: <strong>ask first, record who gave consent, credit recipes and stories to named families or
+villages, share income, and respect a "no".</strong></p>
+
+<h3>Sharing benefits fairly: the benefit audit</h3>
+<p>Ask four questions of any activity: <strong>Who earns? Who decides? Who carries the burden? Who is
+credited?</strong> Ways of sharing benefits include paying producers fair prices, setting up a village fund agreed by
+the <em>fono</em>, paying cooks and helpers by the hour or day, giving young people paid training roles, and writing
+down the split of income so that everyone knows it. The benefit audit checklist in the supplementary materials lets
+you mark each item <em>yes</em>, <em>partly</em> or <em>no</em> and then write three actions to improve the weakest
+items.</p>
+
+<h3>Monitoring and learning</h3>
+<p>After each event, ask hosts and visitors what worked, what felt uncomfortable and what could change. Keep simple
+records of income, visitor numbers, local purchases, waste and any concerns, and review at least once a year with the
+family and village. Any practice that causes cultural or environmental harm should be changed or removed.</p>
 
 <h3>Capstone activity: design a food trail or farm experience</h3>
+<p>Work alone or in a group of three to five. Choose a village, farm or community (real or imagined) and:</p>
 <ol>
-<li>Choose the place and host partners (family, farm, village, cooperative or women's committee).</li>
-<li>Map consent: place each food, story and place in the open, adapted or private circle and note who decides.</li>
-<li>Draft a two-hour or half-day storyboard (Worksheet B): welcome, place and story, hands-on activity, shared meal, farewell.</li>
-<li>Plan a local, seasonal, healthy menu and note allergies and dietary needs.</li>
-<li>Plan benefits: how income is shared, who is trained, who is credited.</li>
-<li>Check sustainability and risks: environment, safety, storms or low demand.</li>
-<li>Complete the benefit audit and pitch your proposal in 5–7 minutes.</li>
+<li><strong>Choose the place and partners</strong> — which family, farm, village, cooperative or women's committee would host?</li>
+<li><strong>Map consent</strong> — list the foods, stories and places you would like to share; place each in the open, adapted or private circle, and note who decides.</li>
+<li><strong>Draft the storyboard</strong> — a two-hour or half-day programme: welcome, place and story, hands-on activity, shared meal, farewell.</li>
+<li><strong>Plan the menu</strong> — local, seasonal, healthy dishes, noting allergies and dietary needs.</li>
+<li><strong>Plan benefits</strong> — how income will be shared, who will be trained and who will be credited.</li>
+<li><strong>Check sustainability and risks</strong> — environment, safety, and how to respond to storms or low demand.</li>
+<li><strong>Audit and pitch</strong> — complete the benefit audit, then present your proposal in five to seven minutes.</li>
 </ol>
+<p><strong>Example storyboard</strong> (illustrative, showing the level of detail expected):</p>
+<table>
+<thead><tr><th>Step</th><th>What happens</th><th>Who hosts</th><th>Story told</th><th>Private or off-limits</th></tr></thead>
+<tbody>
+<tr><td>1 Welcome</td><td>Greetings, short blessing, briefing on protocol</td><td>Host family and village <em>matai</em></td><td>How the family came to farm this land</td><td>Family genealogy and title history</td></tr>
+<tr><td>2 Place and story</td><td>Walk through the taro and banana plantation</td><td>Farm family</td><td>How crops are chosen and cared for</td><td>Areas reserved for family use</td></tr>
+<tr><td>3 Hands-on activity</td><td>Harvest taro leaves, prepare <em>palusami</em></td><td>Women of the family</td><td>The recipe's history, credited to the family</td><td>Any ceremonial uses of the dish</td></tr>
+<tr><td>4 Shared meal</td><td><em>Umu</em> meal eaten together, served by protocol</td><td>Host family</td><td>What each dish means and its nutrition</td><td>Ceremonial forms of the meal</td></tr>
+<tr><td>5 Farewell and feedback</td><td>Thanks, local products for sale, feedback</td><td>Host family</td><td>How income helps the village</td><td>None</td></tr>
+</tbody>
+</table>
 
-<h3>Key points</h3>
+<h3>Key takeaways</h3>
 <ul>
-<li>Entrepreneurship and value-added products can preserve traditional foods while creating income.</li>
-<li>Agritourism links health, culture and livelihoods, but only with the right conditions; leakage and unequal benefits are real risks.</li>
-<li>Designing a food experience starts with the consent of those who hold the knowledge, land and sea.</li>
-<li>Fair benefit-sharing is judged by four questions: who earns, who decides, who carries the burden and who is credited.</li>
+<li>Agritourism connects agriculture, tourism, food and culture; farm-to-table links the producer to the consumer.</li>
+<li>Local sourcing by hotels and restaurants supports farmers and keeps income in Samoa, but needs reliable supply, food safety, fair prices and cooperation.</li>
+<li>Respect culture first: seek community consent and follow Samoan protocols; keep private knowledge private and credit families for their stories.</li>
+<li>Protect the environment, promote healthy local food and share benefits fairly with families, farmers, women, youth and communities.</li>
+<li>Improve experiences continuously by listening to hosts and visitors.</li>
 </ul>
 
-<h3>Self-check</h3>
+<h3>Self-check and reflection</h3>
 <ul>
-<li>What is a value-added product? Give two examples using Samoan crops.</li>
-<li>Define agritourism and farm-to-table. What is leakage, and why is it a problem?</li>
-<li>Name the six guiding principles and the three dimensions of sustainability.</li>
-<li>What is cultural appropriation, and how can it be avoided?</li>
-</ul>
-<p><strong>Tofa soifua!</strong> You have reached the end of the learning units — take the module proficiency
-test when you are ready.</p>`,
+<li>Can I explain agritourism and farm-to-table in my own words, and describe the journey of one food product from farm to plate?</li>
+<li>Can I name the three dimensions of sustainability and the four benefit questions?</li>
+<li>What Samoan food tradition would I like to help protect, and what information, stories or practices should remain private?</li>
+<li>If I designed a Samoan food experience for visitors, what would I include, and how would the community benefit?</li>
+</ul>`,
         aiSummaryPrompt:
-          "Write a short proposal (100–150 words) for a food experience in a Samoan village or farm (real or " +
-          "imagined): what visitors do, what stays private, and how you would answer the four benefit questions " +
-          "(who earns, who decides, who carries the burden, who is credited).",
+          "Write a short proposal (100–150 words) for a two-hour Samoan food experience: where it takes place and " +
+          "who hosts, the five stages from welcome to farewell, one healthy local dish, how consent is obtained and " +
+          "how income and credit are shared fairly.",
         microQuizzes: [
           {
             id: "m5-l5-mq1",
-            question: "Which is an example of value addition?",
+            question: "What does \"farm-to-table\" describe?",
             options: [
-              "Turning breadfruit into breadfruit flour or chips",
-              "Selling raw taro at the same price",
-              "Importing chips to sell to tourists",
-              "Leaving surplus bananas to rot",
+              "A short, transparent chain in which food moves from local production to the people who eat it",
+              "Food imported from overseas and served in hotels",
+              "Food stored permanently on the farm",
+              "A farm that does not sell its produce",
             ],
             correctIndex: 0,
           },
@@ -4510,126 +4752,130 @@ test when you are ready.</p>`,
         title: "5.6 Module summary and proficiency test",
         content: `<h3>Module summary</h3>
 <ul>
-<li><strong>Food and fa'a Samoa</strong> — food expresses respect (fa'aaloalo), love and care (alofa) and service (tautua); chiefs, church leaders and government leaders are served first at formal meals.</li>
-<li><strong>Land, sea and seasons</strong> — root crops for energy, fruits and vegetables for vitamins, seafood for protein and minerals; about four-fifths of land is customary land, so consent is central.</li>
-<li><strong>The umu and the table</strong> — the umu is both a slow-cooking method and a social event; communities decide what is open, adapted or private.</li>
-<li><strong>Nutrition and climate</strong> — the nutrition transition is linked to rising NCDs; climate change threatens crops and reefs; traditional knowledge plus climate-smart practice builds resilience.</li>
-<li><strong>From plantation to plate</strong> — entrepreneurship, value addition and agritourism can support farmers and healthy food when consent, fair benefit-sharing and honesty about staging are in place.</li>
+<li><strong>Samoan food culture</strong> — food is part of <em>fa'a Samoa</em>, reflecting family, community, respect, hospitality, identity and traditional knowledge; it is about relationships and cultural practice, not only nourishment.</li>
+<li><strong>Traditional crops — taro and coconut</strong> — <em>talo</em> and <em>niu</em> support Samoa's food system, nutrition, culture, livelihoods and food security; protecting them and the knowledge around them matters for future generations.</li>
+<li><strong>Samoan food and nutrition</strong> — traditional local foods support healthy diets, while the shift to imported and processed foods creates health and cultural challenges; fresh, local and nutritious choices support healthier communities.</li>
+<li><strong>Entrepreneurship and food culture</strong> — traditional foods and local crops can become value-added products, food businesses and cultural experiences that create income and employment.</li>
+<li><strong>Agritourism and farm-to-table</strong> — visitors experience where food is grown, prepared and shared; farm-to-table supports farmers, strengthens local value chains and promotes fresh, seasonal food.</li>
+<li><strong>Safeguarding food heritage</strong> — cultural protocols, community consent, traditional knowledge, healthy food, environmental sustainability and fair benefit-sharing let communities remain the owners and storytellers of their heritage.</li>
 </ul>
+<p><em>"Our food is our heritage, our strength and our future."</em> — NUS, closing message of the module.</p>
+
+<h3>Final group discussion</h3>
+<p>How can Samoa preserve its traditional food culture while promoting healthy eating, sustainable agriculture,
+entrepreneurship and responsible agritourism? Use examples from food culture, taro and coconut, nutrition,
+entrepreneurship, farm-to-table practice and safeguarding food heritage.</p>
+
 <h3>Proficiency test</h3>
-<p>The test has 10 multiple-choice questions with one correct answer each. Pass mark: 7 out of 10. Suggested time:
-about 30 minutes.</p>`,
+<p>The test has 10 multiple-choice questions with one correct answer each, covering Samoan food culture, traditional
+crops (taro and coconut), food and nutrition, entrepreneurship, agritourism and farm-to-table, and safeguarding food
+heritage. Pass mark: 7 out of 10. Suggested time: about 30 minutes.</p>`,
         quiz: {
           questions: [
             {
               id: "m5-q1",
-              question: "In fa'a Samoa, which statement best describes the role of food at formal meals?",
+              question: "What is an important principle of Samoan food culture?",
               options: [
-                "Food is mainly a matter of nutrition and has no social rules",
-                "Food expresses respect, hospitality and collective responsibility, and serving order reflects social structure",
-                "Food is a private matter for each individual",
-                "Food is mainly a commercial product",
-              ],
-              correctIndex: 1,
-            },
-            {
-              id: "m5-q2",
-              question: "Which groups are traditionally served first at formal Samoan meals?",
-              options: [
-                "Whoever arrives first",
-                "The young people who did the cooking",
-                "Overseas visitors only",
-                "Chiefs, church leaders and ministers, and government leaders",
+                "Eating alone",
+                "Buying only imported foods",
+                "Avoiding traditional foods",
+                "Sharing food with family and community",
               ],
               correctIndex: 3,
             },
             {
+              id: "m5-q2",
+              question: "Which of the following is a traditional staple crop in Samoa?",
+              options: ["Wheat", "Corned beef", "Taro", "Rice"],
+              correctIndex: 2,
+            },
+            {
               id: "m5-q3",
-              question: "Which pairing of food group and main nutrition contribution matches the NUS presentation?",
+              question: "Why is coconut important in Samoan food culture?",
               options: [
-                "Root crops: carbohydrates for energy",
-                "Fresh fruits and vegetables: protein and iron",
-                "Seafood: mainly carbohydrates",
-                "Coconut cream: mainly vitamins",
+                "It is used only for decoration",
+                "It provides food, drink, oil, and other useful products",
+                "It cannot be used in traditional cooking",
+                "It is mainly imported from other countries",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m5-q4",
+              question: "Which of the following is an example of a healthy Samoan meal?",
+              options: [
+                "Taro, fish, vegetables, and coconut-based foods in moderation",
+                "Soft drinks and sweets only",
+                "Fried foods at every meal",
+                "Processed snacks and energy drinks",
               ],
               correctIndex: 0,
             },
             {
-              id: "m5-q4",
-              question: "Why does customary land matter for agritourism planning in Samoa?",
-              options: [
-                "The government owns all farms and decides what is grown",
-                "Visitors may enter any family garden they find",
-                "Families and villages hold the land, so their consent is needed before it is used",
-                "Customary land cannot be used to grow food",
-              ],
-              correctIndex: 2,
-            },
-            {
               id: "m5-q5",
-              question: "What is the umu?",
+              question: "How can traditional food culture support entrepreneurship?",
               options: [
-                "A raw fish dish with coconut cream",
-                "An earth oven that uses heated stones and leaves to slow-cook food",
-                "A ceremonial bowl for kava",
-                "A taro leaf parcel with coconut cream",
+                "By discouraging local food production",
+                "By creating value-added products from local crops and traditional foods",
+                "By depending only on imported products",
+                "By avoiding traditional recipes",
               ],
               correctIndex: 1,
             },
             {
               id: "m5-q6",
-              question: "Which action best respects food heritage when designing a visitor experience?",
+              question: "What does \"farm to table\" generally mean?",
               options: [
-                "Shortening a ceremonial meal so it fits the tour schedule",
-                "Presenting a demonstration as a private family ritual",
-                "Selling a family's recipe under the business's own name",
-                "Asking the community what is open, adapted or private, and letting hosts tell their own stories",
+                "Food is imported from overseas",
+                "Food moves directly from local production to consumers or visitors",
+                "Food is stored permanently on farms",
+                "Farmers do not sell their produce",
               ],
-              correctIndex: 3,
+              correctIndex: 1,
             },
             {
               id: "m5-q7",
-              question: "What does the nutrition transition in Samoa refer to?",
+              question: "How can agritourism promote Samoan food culture?",
               options: [
-                "A shift from traditional diets of local foods to diets with many imported, processed foods",
-                "A move from cooked food to raw food",
-                "An increase in daily physical activity",
-                "A shift from eating fish to eating only crops",
+                "By allowing visitors to experience local farms, food, and traditional practices",
+                "By replacing local foods with imported foods",
+                "By preventing visitors from visiting plantations",
+                "By promoting only fast food",
               ],
               correctIndex: 0,
             },
             {
               id: "m5-q8",
-              question: "Which set of conditions is linked to the shift to processed foods?",
+              question: "Which activity is an example of a farm-to-table experience in Samoa?",
               options: [
-                "Taro leaf blight and cyclone damage",
-                "Higher physical activity and better fibre intake",
-                "Rising obesity, type 2 diabetes, hypertension and heart disease",
-                "Faster growth of coral reefs",
+                "Visiting a plantation, harvesting local crops, and preparing a traditional meal",
+                "Buying only imported canned food",
+                "Eating food without knowing where it came from",
+                "Avoiding local farmers",
               ],
-              correctIndex: 2,
+              correctIndex: 0,
             },
             {
               id: "m5-q9",
-              question: "Which statement best defines agritourism?",
+              question: "Why is safeguarding food heritage important in Samoa?",
               options: [
-                "Any holiday near a hotel swimming pool",
-                "Tourism based on farms, food and cultural experiences, where visitors learn how food is grown and enjoy local produce",
-                "Tourism that consists only of buying souvenirs",
-                "Tourism that serves imported food to visitors",
+                "To prevent young people from learning traditional food practices",
+                "To preserve traditional knowledge, recipes, crops, and cultural practices for future generations",
+                "To replace traditional foods with imported foods",
+                "To reduce community participation in food preparation",
               ],
               correctIndex: 1,
             },
             {
               id: "m5-q10",
-              question: "Which four questions test whether benefits from a food experience are shared fairly?",
+              question: "Which action best supports the sustainable future of Samoan food culture?",
               options: [
-                "Who pays, who travels, who cooks, who photographs?",
-                "How many visitors, how long, how far, how cheap?",
-                "Who is oldest, who is richest, who is nearest, who is first?",
-                "Who earns, who decides, who carries the burden, who is credited?",
+                "Protecting traditional knowledge while promoting healthy, sustainable, and locally produced foods",
+                "Depending entirely on imported food",
+                "Stopping the cultivation of traditional crops",
+                "Avoiding traditional food preparation methods",
               ],
-              correctIndex: 3,
+              correctIndex: 0,
             },
           ],
         },
@@ -4639,8 +4885,8 @@ about 30 minutes.</p>`,
       {
         id: "m5-mat1",
         type: "fact-sheet",
-        title: "Glossary of Samoan food culture",
-        note: "Real content — NUS Module \"Samoan Culture of Food — Farm to table\", Glossary",
+        title: "Glossary of Samoan food culture (with pronunciation)",
+        note: "Real content — NUS D3.2 \"Samoan Food Culture\", Scripts & annexes, Glossary of terms",
         body:
           "<dl>" +
           MODULE5_GLOSSARY.map(({ term, definition }) => `<dt>${term}</dt><dd>${definition}</dd>`).join("") +
@@ -4650,151 +4896,175 @@ about 30 minutes.</p>`,
       {
         id: "m5-mat2",
         type: "fact-sheet",
-        title: "Fact sheet: Samoan food at a glance",
-        note: "Real content — NUS Module, Supplementary material S4",
+        title: "Fact sheet: Samoan food groups at a glance",
+        note: "Real content — NUS D3.2 \"Samoan Food Culture\", Learning content, Unit 2",
         body: `<table>
-<thead><tr><th>Topic</th><th>Key facts</th></tr></thead>
+<thead><tr><th>Food group</th><th>Examples (Samoan names where used)</th><th>Main contribution</th><th>Cultural note</th></tr></thead>
 <tbody>
-<tr><td>Way of life</td><td>Fa'a Samoa organises life around the aiga (family), matai (chiefs), nu'u (village) and lotu (church)</td></tr>
-<tr><td>Values at the table</td><td>Fa'aaloalo (respect), alofa (love and care), tautua (service)</td></tr>
-<tr><td>Serving order</td><td>Chiefs, church leaders and ministers, and government leaders are served first at formal meals; children are honoured on White Sunday</td></tr>
-<tr><td>Weekly feast</td><td>To'ona'i, the Sunday meal after church, often cooked in an umu</td></tr>
-<tr><td>Staples</td><td>Talo (taro), ta'amu (giant taro), ulu (breadfruit), fa'i (banana), ufi (yam), coconut</td></tr>
-<tr><td>Sea foods</td><td>Fish, octopus, shellfish, seaweed, and the seasonal palolo</td></tr>
-<tr><td>Cooking</td><td>Umu earth oven with hot stones and leaves; boiling; roasting; raw fish dishes</td></tr>
-<tr><td>Signature dishes</td><td>Palusami, oka, umu-baked root crops, baked pork, koko Samoa, panipopo</td></tr>
-<tr><td>Land</td><td>About four-fifths of land is customary land held by families under matai</td></tr>
-<tr><td>Diet change</td><td>More imported and processed foods; rising obesity, type 2 diabetes, hypertension and heart disease</td></tr>
-<tr><td>Agritourism</td><td>Food and gastronomy workshops, farm and cocoa tours, food trails, cooking demonstrations, farmer and tourism partnerships</td></tr>
-<tr><td>Key idea</td><td>Agritourism links health, culture and livelihoods and encourages a return to nutritious traditional foods</td></tr>
+<tr><td>Root crops and starchy fruits</td><td>Talo, ta'amu, ulu, fa'i, ufi</td><td>Carbohydrates, energy, fibre</td><td>Staples at daily meals and feasts</td></tr>
+<tr><td>Leafy vegetables</td><td>Taro leaves (lu'au) and garden greens</td><td>Vitamins, minerals, fibre</td><td>Palusami is a signature dish</td></tr>
+<tr><td>Fruits</td><td>Papaya, mango, pineapple, banana, citrus</td><td>Vitamins, fibre</td><td>Eaten fresh, in desserts and as snacks</td></tr>
+<tr><td>Seafood</td><td>Fish, octopus, shellfish, seaweed, palolo</td><td>Protein, minerals such as iron</td><td>Seasonal and community-managed</td></tr>
+<tr><td>Coconut products</td><td>Drinking nut, cream, oil</td><td>Energy, flavour</td><td>Used in many dishes; portion size matters</td></tr>
+<tr><td>Animal foods</td><td>Pork, chicken</td><td>Protein, fat</td><td>Closely linked to ceremonies and festive meals</td></tr>
 </tbody>
 </table>`,
       },
       {
         id: "m5-mat3",
-        type: "case-study",
-        title: "Case studies: cocoa tour, 2025 Gastronomy Tourism Workshop, turkey tail policy, Pacific comparisons",
-        note: "Real content — NUS Module, Supplementary material S1",
-        body: `<h4>Case 1: A cocoa plantation tour in Samoa</h4>
-<p>Visitors walk through a family cocoa plantation, learn how pods are harvested, fermented, dried and roasted, and
-taste koko Samoa and chocolate. The tour links a crop, a family, a place and a product in one story.
-<em>Which parts of the farm give visitors a sense of place? What should be behind the scenes? Who earns at each
-step?</em></p>
-<h4>Case 2: The 2025 Gastronomy Tourism Workshop, Samoa</h4>
-<p>On 19 November 2025 the Pacific Tourism Organisation (SPTO) and the Samoa Tourism Authority (STA) hosted a
-Gastronomy Tourism Workshop focused on localising cuisine in the visitor experience, developing food trails and
-integrating culinary heritage into sustainable itineraries. Tour operators, hoteliers, small businesses, NGOs and
-training institutions took part, and the National University of Samoa presented its agritourism training and
-research. Participants discussed a national agritourism strategy, and STA announced plans for a dedicated
-taskforce. <em>Who should be at the table when a national agritourism strategy is written? What role should
-villages and women's committees play?</em></p>
-<h4>Case 3: The turkey tail policy</h4>
-<p>In 2007 Samoa banned imports of turkey tails because of health concerns. During negotiations to join the WTO the
-ban became a trade issue and was removed as part of the accession process (accession in 2012; ban repealed in
-2013), with high import duties used instead. The Ministry of Health later commissioned a study on a trade-compliant
-nutrition policy. <em>Why were turkey tails popular? What alternatives to a ban could improve diets without
-harming livelihoods or culture?</em></p>
-<h4>Case 4: Pacific comparisons</h4>
-<p>In Fiji, an ACIAR-supported programme helped five agritourism businesses become market-ready, including a
-crop-to-cup coffee tour near Sigatoka where guests see beans being dried. In Vanuatu, a project under the banner of
-Regenerative Vanua has been recognised for building regenerative agritourism and gastronomy experiences while
-respecting Indigenous knowledge systems. <em>What can Samoan hosts learn from these examples? How can tourism
-support Indigenous knowledge without taking it over?</em></p>`,
-      },
-      {
-        id: "m5-mat4",
         type: "checklist",
-        title: "Checklist: planning a Samoan food experience",
-        note: "Real content — NUS Module, Supplementary material S2",
+        title: "Checklist: benefit audit for a Samoan food experience",
+        note: "Real content — NUS D3.2 \"Samoan Food Culture\", Learning content, Unit 6 (mark each item yes, partly or no, then write three actions for the weakest items)",
         checklistItems: [
-          "The family and village have agreed which foods, stories and places are shared, and who gave consent is recorded",
+          "The community has agreed which foods, stories and places are shared",
           "A host from the community leads the storytelling",
-          "The programme says honestly what is a demonstration and what is daily life",
           "Ingredients are local and seasonal wherever possible",
-          "The menu is built around local root crops, greens, fruit and fish, with moderate coconut cream and no sugary drinks",
-          "Visitors take part actively (harvest, prepare, cook or eat together)",
-          "Visitors receive a briefing on protocol before arrival",
+          "Visitors take part actively",
+          "The experience states honestly what is staged",
+          "Waste is reduced and single-use items are avoided",
+          "Income is shared fairly and the split is written down",
           "Allergy, dietary and religious needs are asked in advance",
-          "Safety rules are in place for the umu (fire, hot stones, children) and for food hygiene",
-          "Waste is reduced, and leaves, baskets and reusable items replace single-use plastic",
-          "Income is shared fairly, and the split is written down",
-          "Women, young people and elders have roles and are credited",
-          "Group size respects the land, reef and community",
-          "Feedback from hosts and visitors is collected after each event",
+          "Group size respects the land and community",
+          "Feedback from hosts and visitors is gathered after each event",
         ],
       },
-      worksheetMaterialM5("m5-mat5", "Worksheet A – Three circles: open, adapted or private", [
-        "Food practice 1 — open / adapted / private, who decides, and why",
-        "Food practice 2 — open / adapted / private, who decides, and why",
-        "Food practice 3 — open / adapted / private, who decides, and why",
-        "Food practice 4 — open / adapted / private, who decides, and why",
-        "Food practice 5 — open / adapted / private, who decides, and why",
+      worksheetMaterialM5("m5-ws1", "Worksheet 1 – Introduction to Samoan food culture", [
+        "Name of Traditional Samoan Food",
+        "What is Food and Fa'a Samoa",
+        "Describe any Traditional Food Preparation",
+        "What are the Family and Community roles",
+        "Identify any Cultural Protocols",
+        "Identify Local and Seasonal Food Ingredients",
+        "Explain Food Culture and Tourism",
+        "Reflection — What did you learn about Samoan Food culture?",
+        "Reflection — Why is food important to Fa'a Samoa?",
+        "Reflection — What traditional Samoan food did you learn about?",
+        "Reflection — How does Samoan food bring families and communities together?",
+        "Reflection — What traditional food preparation method did you observe?",
+        "Reflection — Which food in your community would a visitor misunderstand most easily, and why?",
+        "Reflection — What could be lost if serving customs were shortened or staged only for visitors?",
       ]),
-      worksheetMaterialM5("m5-mat6", "Worksheet B – Experience storyboard (two-hour food experience)", [
-        "1 Welcome — what happens, who hosts, story told, what stays private",
-        "2 Place and story — what happens, who hosts, story told, what stays private",
-        "3 Hands-on activities — what happens, who hosts, story told, what stays private",
-        "4 Shared meal — what happens, who hosts, story told, what stays private",
-        "5 Farewell and feedback — what happens, who hosts, story told, what stays private",
+      worksheetMaterialM5("m5-ws2", "Worksheet 2 – Traditional crops (taro and coconut) and their role", [
+        "Identification of Taro and Coconut",
+        "Traditional Food uses",
+        "Cultural Importance",
+        "Traditional Farming Practices",
+        "Nutritional Value",
+        "Economic and Livelihood role",
+        "Sustainability and Climate Resilience",
+        "Reflection — What did you learn about taro and coconut?",
+        "Reflection — Why are taro and coconut important in Samoan culture?",
+        "Reflection — How are taro and coconut used in traditional Samoan foods?",
+        "Reflection — What are the nutritional benefits of taro and coconut?",
+        "Reflection — How do these crops support families and communities?",
+        "Reflection — How can we protect and sustainably grow taro and coconut?",
+        "Reflection — How can climate change affect taro and coconut production?",
+        "Reflection — Which ingredient in your meal map depends most on a fragile environment, and what would protect it?",
+        "Reflection — How would you explain the sense of place to a visitor in two sentences?",
       ]),
-      worksheetMaterialM5("m5-mat7", "Worksheet C – Nutrition matching and food map", [
-        "Talo (taro) — main contribution, where it comes from, season",
-        "Ulu (breadfruit) — main contribution, where it comes from, season",
-        "Taro leaves — main contribution, where it comes from, season",
-        "Papaya — main contribution, where it comes from, season",
-        "Fish — main contribution, where it comes from, season",
-        "Coconut cream — main contribution, where it comes from, season",
+      worksheetMaterialM5("m5-ws3", "Worksheet 3 – Samoan food and nutrition", [
+        "Traditional Samoan Foods",
+        "Nutritional Value",
+        "Balanced Diet",
+        "Healthy Food Choices",
+        "Traditional Food Preparation",
+        "Food, Health and Well-being",
+        "Sustainable and Local foods",
+        "Reflection — What did you learn about Samoan food and nutrition?",
+        "Reflection — What are some nutritious traditional Samoan foods?",
+        "Reflection — Why is a balanced diet important?",
+        "Reflection — How can traditional Samoan foods support good health?",
+        "Reflection — What unhealthy food choices should we limit?",
+        "Reflection — How can we make Samoan meals healthier?",
+        "Reflection — Why is it important to eat more local and seasonal foods?",
+        "Reflection — Which change in the local food environment would most help families eat more local foods?",
+        "Reflection — How can a community protect traditional foods without ignoring the health risks of some feast foods?",
+      ]),
+      worksheetMaterialM5("m5-ws4", "Worksheet 4 – Entrepreneurship and food culture", [
+        "Role of Entrepreneurship in Preserving Samoan Food Culture",
+        "Local Food Business Opportunities",
+        "Value-Added Products Using Samoan Crops and Traditional Food",
+        "Application of Climate-Smart and Sustainable Practices",
+        "Food Waste and Environmental Impacts",
+        "Avenues for Local Farmers, Producers and Communities",
+        "Integrating Entrepreneurship, Culture and Sustainability",
+        "Reflection — What traditional Samoan food or food practice in my community should be preserved for future generations? Why?",
+        "Reflection — What local food business could I start using resources available in my community?",
+        "Reflection — Which Samoan crop could be developed into a value-added product, and who could benefit from it?",
+        "Reflection — What climate-smart or sustainable practice could I introduce at home, on a farm or in a tourism business?",
+        "Reflection — Where does most food waste occur in my household, school or community, and what could be done to reduce it?",
+        "Reflection — How can farmers, families, villages and tourism businesses work together to create better agritourism opportunities?",
+        "Reflection — How can I help promote Samoa's food culture while also protecting the environment?",
+      ]),
+      worksheetMaterialM5("m5-ws5", "Worksheet 5 – Agritourism and farm to table: from plantation to plate", [
+        "What is Agritourism?",
+        "What is the status of Agritourism in Samoa?",
+        "Farm-to-Table and Farm-to-Fork Approach",
+        "How can Agritourism promote healthy food?",
+        "Give an example of a product from Plantation to plate",
+        "How can hotels, restaurants and businesses support local farmers",
+        "What are some challenges of Agritourism?",
+        "What are some opportunities of Agritourism?",
+        "Reflection — What is agritourism?",
+        "Reflection — What is meant by the farm-to-table approach?",
+        "Reflection — How can agritourism support local farmers in Samoa?",
+        "Reflection — Name two examples of agritourism activities in Samoa.",
+        "Reflection — How can agritourism promote healthy eating?",
+        "Reflection — Why is it important to know where our food comes from?",
+        "Reflection — Choose one Samoan food product. How does it move from the plantation to the plate?",
+        "Reflection — How can hotels and restaurants support local farmers and producers?",
+        "Reflection — What are two challenges facing agritourism in Samoa?",
+        "Reflection — What is one important lesson you learned about agritourism?",
+      ]),
+      worksheetMaterialM5("m5-ws6", "Worksheet 6 – Safeguarding food heritage in Samoa", [
+        "Share a good food experience",
+        "How can you promote good food experience to others",
+        "Design a visitor Food Tour Programme",
+        "Design healthy food and menu",
+        "Create a reel on social media on Samoan Food culture",
+        "Share Benefits and Improving or Evaluation Feedback",
+        "Comment on your Farm Tour Experience",
+        "Reflection — What made your food experience enjoyable and meaningful?",
+        "Reflection — How would you encourage others to try this food experience?",
+        "Reflection — What activities would you include in your food tour?",
+        "Reflection — What healthy Samoan foods would you include in your menu?",
+        "Reflection — What important message about Samoan food culture would you share?",
+        "Reflection — What feedback did you receive, and how can you improve the experience?",
+        "Reflection — What did you learn from your farm tour experience?",
+        "Reflection — Which part of your design would you most want the host community to review before it goes ahead?",
       ]),
       {
-        id: "m5-mat8",
+        id: "m5-mat-umu",
         type: "worksheet",
-        title: "Interview guide: elders and food change",
-        note: "Real content — NUS Module, Supplementary material S6. Interview an elder, farmer, fisher or cook for about 20 minutes, with permission to record; afterwards write a 150-word summary and thank the interviewee.",
+        title: "Group activity template: the umu — cooking, culture and community",
+        note: "Real, fillable template — NUS D3.2 \"Samoan Food Culture\", Learning content, Group activity",
         worksheetFields: [
-          "What foods did you eat most when you were a child?",
-          "Who taught you to grow, catch or prepare them?",
-          "Which foods do you eat less now, and why?",
-          "What do you think changed the way families eat?",
-          "When is the umu prepared in your family, and who does what?",
-          "What would you like young people to know about traditional food?",
-          "What parts of food culture would you share with visitors, and what would you keep private?",
-          "150-word summary of the interview (with quotes you have permission to use)",
+          "What is an umu?",
+          "Step 1 – Prepare the fire and stones: describe what happens",
+          "Step 2 – Prepare the food: list examples of foods prepared",
+          "Step 3 – Clear and arrange the stones: describe what happens",
+          "Step 4 – Load the umu: explain how the food is arranged",
+          "Step 5 – Cover and cook: explain how the food is covered and cooked",
+          "Step 6 – Open and serve: explain how the food is removed and shared",
+          "Family and community roles: who may help and what they do",
+          "Why is the umu a social event? Explain how it brings people together",
+          "Food and cultural values demonstrated through preparing and sharing food",
+          "Safety and hygiene: at least three important safety practices",
+          "How could an umu be demonstrated safely for visitors as part of an agritourism experience?",
+          "Group conclusion: why is the umu important to Samoan food culture?",
         ],
-      },
-      {
-        id: "m5-mat9",
-        type: "photo-story",
-        title: "Photo story brief: one dish from plantation or reef to table",
-        note: "Real content — NUS Module, Supplementary material S5",
-        body:
-          "<p>Create six to ten photographs telling the story of one dish from plantation or reef to table: the " +
-          "place, the producer, the preparation, the meal and the people. Add a one-line caption to each. Obtain " +
-          "written consent from everyone shown, avoid photographing sacred items or ceremonies without permission, " +
-          "and credit the photographer and the family. Submit as a short slide deck or PDF.</p>",
-      },
-      {
-        id: "m5-mat10",
-        type: "infographic",
-        title: "Infographic briefs: the traditional and modern plate; from plantation to plate",
-        note: "Real content — NUS Module, Supplementary material S7 (briefs; final graphics to be produced)",
-        body:
-          "<p><strong>Infographic 1: The traditional plate and the modern plate.</strong> One page comparing two " +
-          "meals: what is on each plate, where each food comes from, and the main differences in fibre, added sugar " +
-          "and salt, cost and social meaning. Use plain language and local icons, and avoid blaming people.</p>" +
-          "<p><strong>Infographic 2: From plantation to plate.</strong> One page showing five steps (grow, harvest, " +
-          "prepare, share, remember), the people involved at each step and one sustainability action for each. Use " +
-          "local images with permission.</p>",
       },
       {
         id: "m5-mat11",
         type: "recommended-links",
         title: "Recommended reading and links",
-        note: "Real content — NUS Module, Supplementary material S8 and Units 5–6 linked materials",
+        note: "Real content — NUS D3.2 \"Samoan Food Culture\", Annex B",
         body: `<ul>
-<li><a href="https://www.ifieleele.com/" target="_blank" rel="noopener">Ifieleele Plantation</a></li>
-<li><a href="https://www.samoa.travel/plan-book/activities/savaia-giant-clam-sanctuary/" target="_blank" rel="noopener">Savaia Giant Clam Sanctuary (Samoa Tourism Authority)</a></li>
 <li><a href="https://www.samoa.travel/discover/our-food-and-cuisine/samoan-food/" target="_blank" rel="noopener">Samoa Tourism Authority — Samoan food</a></li>
+<li><a href="https://home.nps.gov/npsa/learn/historyculture/samoan-food-and-culture.htm" target="_blank" rel="noopener">US National Park Service — Samoan food and culture</a></li>
+<li><a href="https://psu.pb.unizin.org/internatag/chapter/food-in-samoa/" target="_blank" rel="noopener">Penn State and Unizin — Food in Samoa</a></li>
 <li><a href="https://southpacificislands.travel/sustainable/gastronomy-tourism-project/" target="_blank" rel="noopener">Pacific Sustainable Tourism Portal — Gastronomy Tourism Project</a></li>
+<li><a href="https://southpacificislands.travel/samoa-strengthens-culinary-tourism-through-regional-collaboration-and-capacity-building/" target="_blank" rel="noopener">SPTO — Samoa strengthens culinary tourism (December 2025)</a></li>
 <li><a href="https://www.aciar.gov.au/media-search/blogs/growing-agritourism-pacific" target="_blank" rel="noopener">ACIAR — Growing agritourism in the Pacific</a></li>
 <li><a href="https://extranet.who.int/ncdsmicrodata/index.php/catalog/study/WSM_2013_STEPS_v01" target="_blank" rel="noopener">WHO — Samoa STEPS survey 2013</a></li>
 <li><a href="https://www.agri-tour.eu/" target="_blank" rel="noopener">AGRI-TOUR project website</a> and <a href="https://www.youtube.com/@AgriTourProject" target="_blank" rel="noopener">YouTube channel</a></li>
@@ -4823,8 +5093,8 @@ support Indigenous knowledge without taking it over?</em></p>`,
       },
     ],
     references: [
-      "National University of Samoa (NUS), Samoan Culture of Food — Farm to Table: AGRI-TOUR MOOC module (D3.2, final version 2026)",
-      "NUS presentation, Samoan Food Culture: Promoting Healthy Food through Agritourism (21 slides)",
+      "National University of Samoa (NUS), Samoan Food Culture: AGRI-TOUR D3.2 scripts & annexes, practical worksheets, proficiency test and learning content (2026)",
+      "NUS presentation, Samoan Food Culture: Promoting Healthy Food through Agritourism",
       "ACIAR, Growing agritourism in the Pacific: https://www.aciar.gov.au/media-search/blogs/growing-agritourism-pacific",
       "ACIAR, Vanuatu's regenerative agritourism: https://www.aciar.gov.au/media-search/blogs/vanuatus-regenerative-agritourism",
       "AGRI-TOUR project website: https://www.agri-tour.eu/",
