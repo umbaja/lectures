@@ -25,7 +25,9 @@ jobs:
         with:
           node-version: 20
       - run: npm ci
-      - run: npx vite build --base=/lectures/
+      # Served at the root of the custom domain https://mooc.agri-tour.eu
+      # (set in repo Settings → Pages → Custom domain).
+      - run: npx vite build --base=/
         env:
           VITE_API_URL: ${{ secrets.VITE_API_URL }}
       - uses: actions/upload-pages-artifact@v3

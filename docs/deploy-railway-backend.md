@@ -46,7 +46,7 @@ other participant silently gets nothing (the Railway logs show a
    - `EMAIL_FROM` — a sender on the verified domain, e.g.
      `AGRI-TOUR MOOC <noreply@agritour-project.eu>`.
    - `FRONTEND_URL` — the public course URL the link should open, e.g.
-     `https://umbaja.github.io/lectures` (no trailing slash).
+     `https://mooc.agri-tour.eu` (no trailing slash).
 4. Railway redeploys automatically. Register on the site with an address
    that is *not* the Resend account owner's and check the email arrives.
 

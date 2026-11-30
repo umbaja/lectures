@@ -45,16 +45,20 @@ pass ≥ 7/10), reference list. The module test is lesson `m<N>-l6`.
 
 ## Where things run (production)
 
-- **Frontend:** GitHub Pages — https://umbaja.github.io/lectures
+- **Frontend:** GitHub Pages on the custom domain https://mooc.agri-tour.eu
+  (DNS: CNAME `mooc` → `umbaja.github.io.`; domain set in repo
+  Settings → Pages → Custom domain, no `CNAME` file needed with Actions
+  deploys). The old https://umbaja.github.io/lectures redirects there.
   - Deployed by `.github/workflows/deploy-pages.yml` on every push to
-    `main`. Built with `--base=/lectures/`.
+    `main`. Built with `--base=/` (it was `/lectures/` before the custom
+    domain — the two must change together).
   - `VITE_API_URL` comes from the GitHub Actions secret of the same name.
 - **Backend:** Railway (Express service + Postgres), redeploys
   automatically on push to `main`. Health check: `<api-url>/health` →
   `{"ok":true}` (the root `/` returns "Cannot GET /", which is normal).
 - **Email confirmation:** Resend, with a verified sending domain.
   Railway variables: `RESEND_API_KEY`, `EMAIL_FROM` (sender on the verified
-  domain), `FRONTEND_URL` (`https://umbaja.github.io/lectures`).
+  domain), `FRONTEND_URL` (`https://mooc.agri-tour.eu`).
   Without a verified domain Resend only delivers to the account owner —
   that was the cause of "emails only reach me" earlier.
 - **AI summary feedback** (`/api/evaluate-summary`): Anthropic API,
