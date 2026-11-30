@@ -336,6 +336,92 @@ app.post("/api/evaluate-summary", async (req, res) => {
   res.json({ feedback, passed });
 });
 
+// ---------------------------------------------------------------------------
+// Admin dashboard (read-only). Protected by a shared secret: set ADMIN_TOKEN
+// (at least 24 random characters) in Railway → Variables. The dashboard page
+// (admin.html) sends it as "Authorization: Bearer <token>". Without
+// ADMIN_TOKEN these endpoints are disabled rather than open.
+
+const ADMIN_TOKEN_MIN_LENGTH = 24;
+
+function requireAdmin(req, res, next) {
+  const expected = process.env.ADMIN_TOKEN || "";
+  if (expected.length < ADMIN_TOKEN_MIN_LENGTH) {
+    return res.status(503).json({ error: "Admin access is not configured on the server (ADMIN_TOKEN)." });
+  }
+  const header = req.get("authorization") || "";
+  const given = header.startsWith("Bearer ") ? header.slice(7) : "";
+  const a = crypto.createHash("sha256").update(given).digest();
+  const b = crypto.createHash("sha256").update(expected).digest();
+  if (!given || !crypto.timingSafeEqual(a, b)) {
+    return res.status(401).json({ error: "Invalid admin token." });
+  }
+  res.set("Cache-Control", "no-store");
+  next();
+}
+
+/** Everything the dashboard needs in one round trip; the page aggregates it with the course structure. */
+app.get("/api/admin/overview", requireAdmin, async (_req, res) => {
+  try {
+    const [participants, progress, videos, checkpoints, summaries] = await Promise.all([
+      pool.query(
+        `select p.email, p.name, p.wants_certificate, p.email_verified, p.consent_at as registered_at,
+                greatest(
+                  p.consent_at,
+                  (select max(updated_at) from progress where participant_email = p.email),
+                  (select max(updated_at) from video_watch where participant_email = p.email),
+                  (select max(answered_at) from checkpoint_answers where participant_email = p.email),
+                  (select max(created_at) from summary_reviews where participant_email = p.email)
+                ) as last_activity
+         from participants p
+         order by p.consent_at desc`,
+      ),
+      pool.query(`select participant_email, lesson_id, completed, quiz_score, updated_at from progress`),
+      pool.query(`select participant_email, lesson_id, watched_seconds, seek_count, watched from video_watch`),
+      pool.query(
+        `select participant_email, lesson_id, checkpoint_id,
+                count(*)::int as attempts,
+                bool_or(correct) as ever_correct,
+                (array_agg(correct order by attempt, answered_at))[1] as first_correct
+         from checkpoint_answers
+         group by participant_email, lesson_id, checkpoint_id`,
+      ),
+      pool.query(
+        `select participant_email, lesson_id, count(*)::int as attempts, bool_or(passed) as passed
+         from summary_reviews
+         group by participant_email, lesson_id`,
+      ),
+    ]);
+    res.json({
+      generatedAt: new Date().toISOString(),
+      passScore: PASS_SCORE,
+      participants: participants.rows,
+      progress: progress.rows,
+      videoWatch: videos.rows,
+      checkpoints: checkpoints.rows,
+      summaries: summaries.rows,
+    });
+  } catch (err) {
+    console.error("admin overview failed:", err);
+    res.status(500).json({ error: "database error" });
+  }
+});
+
+/** One learner's written summaries with the AI feedback (loaded only when a learner is opened). */
+app.get("/api/admin/participants/:email/summaries", requireAdmin, async (req, res) => {
+  try {
+    const result = await pool.query(
+      `select lesson_id, summary_text, ai_feedback, passed, created_at
+       from summary_reviews where participant_email = $1 order by created_at desc`,
+      [req.params.email],
+    );
+    res.json({ summaries: result.rows });
+  } catch (err) {
+    console.error("admin summaries failed:", err);
+    res.status(500).json({ error: "database error" });
+  }
+});
+
 const port = process.env.PORT || 3000;
 
 migrate()

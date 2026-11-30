@@ -30,6 +30,10 @@ jobs:
       - run: npx vite build --base=/
         env:
           VITE_API_URL: ${{ secrets.VITE_API_URL }}
+          # Umami analytics (optional — tracking is off while these are empty).
+          # Set as repository *variables* in Settings → Secrets and variables → Actions → Variables.
+          VITE_UMAMI_SRC: ${{ vars.UMAMI_SRC }}
+          VITE_UMAMI_WEBSITE_ID: ${{ vars.UMAMI_WEBSITE_ID }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

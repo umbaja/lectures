@@ -48,6 +48,7 @@ import {
   saveSummaryFeedback,
   requestSummaryFeedback,
 } from "./ai-summary";
+import { initAnalytics, trackEvent, trackView } from "./analytics";
 
 const app = document.getElementById("app")!;
 const lessons = allLessons(course);
@@ -82,6 +83,7 @@ function render() {
   videoController.destroy();
   const participant = getParticipant();
   const currentLesson = currentLessonId === CERTIFICATE_VIEW ? undefined : findLesson(course, currentLessonId);
+  trackView(currentLessonId, currentLesson?.title ?? "Certificate");
   const verificationNoticeHtml = pendingVerificationNotice
     ? `<p class="verification-notice">${escapeHtml(pendingVerificationNotice)}</p>`
     : "";
@@ -421,6 +423,7 @@ function wrapCenteredText(
 
 function completeLesson(lessonId: string) {
   markLessonComplete(lessonId);
+  trackEvent("lesson-completed", { lesson: lessonId });
   const participant = getParticipant();
   if (participant) {
     void syncProgress(participant.email, lessonId, { completed: true });
@@ -587,6 +590,7 @@ async function handleRegistrationSubmit(form: HTMLFormElement, overlay: HTMLElem
   submitBtn.textContent = "Registering…";
 
   const result = await syncParticipant(participant);
+  if (result) trackEvent("registered", { wantsCertificate: participant.wantsCertificate });
 
   if (!result) {
     submitBtn.disabled = false;
@@ -648,6 +652,7 @@ async function handleEmailVerificationLink() {
   history.replaceState(null, "", window.location.pathname);
 
   const result = await verifyEmail(token, email);
+  if (result.ok) trackEvent("email-confirmed");
   const participant = getParticipant();
   if (result.ok && participant?.email === email.trim().toLowerCase()) {
     markEmailVerified(email, result.certificateId);
@@ -1118,6 +1123,7 @@ function handleQuizSubmit(form: HTMLFormElement, lesson: Lesson) {
   lastQuizResult = { lessonId: lesson.id, text: `Score: ${correct} / ${quiz.questions.length} (${score}%)` };
   const passed = score >= PASS_SCORE;
   if (passed) markLessonComplete(lesson.id);
+  trackEvent("test-submitted", { module: lesson.id.split("-")[0], score, passed });
   const participant = getParticipant();
   if (participant) {
     void syncProgress(participant.email, lesson.id, { completed: passed, quizScore: score });
@@ -1156,8 +1162,10 @@ async function renderPublicCertificatePage(certificateId: string) {
 }
 
 async function boot() {
+  initAnalytics();
   const certificateId = new URLSearchParams(window.location.search).get("cert");
   if (certificateId) {
+    trackView("shared-certificate", "Shared certificate");
     await renderPublicCertificatePage(certificateId);
     return;
   }

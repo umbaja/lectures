@@ -28,6 +28,9 @@ separate migration step needed.
   `onboarding@resend.dev` is used, which Resend only delivers to the
   Resend account owner's own address — so other participants get no email.
 - `FRONTEND_URL` — public course URL used in the confirmation link.
+- `ADMIN_TOKEN` — key (≥ 24 characters) for the read-only learner statistics
+  API (`/api/admin/*`) used by `admin.html`; those endpoints stay disabled
+  without it. See `docs/admin-and-analytics.md`.
 - `PORT` — defaults to 3000 (Railway sets this itself).
 - `PGSSL` — set to `true` if connecting to Postgres over a connection that
   requires SSL (e.g. Railway's public proxy host) and you see SSL errors.

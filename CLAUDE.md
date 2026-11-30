@@ -19,6 +19,8 @@ otherwise. Course content itself is in English.
     otherwise the site runs in local-only mode)
   - `video-player.ts`, `video-analytics.ts`, `micro-quiz.ts`,
     `worksheets.ts`, `certificate.ts`, `ai-summary.ts`
+  - `admin.ts`, `admin.css` — learner statistics page (`admin.html`)
+  - `analytics.ts` — optional Umami tracking
 - `server/` — backend API (Express + Postgres), see `server/README.md`
   - `src/index.js` — all endpoints; `db/schema.sql` — tables (created
     automatically on startup)
@@ -63,6 +65,13 @@ pass ≥ 7/10), reference list. The module test is lesson `m<N>-l6`.
   that was the cause of "emails only reach me" earlier.
 - **AI summary feedback** (`/api/evaluate-summary`): Anthropic API,
   `ANTHROPIC_API_KEY` in Railway.
+- **Learner statistics page:** `admin.html` + `src/admin.ts` (second Vite
+  entry in `vite.config.ts`), reading `/api/admin/*`, which requires
+  `ADMIN_TOKEN` (Railway, ≥ 24 chars) as a Bearer token. Shows personal data —
+  never make it public. Dev demo: `/admin.html?demo`.
+- **Site analytics:** Umami, cookie-free, loaded by `src/analytics.ts` only
+  when the GitHub Actions *variables* `UMAMI_SRC` and `UMAMI_WEBSITE_ID` are
+  set; lessons are sent as manual page views. See `docs/admin-and-analytics.md`.
 
 Secrets live only in Railway / GitHub settings — never commit them.
 
