@@ -11,8 +11,8 @@ import type { Course, Module, SupplementaryMaterial } from "../course";
  * needs an intro (~100-150 words), 6 core learning-unit scripts, at least
  * 4 supplementary materials spanning at least 3 different formats, a
  * 10-item proficiency test (4 alternatives, pass ≥ 7/10) and a reference
- * list. Everything marked as a draft below is still awaiting the
- * module-owner partner's sign-off before Pilot Release v0.9.
+ * list. Modules 1–7 are final (D3.2 content accepted by the module-owner
+ * partners). Module 8 is still a placeholder awaiting NUV content.
  *
  * Note: M2's owner is UCSC (Università Cattolica del Sacro Cuore, also
  * abbreviated "UNICATT" in the D3.2 guidelines table), confirmed by the
@@ -33,7 +33,7 @@ function draftQuestion(id: string, question: string): {
   };
 }
 
-function draftMaterial(
+function noteMaterial(
   id: string,
   type: SupplementaryMaterial["type"],
   title: string,
@@ -130,6 +130,42 @@ function worksheetMaterialM3(id: string, title: string, fields: string[]): Suppl
     worksheetFields: fields,
   };
 }
+
+/** Glossary from the FNU D3.2 Module 6 scripts & annexes (Women's Empowerment and Leadership in Fiji). */
+const MODULE6_GLOSSARY: Array<{ term: string; definition: string }> = [
+  { term: "Agritourism", definition: "Combining agricultural production with visitor experiences, including farm tours, traditional cooking, food demonstrations and tasting activities" },
+  { term: "Biodiversity conservation", definition: "Protecting, managing and restoring the variety of life on Earth - from genes and species to entire ecosystems—in order to prevent extinction, keep natural systems healthy, and ensure resources can be used sustainably" },
+  { term: "Blue-Green Entrepreneurship", definition: "Sustainable businesses using marine, coastal and terrestrial resources, including aquaculture, agroforestry and ecotourism" },
+  { term: "Climate change adaptation", definition: "The process of changing our human or natural systems to real time or forecasted climate change effects so as to reduce associated harm or extract beneficial opportunities" },
+  { term: "Climate Smart Agriculture (CSA)", definition: "An integrated approach to managing croplands, livestock, forests, and fisheries to simultaneously boost food security and combat climate change" },
+  { term: "Climate resilience", definition: "The ability of communities, economies, ecosystems and infrastructure to prepare for, withstand, adapt to, and recover from climate impacts while maintaining essential functions" },
+  { term: "Community-Based Tourism (CBT)", definition: "Locally owned or managed tourism businesses that generate community benefits while respecting cultural and environmental heritage" },
+  { term: "Digital literacy", definition: "The ability to safely, effectively and responsibly access, understand, evaluate, communicate and create information using digital technologies" },
+  { term: "Digital storytelling", definition: "The practice of crafting and sharing narratives online using digital media—such as text, audio, video, and interactive elements—to inform, engage, or persuade an audience" },
+  { term: "Entrepreneurship", definition: "The process of identifying market opportunities, mobilising financial, natural and human resources, and developing viable businesses that create economic and social value" },
+  { term: "Environmental sustainability", definition: "Responsibly managing natural resources and ecosystems to meet today's human needs without compromising future generations" },
+  { term: "Financial literacy", definition: "The combination of financial awareness, practical skills, and self-assurance required to manage resources and make informed economic decisions both for now and for the long term" },
+  { term: "Food systems", definition: "The complete network of people, resources, activities, and policies that move food from production to consumption and disposal, shaped by the surrounding economic, social, and natural environments" },
+  { term: "Food Value-Adding", definition: "Transforming agricultural and marine products into higher-value goods through processing, packaging, preservation and branding" },
+  { term: "Gender Equality", definition: "The state in which people of all genders have equal rights, responsibilities, opportunities and access to resources" },
+  { term: "Gender Equity", definition: "Fair treatment of people based on specific needs, barriers and circumstances to achieve fair and equal outcomes across all genders" },
+  { term: "Indigenous knowledge", definition: "The intergenerational knowledge, skills, innovations, practices and worldviews developed by Indigenous Peoples through their interactions with their natural and social environments" },
+  { term: "Intersectionality", definition: "A framework explaining how overlapping social identities - such as race, gender, and class - combine to create unique experiences of discrimination or privilege" },
+  { term: "Kerekere", definition: "An iTaukei concept that translates to ‘please’ and/or ‘request’ and is a polite way of asking. It is based on the fact that in the village no one has everything, resources are communally owned and blood ties allow relatives to ask and receive resources" },
+  { term: "Livelihood diversification", definition: "The process of diversifying activities, skills, assets and social networks to meet basic needs, improve living standards and manage risks" },
+  { term: "Natural capital", definition: "The world’s natural resources, including soil, water, air, geology and living organisms, that provide essential ecosystem services for human well-being and economic activity" },
+  { term: "Quality of life", definition: "A broad, multidimensional measure of an individual's overall satisfaction, comfort, and general well-being" },
+  { term: "Social capital", definition: "The value and support gained through social networks, relationships and shared community norms, built on trust, cooperation and reciprocity" },
+  { term: "Solesolevaki", definition: "ITaukei concept of communal contribution of resources toward one project, irrespective of whether the contributor benefits from it or not. It is rooted in kinship relations with the understanding that your participation will be reciprocated" },
+  { term: "Sustainable livelihoods", definition: "The capabilities, assets and activities needed to earn a living, withstand and recover from shocks, and maintain or enhance resources for future generations without depleting the natural resource base" },
+  { term: "Value-Chain", definition: "The series of value-adding steps - from production and processing to marketing, delivery and support - that an enterprise uses to bring a product or service to customers" },
+  { term: "Value-Chain Integration", definition: "Connecting farmers, fishers and food processors with hotels, restaurants and tourism operators to strengthen market access" },
+  { term: "Vanua", definition: "While it literally means land, it is a deeply interconnected concept encompassing the communal ownership and dynamic bonds between people, culture, land and spirit – past, present and future" },
+  { term: "Women’s agency", definition: "Women’s ability to make independent choices and exercise control over their lives and circumstances" },
+  { term: "Women's empowerment", definition: "The process of strengthening women's agency, rights, capabilities, economic independence and participation in decision-making" },
+  { term: "Women’s entrepreneurship", definition: "The process by which women establish, manage and operate businesses, taking financial risks to generate income, drive innovation and create employment" },
+  { term: "Wellbeing", definition: "How a person feels and functions daily across emotional, mental, physical, and social areas" },
+];
 
 /** Glossary from the final NUS D3.2 "Samoan Food Culture" scripts & annexes (pronunciation in brackets). */
 const MODULE5_GLOSSARY: Array<{ term: string; definition: string }> = [
@@ -2273,8 +2309,8 @@ Claim: "Totally Cholesterol-Free!"
       },
     ],
     supplementaryMaterials: [
-      draftMaterial("m2-mat1", "case-study", "Interview: Matteo Currò, cellarman at Cantina Sociale di Lù (Monferrato, IT)", "Real video, in Italian (no English subtitles) — https://www.youtube.com/watch?v=7YVOr0FCDuo"),
-      draftMaterial("m2-mat2", "case-study", "Interview: Luca Gatti, president of Corilù (hazelnuts, Piedmont, IT)", "Real video, in Italian (no English subtitles) — https://www.youtube.com/watch?v=pOdY1ixwqtU"),
+      noteMaterial("m2-mat1", "case-study", "Interview: Matteo Currò, cellarman at Cantina Sociale di Lù (Monferrato, IT)", "Real video, in Italian (no English subtitles) — https://www.youtube.com/watch?v=7YVOr0FCDuo"),
+      noteMaterial("m2-mat2", "case-study", "Interview: Luca Gatti, president of Corilù (hazelnuts, Piedmont, IT)", "Real video, in Italian (no English subtitles) — https://www.youtube.com/watch?v=pOdY1ixwqtU"),
       {
         id: "m2-mat3",
         type: "fact-sheet",
@@ -2972,13 +3008,13 @@ Claim: "Totally Cholesterol-Free!"
           "Test and improve — try the experience with a small group, collect feedback and improve before expanding it",
         ],
       },
-      draftMaterial("m3-mat9", "case-study", "Visit to Teouma Valley Farm (owner Michelle Prendergast, Vanuatu)", "Real video — https://www.youtube.com/watch?v=VEl-GhijywA"),
-      draftMaterial("m3-mat10", "photo-story", "Making traditional LapLap at Api Farm (Vanuatu)", "Real video — https://www.youtube.com/watch?v=QBAcjsRyPPE"),
-      draftMaterial("m3-mat11", "case-study", "Visit to Api Farm (Vanuatu)", "Real video — https://www.youtube.com/watch?v=LW6aKTMrj2E"),
-      draftMaterial("m3-mat12", "case-study", "Visit to 83 Islands Distillery (Vanuatu)", "Real video — https://www.youtube.com/watch?v=ArKrksl_gpM"),
-      draftMaterial("m3-mat13", "case-study", "Visit to Gaston Chocolat factory (owner Olivier, Vanuatu)", "Real video — https://www.youtube.com/watch?v=5elGIW1SzuY"),
-      draftMaterial("m3-mat14", "case-study", "Visit to Tanna Coffee (Vanuatu)", "Real video, no transcript — https://www.youtube.com/watch?v=YGhmIqbmyWY"),
-      draftMaterial("m3-mat15", "interview-video", "Interview: Million Dollar Point Restaurant and Bar (Vanuatu)", "Real video — https://www.youtube.com/watch?v=rzYGbEQi1u4"),
+      noteMaterial("m3-mat9", "case-study", "Visit to Teouma Valley Farm (owner Michelle Prendergast, Vanuatu)", "Real video — https://www.youtube.com/watch?v=VEl-GhijywA"),
+      noteMaterial("m3-mat10", "photo-story", "Making traditional LapLap at Api Farm (Vanuatu)", "Real video — https://www.youtube.com/watch?v=QBAcjsRyPPE"),
+      noteMaterial("m3-mat11", "case-study", "Visit to Api Farm (Vanuatu)", "Real video — https://www.youtube.com/watch?v=LW6aKTMrj2E"),
+      noteMaterial("m3-mat12", "case-study", "Visit to 83 Islands Distillery (Vanuatu)", "Real video — https://www.youtube.com/watch?v=ArKrksl_gpM"),
+      noteMaterial("m3-mat13", "case-study", "Visit to Gaston Chocolat factory (owner Olivier, Vanuatu)", "Real video — https://www.youtube.com/watch?v=5elGIW1SzuY"),
+      noteMaterial("m3-mat14", "case-study", "Visit to Tanna Coffee (Vanuatu)", "Real video, no transcript — https://www.youtube.com/watch?v=YGhmIqbmyWY"),
+      noteMaterial("m3-mat15", "interview-video", "Interview: Million Dollar Point Restaurant and Bar (Vanuatu)", "Real video — https://www.youtube.com/watch?v=rzYGbEQi1u4"),
     ],
     references: [
       "AGRI-TOUR New Edu presentation: Promoting Rural Culture in Islands — How to Import the Agritourism Model in the Pacific Islands? (New Edu, n.o., prepared for the AGRI-TOUR Vanuatu Capacity Building)",
@@ -3754,8 +3790,8 @@ Claim: "Totally Cholesterol-Free!"
           "island agriculture and tourism development. This supports the module's focus on island and remote " +
           "contexts, where agriculture, tourism and climate vulnerability are connected.</p>",
       },
-      draftMaterial("m4-mat12", "case-study", "Interview with a VAC student — Plant Science Cert III (Vanuatu Agricultural College)", "Real video — https://www.youtube.com/watch?v=RQygpO_AKk8"),
-      draftMaterial("m4-mat13", "interview-video", "Interview with a VAC student — Agribusiness Cert IV", "Real video, no transcript — https://www.youtube.com/watch?v=__9XltiDXrk"),
+      noteMaterial("m4-mat12", "case-study", "Interview with a VAC student — Plant Science Cert III (Vanuatu Agricultural College)", "Real video — https://www.youtube.com/watch?v=RQygpO_AKk8"),
+      noteMaterial("m4-mat13", "interview-video", "Interview with a VAC student — Agribusiness Cert IV", "Real video, no transcript — https://www.youtube.com/watch?v=__9XltiDXrk"),
     ],
     references: [
       "AGRI-TOUR SUA presentation: Precision Agriculture for Micro-Farms (prof. Ing. Zuzana Palková, PhD., Slovak University of Agriculture in Nitra)",
@@ -4482,24 +4518,16 @@ restaurants, hotels, markets and households. Food waste:</p>
       },
       {
         id: "m5-l5",
-        title: "5.5 From Plantation to Plate: Agritourism, Farm-to-Table and Safeguarding Food Heritage",
-        content: `<p>This lesson covers two learning units of the NUS module: <strong>Part A</strong> — agritourism and
-farm-to-table in Samoa (Unit 5), and <strong>Part B</strong> — safeguarding food heritage in Samoa (Unit 6), which
-brings the whole module together in a capstone design task.</p>
-
-<h3>Learning objectives</h3>
-<p>By the end of this lesson, you will be able to:</p>
+        title: "5.5 Agritourism and Farm to Table in Samoa: From Plantation to Plate",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
 <ul>
 <li>define agritourism and farm-to-table, and explain their role in Samoa;</li>
 <li>describe examples of agritourism and gastronomy tourism initiatives in Samoa and the Pacific;</li>
 <li>explain five ways agritourism can promote healthy food, culture and livelihoods, and the conditions needed for each;</li>
 <li>map a simple value chain from plantation to plate and identify who benefits;</li>
-<li>identify the main challenges facing agritourism in island contexts;</li>
-<li>apply principles of consent, respect, health and sustainability to design a food experience for visitors;</li>
-<li>plan a healthy, culturally appropriate menu, audit an experience for community benefit and present a proposal.</li>
+<li>identify the main challenges facing agritourism in island contexts.</li>
 </ul>
-
-<h3>Part A — Agritourism and farm-to-table in Samoa</h3>
 
 <h3>What is agritourism?</h3>
 <p>Agritourism connects agriculture and tourism. Visitors go to farms, plantations and rural communities to see how
@@ -4566,7 +4594,7 @@ from a named farm, with its consent, when you complete the activity.</p>
 </tbody>
 </table>
 <p>At each step, ask <strong>who earns, who decides, who carries the work and who is named</strong>. These four
-questions are the basis of the benefit audit in Part B.</p>
+questions are the basis of the benefit audit in lesson 5.6.</p>
 
 <h3>Hotels, restaurants and local sourcing</h3>
 <p>One of the largest farm-to-table opportunities is the link between farmers and hotels, restaurants and cafés.
@@ -4601,21 +4629,65 @@ local dishes are presented well and priced fairly, visitors and residents are mo
 </tbody>
 </table>
 
-<h3>Applied learning activity (Part A): value chain mapping</h3>
+<h3>Applied learning activity: value chain mapping</h3>
 <ol>
 <li><strong>Value chain mapping</strong> — choose one product (cocoa, coconut, taro, fish, banana) and map its journey from plantation or sea to plate; mark who gains and who may lose at each step, and where a visitor could join.</li>
 <li><strong>Field trip or virtual visit</strong> — visit a cocoa plantation, farm or farm-to-table initiative, or watch a recorded visit (see the farm videos in the supplementary materials); note three things the host did well and one question for the host.</li>
 <li><strong>Four questions on an initiative</strong> — for one agritourism initiative, answer: who earns, who decides, who carries the burden, who is credited?</li>
 </ol>
 
-<h3>Part B — Safeguarding food heritage in Samoa</h3>
+<h3>Key takeaways</h3>
+<ul>
+<li>Agritourism connects agriculture, tourism, food and culture by letting visitors experience farms, plantations, local foods and traditional practices.</li>
+<li>Farm-to-table connects the producer to the consumer, from growing and harvesting to preparation and serving.</li>
+<li>Local sourcing by hotels and restaurants supports farmers and keeps income in Samoa, but needs reliable supply, food safety, fair prices and cooperation.</li>
+<li>Agritourism can create shared benefits, but communities should ask who does the work, who decides, who earns and how benefits are distributed.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain agritourism and farm-to-table in my own words?</li>
+<li>Can I describe the journey of one food product from farm to plate and say who benefits at each step?</li>
+<li>How could hotels and restaurants increase their use of locally produced Samoan foods?</li>
+<li>Who should benefit from an agritourism activity, and how could income be shared fairly?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): follow one Samoan food product (for example cocoa, taro or " +
+          "coconut) from plantation to plate. Name the steps, who is involved at each step, where visitors could " +
+          "take part, and how the benefits could be shared fairly.",
+        microQuizzes: [
+          {
+            id: "m5-l5-mq1",
+            question: "What does \"farm-to-table\" describe?",
+            options: [
+              "A short, transparent chain in which food moves from local production to the people who eat it",
+              "Food imported from overseas and served in hotels",
+              "Food stored permanently on the farm",
+              "A farm that does not sell its produce",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m5-l6",
+        title: "5.6 Safeguarding Food Heritage in Samoa",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>apply principles of consent, respect, health and sustainability to a food experience for visitors;</li>
+<li>design a simple food trail or farm experience based on Samoan food culture;</li>
+<li>plan a healthy, culturally appropriate menu and a safe programme;</li>
+<li>audit an experience for community benefit using four questions and a checklist;</li>
+<li>present a proposal and explain its cultural relevance and feasibility.</li>
+</ul>
 
 <h3>From understanding to designing</h3>
 <p>Safeguarding Samoa's food heritage means protecting the knowledge, traditions, practices, foods and cultural
 values that connect people to their land, sea, families and communities, so that families and communities remain the
 owners and storytellers of their food heritage while gaining meaningful benefits. Safeguarding does not mean keeping
 traditions unchanged; it means respecting their cultural value while keeping them relevant and sustainable. In this
-part you act as a planner who helps a family or village design a food experience that is respectful, healthy and
+unit you act as a planner who helps a family or village design a food experience that is respectful, healthy and
 sustainable.</p>
 
 <h3>Six guiding principles</h3>
@@ -4669,6 +4741,8 @@ experience.</p>
 </ul>
 <p>The aim is not to change tradition for tourists, but to show how traditional foods already offer a healthy base.</p>
 
+<div class="micro-quiz-slot" data-micro-quiz-id="m5-l6-mq1"></div>
+
 <h3>Ethics: credit, consent and cultural appropriation</h3>
 <p><em>Cultural appropriation</em> means using a culture's elements — recipes, names, designs or stories — without
 credit, consent or fair benefit. In food tourism it appears when a business sells a family dish under its own name;
@@ -4715,18 +4789,19 @@ family and village. Any practice that causes cultural or environmental harm shou
 
 <h3>Key takeaways</h3>
 <ul>
-<li>Agritourism connects agriculture, tourism, food and culture; farm-to-table links the producer to the consumer.</li>
-<li>Local sourcing by hotels and restaurants supports farmers and keeps income in Samoa, but needs reliable supply, food safety, fair prices and cooperation.</li>
-<li>Respect culture first: seek community consent and follow Samoan protocols; keep private knowledge private and credit families for their stories.</li>
-<li>Protect the environment, promote healthy local food and share benefits fairly with families, farmers, women, youth and communities.</li>
-<li>Improve experiences continuously by listening to hosts and visitors.</li>
+<li>Respect culture first: seek community consent and follow Samoan protocols.</li>
+<li>Protect the environment by reducing waste and caring for land, water and marine resources.</li>
+<li>Promote healthy local food using fresh, seasonal and nutritious ingredients.</li>
+<li>Protect cultural knowledge by giving proper credit and keeping private information private.</li>
+<li>Share benefits fairly so families, farmers, women, youth and communities benefit from tourism.</li>
+<li>Improve experiences continuously by listening to hosts and visitors and making changes when needed.</li>
 </ul>
 
 <h3>Self-check and reflection</h3>
 <ul>
-<li>Can I explain agritourism and farm-to-table in my own words, and describe the journey of one food product from farm to plate?</li>
 <li>Can I name the three dimensions of sustainability and the four benefit questions?</li>
-<li>What Samoan food tradition would I like to help protect, and what information, stories or practices should remain private?</li>
+<li>What Samoan food tradition would I like to help protect, and why?</li>
+<li>What information, stories or practices should remain private?</li>
 <li>If I designed a Samoan food experience for visitors, what would I include, and how would the community benefit?</li>
 </ul>`,
         aiSummaryPrompt:
@@ -4735,21 +4810,21 @@ family and village. Any practice that causes cultural or environmental harm shou
           "how income and credit are shared fairly.",
         microQuizzes: [
           {
-            id: "m5-l5-mq1",
-            question: "What does \"farm-to-table\" describe?",
+            id: "m5-l6-mq1",
+            question: "Which four questions test whether the benefits of a food experience are shared fairly?",
             options: [
-              "A short, transparent chain in which food moves from local production to the people who eat it",
-              "Food imported from overseas and served in hotels",
-              "Food stored permanently on the farm",
-              "A farm that does not sell its produce",
+              "Who earns, who decides, who carries the burden, who is credited?",
+              "How many visitors, how long, how far, how cheap?",
+              "Who cooks, who serves, who cleans, who pays?",
+              "Which dish, which village, which day, which price?",
             ],
             correctIndex: 0,
           },
         ],
       },
       {
-        id: "m5-l6",
-        title: "5.6 Module summary and proficiency test",
+        id: "m5-l7",
+        title: "5.7 Module summary and proficiency test",
         content: `<h3>Module summary</h3>
 <ul>
 <li><strong>Samoan food culture</strong> — food is part of <em>fa'a Samoa</em>, reflecting family, community, respect, hospitality, identity and traditional knowledge; it is about relationships and cultural practice, not only nourishment.</li>
@@ -5121,24 +5196,536 @@ heritage. Pass mark: 7 out of 10. Suggested time: about 30 minutes.</p>`,
   },
   {
     id: "m6",
-    title: "Module 6: Women's empowerment & leadership (FNU)",
+    title: "Module 6: Women's Empowerment and Leadership in Fiji (FNU)",
     owner: "FNU",
     intro:
-      "This module focuses on the role of women in agriculture and tourism in Fiji and the wider Pacific " +
-      "region. Students will learn about the barriers women face, about models for supporting gender equality " +
-      "and leadership, and about concrete examples of women leaders in agritourism. The module aims to show " +
-      "how inclusive agritourism and leadership development in remote island communities contribute to " +
-      "strengthening women's position in the sector.",
+      "Women's empowerment means having the resources, confidence and ability to make decisions, exercise control " +
+      "over one's life and take part in family, community and economic activities. For women in Fiji and the South " +
+      "Pacific it includes access to land, finance, training, markets, digital technologies and networks, and " +
+      "recognition of their often unpaid contributions to agriculture, fisheries, food production, handicrafts, " +
+      "tourism, cultural preservation and environmental management. This module connects women's empowerment with " +
+      "agriculture, tourism and agritourism in Fiji's rural, remote and maritime communities: women's roles across " +
+      "the farm-to-fork value chain, leadership, entrepreneurship, the barriers women face and how to remove them, " +
+      "women-led enterprises from Fiji, and the design of inclusive, community-led agritourism.",
     lessons: [
       {
         id: "m6-l1",
-        title: "6.1 The position of women in agriculture and tourism in Fiji",
-        content:
-          "<p>FNU's presentation introduces <strong>FRIEND Fiji</strong> (Foundation for Rural Integrated " +
-          "Enterprises and Development) — an organisation that engages local farmers, particularly in Fiji's " +
-          "western division, in sustainable value chains, including links with hotels and resorts in the " +
-          "region. The presentation also addresses the role of women in this system and the question of " +
-          "protecting traditional/indigenous food knowledge.</p>",
+        title: "6.1 Women in Agriculture & Tourism",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>define women in agriculture and tourism in the context of Fiji's (and the South Pacific's) remote islands;</li>
+<li>explain women's roles, contributions and participation in the agriculture and tourism sectors and the <em>vanua</em>;</li>
+<li>describe how agriculture and tourism are connected through a farm-to-fork approach;</li>
+<li>identify women's contributions throughout the food value chain.</li>
+</ul>
+
+<h3>Why this topic matters</h3>
+<p>Women play essential roles in Fiji's agriculture, fisheries, forestry, food production and tourism, particularly in
+rural, remote and maritime communities. Their contributions go beyond household responsibilities to food production,
+processing, marketing, entrepreneurship, environmental management and the preservation of cultural knowledge. Yet
+women's work is often unpaid or undervalued, and women face barriers to productive resources, finance, technology,
+training, markets and leadership — on top of climate change impacts. Climate change, El Niño, rising living costs and
+changing consumer preferences put pressure on food security and women's livelihoods, but also open opportunities for
+local food production, value-adding, Indigenous food enterprises and sustainable agritourism.</p>
+<p>At its core, women's empowerment means strengthening women's <strong>agency</strong> — their ability to make
+decisions, access resources, exercise their rights and take part in economic and community life. It promotes gender
+<strong>equality</strong> and <strong>equity</strong>, recognising that women may need different forms of support to
+overcome existing barriers. In Fiji this also means understanding women's roles within families, churches, villages,
+communities and the <em>vanua</em>.</p>
+
+<h3>Women in agriculture: beyond food production</h3>
+<p>In Fiji, "women in agriculture" covers all women in the wider primary sector — crop and livestock farming,
+fisheries, forestry, agro-processing and rural value chains. Their work spans subsistence farming, home gardening, crop
+cultivation, livestock and poultry, fisheries and aquaculture, agroforestry, harvesting, processing, preservation,
+storage, transport and marketing, and it underpins household food and nutrition security.</p>
+<p>Women are also custodians of Indigenous agricultural knowledge — traditional farming methods, seed preservation, soil
+management, medicinal plants, seasonal cycles, food preparation and biodiversity conservation within the
+<em>vanua</em>. Recognising women as farmers, fishers, food producers, processors, entrepreneurs, environmental stewards
+and community leaders, and giving them equitable access to resources, training, finance, markets and decision-making,
+strengthens their economic independence, climate resilience and leadership.</p>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m6-l1-mq1"></div>
+
+<h3>Women in tourism: from participation to empowerment</h3>
+<p>"Women in tourism" refers to women's participation, leadership and entrepreneurship in the formal hospitality
+industry and in informal, community-based tourism, including advocacy for gender equity, fair income and decision-making
+power for Fijian and iTaukei women. Tourism lets women diversify livelihoods through accommodation, catering,
+handicrafts, cultural activities, guiding, food processing and small businesses, and showcase traditional food
+practices, Indigenous knowledge and cultural heritage through farm visits, cooking demonstrations and local food
+experiences.</p>
+<p>Participation alone, however, does not guarantee empowerment. Women also need control over income, enterprise
+ownership, business decision-making and leadership opportunities, supported by training in food safety, product
+development, pricing, financial management, marketing and business governance.</p>
+<figure>
+<img src="m6-fig1-empowerment-pathway.webp" alt="Pathway: 1 Participation (engage in tourism: cooking, crafts, guiding) → 2 Income (earn revenue) → 3 Decision-making (control income, influence business decisions) → 4 Leadership (manage enterprises, lead community initiatives) → 5 Empowerment (economic independence, confidence, agency, influence)" loading="lazy" />
+<figcaption>Figure 1 — A progressive pathway to women's economic empowerment through participation in tourism (FNU).</figcaption>
+</figure>
+
+<h3>Connecting agriculture and tourism: creating value</h3>
+<p>A <strong>farm-to-fork</strong> approach turns locally produced food, traditional practices and Indigenous
+knowledge into authentic tourism experiences. Selected practices in Fiji's rural and remote communities, including
+villages near tourism resorts:</p>
+<table>
+<thead><tr><th>Agriculture &amp; tourism activity</th><th>Experience and value created</th></tr></thead>
+<tbody>
+<tr><td>Farm and garden tours</td><td>Showcasing traditional farming and food production</td></tr>
+<tr><td>Traditional food experiences</td><td>Demonstrating Indigenous cooking and food preservation</td></tr>
+<tr><td>Food and beverage tasting</td><td>Promoting locally grown produce and traditional foods</td></tr>
+<tr><td>Cultural and handicraft village visits</td><td>Sharing weaving, handicrafts and traditional skills</td></tr>
+<tr><td>Coconut and medicinal plant products</td><td>Showcasing traditional uses and value-added products</td></tr>
+<tr><td>Farm-to-table dining</td><td>Preparing meals using locally sourced produce</td></tr>
+<tr><td>Cultural storytelling</td><td>Sharing Indigenous knowledge and connections to the <em>vanua</em></td></tr>
+<tr><td>Community markets on village greens</td><td>Selling local crafts and processed products</td></tr>
+<tr><td>Nature and agroforestry tours</td><td>Promoting biodiversity and sustainable farming</td></tr>
+</tbody>
+</table>
+<p>These activities create income, strengthen local markets, preserve cultural heritage and open opportunities for
+women and young people beyond primary production. Community participation, cultural respect, environmental
+sustainability and equitable benefit-sharing make sure the benefits reach the people whose knowledge, skills and
+resources make these experiences possible.</p>
+
+<h3>Digital storytelling and women's enterprise development</h3>
+<p>Digital storytelling by and for Fijian women in rural, remote and maritime areas is growing. Women use Facebook,
+WhatsApp, Viber and Messenger to share photographs, videos and business updates, and initiatives such as the Duavata
+Sustainable Tourism Collective and platforms such as EXPLORE Fiji improve the visibility of local enterprises. Digital
+skills help women promote products and experiences, reach customers and visitors, showcase Indigenous knowledge and
+cultural heritage, build a brand and access training, funding and new markets. Limited connectivity, digital literacy,
+infrastructure and access to appropriate technology remain significant barriers in remote communities.</p>
+
+<h3>Applied learning activity: identifying opportunities</h3>
+<p>Choose one rural, remote or maritime community in Fiji (real or hypothetical). Identify an existing or potential
+women-led agricultural or tourism activity and explain how it could create additional economic value:</p>
+<ol>
+<li>What agricultural products, traditional skills or Indigenous knowledge could women contribute?</li>
+<li>How could these resources become a tourism experience or a marketable product?</li>
+<li>What business, financial, infrastructure or digital skills would women need?</li>
+<li>How could digital platforms help promote the enterprise?</li>
+<li>How would women keep ownership, control over income and real decision-making power?</li>
+</ol>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Women contribute across Fiji's agricultural value chain, from production to processing, marketing and household nutrition.</li>
+<li>Women's Indigenous knowledge supports food security, cultural preservation and environmental sustainability.</li>
+<li>Tourism turns agricultural products, traditional skills and cultural knowledge into income-generating enterprises.</li>
+<li>Meaningful empowerment needs enterprise ownership, financial independence and decision-making power, not only participation.</li>
+<li>Digital storytelling improves business visibility, market access and entrepreneurial opportunities.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I identify at least three ways women take part in the agricultural value chain?</li>
+<li>Can I explain the difference between women's participation and meaningful economic empowerment?</li>
+<li>What are the most significant contributions rural women make to agriculture and tourism in my community?</li>
+<li>What practical measures would ensure that women have ownership, control over income and leadership in community-based enterprises?</li>
+</ul>`,
+        video: { youtubeId: "ahj8K9hdQ-k" },
+        aiSummaryPrompt:
+          "Write a short response (150–200 words): describe how one women-led agricultural or tourism initiative in " +
+          "a Fijian community could generate income, preserve cultural knowledge and strengthen women's economic " +
+          "empowerment — not only their participation.",
+        microQuizzes: [
+          {
+            id: "m6-l1-mq1",
+            question: "Which statement best describes women's role in Fiji's agriculture according to this unit?",
+            options: [
+              "Women contribute across the whole food value chain and are custodians of Indigenous agricultural knowledge",
+              "Women only prepare food at home and do not take part in farming",
+              "Women work mainly in large export plantations owned by companies",
+              "Women's contribution is limited to selling produce at markets",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m6-l2",
+        title: "6.2 Leadership",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>explain women's leadership, agency and decision-making in agriculture, food systems and tourism;</li>
+<li>identify essential leadership skills for women in Fiji's rural, remote and maritime communities;</li>
+<li>recognise the importance of individual and collective leadership in strengthening women's economic participation;</li>
+<li>identify practical ways to improve women's representation, advocacy and participation in community and business decision-making.</li>
+</ul>
+
+<h3>What is women's leadership?</h3>
+<p>Women's leadership in agriculture and tourism is the active participation, decision-making authority and economic
+ownership of women across value chains — as entrepreneurs, resource managers and community innovators. It goes beyond
+formal positions such as chairperson, manager or director: it is the ability to influence decisions, manage resources,
+mobilise communities, advocate for opportunities and drive positive change. Within Fiji's diverse cultural settings —
+iTaukei, Indo-Fijian, Rotuman, Banaban and other communities — women's leadership is closely connected to family, the
+<em>vanua</em>, cultural identity, community relationships and collective responsibilities.</p>
+<p>Women's leadership in agriculture and tourism includes:</p>
+<ul>
+<li>establishing and managing farms, tourism businesses and community enterprises;</li>
+<li>influencing decisions on food production, processing, marketing, finances and resource allocation;</li>
+<li>leading food value-adding, product development and agritourism initiatives;</li>
+<li>negotiating with buyers, suppliers, tourism operators and development partners;</li>
+<li>mobilising women's groups, cooperatives and community initiatives;</li>
+<li>advocating for equitable access to land, resources, finance, training, technology and markets;</li>
+<li>representing women and communities in agricultural, food systems and tourism planning;</li>
+<li>mentoring younger women and passing on cultural knowledge, skills and entrepreneurial experience;</li>
+<li>promoting cultural preservation, environmental sustainability and climate resilience.</li>
+</ul>
+<p>Leadership can be <strong>formal or informal, individual or collective</strong>.</p>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m6-l2-mq1"></div>
+
+<h3>Leadership skills in Fiji's communities</h3>
+<p>Effective leadership requires confidence, communication, business knowledge, cultural awareness and the ability to
+work collectively — especially with family members and other women in their networks. Key leadership skills, exercised
+with the etiquette expected within patriarchal community structures:</p>
+<table>
+<thead><tr><th>Skill</th><th>What it means in practice</th></tr></thead>
+<tbody>
+<tr><td>Visioning</td><td>Setting clear goals and identifying opportunities for personal, business and community development</td></tr>
+<tr><td>Confidence and assertiveness</td><td>Expressing ideas, needs and opinions confidently and respectfully, and advocating for women's interests</td></tr>
+<tr><td>Decision-making</td><td>Weighing opportunities, risks and resources in production, marketing, finances and enterprise development</td></tr>
+<tr><td>Communication and negotiation</td><td>Engaging families, communities, customers, buyers, suppliers and development partners</td></tr>
+<tr><td>Advocacy</td><td>Promoting women's rights and equitable access to customary land-use arrangements, finance, technology, training and markets</td></tr>
+<tr><td>Conflict management</td><td>Resolving disagreements through active listening, dialogue and collaborative problem-solving</td></tr>
+<tr><td>Team building and collective leadership</td><td>Strengthening women's groups, cooperatives and networks through shared responsibilities and mutual support</td></tr>
+<tr><td>Financial leadership</td><td>Managing income, expenditure, pricing, savings and reinvestment</td></tr>
+<tr><td>Cultural leadership</td><td>Preserving cultural values, traditions and Indigenous knowledge while promoting respectful, community-owned tourism</td></tr>
+<tr><td>Digital leadership</td><td>Using technology to promote products, reach markets, access information and run the business</td></tr>
+</tbody>
+</table>
+
+<h3>Strengthening women's leadership across agriculture, food systems and tourism</h3>
+<p>Women's leadership is strengthened through representation in village meetings, cooperatives, agricultural
+associations and community enterprises, together with mentorship, skills development and participation in community
+planning and governance, often supported by government and non-government organisations. A farm-to-fork approach lets
+women lead across the food value chain — from planting and harvesting to processing, packaging, marketing and
+agritourism. Leadership initiatives should recognise the diverse cultural identities, traditional knowledge, customary
+responsibilities and lived experiences of iTaukei, Indo-Fijian, Rotuman, Banaban and other women, so that participation
+is inclusive, culturally responsive and community-led.</p>
+
+<h3>Applied learning activity: women's leadership and community empowerment</h3>
+<p>Choose one rural, remote or maritime community in Fiji (real or hypothetical) and a leadership challenge affecting
+women in agriculture, food systems or tourism:</p>
+<ol>
+<li><strong>Identify the challenge</strong> — what prevents women from taking part in leadership or decision-making?</li>
+<li><strong>Identify the opportunity</strong> — what skills, knowledge, networks or resources can women build on?</li>
+<li><strong>Select leadership skills</strong> — which capabilities would help address the challenge?</li>
+<li><strong>Develop an action</strong> — propose one initiative, such as a women's cooperative, mentoring programme, community enterprise or leadership network.</li>
+<li><strong>Identify expected outcomes</strong> — how would it improve women's confidence, decision-making, economic participation and influence?</li>
+</ol>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Women's leadership extends beyond formal positions to influence, ownership, advocacy and decision-making.</li>
+<li>Leadership can be individual or collective, formal or informal.</li>
+<li>Cultural awareness, confidence, communication, negotiation and financial management are essential leadership skills.</li>
+<li>Representation in agricultural groups, cooperatives and tourism enterprises strengthens inclusive decision-making.</li>
+<li>Mentorship, training and collective action improve women's economic independence and leadership opportunities.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain what women's leadership means in agriculture and tourism, including informal and unpaid roles?</li>
+<li>What cultural, social or economic barriers may limit women's participation in community and business decision-making?</li>
+<li>Which leadership skills matter most for women running agricultural or tourism enterprises in remote communities?</li>
+<li>How can women's groups, cooperatives and mentorship networks strengthen collective leadership?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) proposing one practical initiative to strengthen women's " +
+          "leadership in a Fijian rural or maritime community. Explain how it would improve women's confidence, " +
+          "decision-making, economic participation and influence in community development.",
+        microQuizzes: [
+          {
+            id: "m6-l2-mq1",
+            question: "Which statement about women's leadership in Fiji is correct?",
+            options: [
+              "Leadership can be formal or informal, individual or collective",
+              "Only women holding a formal title can be leaders",
+              "Leadership means working alone without the community",
+              "Leadership is limited to running a large company",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m6-l3",
+        title: "6.3 Entrepreneurship",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>explain how women translate their leadership, knowledge and capabilities into viable enterprises and sustainable livelihoods;</li>
+<li>identify entrepreneurial opportunities in agriculture and tourism, including value-added food products, catering, farm-to-table businesses and community-based tourism;</li>
+<li>understand the entrepreneurial ecosystem and the resources, networks and support systems available to women entrepreneurs;</li>
+<li>recognise how entrepreneurship strengthens women's empowerment, leadership and decision-making in Fiji's rural, remote and maritime communities.</li>
+</ul>
+
+<h3>Understanding entrepreneurship in agriculture and tourism</h3>
+<p><strong>Entrepreneurship</strong> is the process of identifying and validating a market opportunity, mobilising
+capital and human resources, and managing calculated risk to build a venture that creates sustainable economic or
+social value. In Fiji's remote rural, maritime and island communities it means turning local agricultural products,
+marine resources, cultural knowledge and tourism experiences into income — through farming, fisheries, food
+processing, handicrafts, catering, hospitality and community-based tourism. The farm-to-fork approach lets women take
+part across the whole food value chain, from growing and harvesting to processing, packaging, marketing, catering and
+supplying hotels, resorts and restaurants. Women entrepreneurs in remote communities often face geographical
+isolation, limited infrastructure, restricted access to finance and markets, poor digital connectivity and climate
+risks; understanding the entrepreneurial ecosystem helps them find opportunities and support.</p>
+
+<h3>The entrepreneurial ecosystem: nine enablers</h3>
+<ol>
+<li><strong>Policy and government support</strong> — business registration, taxation, agricultural production, tourism licensing, biosecurity and enterprise development programmes.</li>
+<li><strong>Finance and access to capital</strong> — government grants, development finance, microfinance, cooperative savings and community-based funding that overcome limited collateral and irregular income.</li>
+<li><strong>Human capital and skills</strong> — business management, financial literacy, food processing, catering, hospitality, marketing and digital skills, with training and mentoring.</li>
+<li><strong>Markets and market connectivity</strong> — supplying hotels and resorts, value-added products, local markets, digital platforms and farm-to-resort partnerships.</li>
+<li><strong>Business support systems and networks</strong> — government agencies, NGOs, cooperatives, industry associations and community organisations; women's groups enable resource-sharing and collective bargaining.</li>
+<li><strong>Infrastructure and digital connectivity</strong> — roads, shipping, electricity, water, cold storage and telecommunications, which shape costs, online marketing and electronic payments.</li>
+<li><strong>Innovation, research and climate resilience</strong> — climate-smart agriculture, agroforestry, food processing, sustainable aquaculture and nature-based tourism.</li>
+<li><strong>Networks, partnerships and leadership</strong> — partnerships between women's groups, cooperatives, communities and private businesses, with women leading management, negotiations and decisions about income.</li>
+<li><strong>Culture, Indigenous knowledge and community values</strong> — the <em>vanua</em>, <em>solesolevaki</em> (collective effort) and <em>kerekere</em> (customary requests for assistance) shape cooperation and resource management; enterprises must respect cultural obligations while staying financially viable.</li>
+</ol>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m6-l3-mq1"></div>
+
+<h3>Enterprise models used by women in rural and remote Fiji</h3>
+<p>Whether a woman runs an informal activity, a sole-trader business, a village cooperative or community-owned
+ecotourism depends mainly on land tenure, access to finance, unpaid care burdens and geographic connectivity.</p>
+<table>
+<thead><tr><th>Model</th><th>Description and application</th></tr></thead>
+<tbody>
+<tr><td>Community-based tourism (CBT)</td><td>Locally owned or managed tourism businesses that generate community benefits while respecting cultural and environmental heritage</td></tr>
+<tr><td>Blue-green entrepreneurship</td><td>Sustainable businesses using marine, coastal and terrestrial resources, including aquaculture, agroforestry and ecotourism</td></tr>
+<tr><td>Value-chain integration</td><td>Connecting farmers, fishers and food processors with hotels, restaurants and tourism operators</td></tr>
+<tr><td>Cooperative enterprise</td><td>Jointly owned businesses that pool resources, share costs and strengthen bargaining power</td></tr>
+<tr><td>Agritourism</td><td>Farm tours, traditional cooking, food demonstrations and tasting activities</td></tr>
+<tr><td>Food value-adding</td><td>Processing, packaging, preservation and branding of agricultural and marine products</td></tr>
+<tr><td>Farm-to-table enterprise</td><td>Supplying fresh, locally sourced food directly to restaurants, hotels, resorts and consumers</td></tr>
+</tbody>
+</table>
+
+<h3>Entrepreneurship, empowerment and leadership</h3>
+<p>Owning and managing an enterprise strengthens women's control over income, resources and business decisions and
+their influence in households and communities. Key empowerment outcomes are:</p>
+<ul>
+<li><strong>economic</strong> — income, savings, assets and control over financial resources;</li>
+<li><strong>social</strong> — business networks, cooperatives, partnerships and collective initiatives;</li>
+<li><strong>decision-making</strong> — more influence over household finances, enterprise management and community development;</li>
+<li><strong>cultural and environmental stewardship</strong> — Indigenous knowledge, traditional food practices, heritage and natural resources preserved;</li>
+<li><strong>leadership and agency</strong> — confidence, autonomy and employment for other women;</li>
+<li><strong>intergenerational empowerment</strong> — entrepreneurial, agricultural and cultural knowledge passed to younger generations.</li>
+</ul>
+<p>Digital literacy, connectivity and access to appropriate technologies further improve market access, visibility,
+financial inclusion and innovation.</p>
+
+<h3>Applied learning activity: women's enterprise development</h3>
+<p>Choose one real or hypothetical women-led agricultural or tourism enterprise in rural, remote or maritime Fiji and
+develop a simple concept: the opportunity (products, marine resources, cultural knowledge or experiences); the market
+(local communities, hotels, resorts, restaurants, visitors); the enterprise model; the resources and support needed
+(finance, skills, equipment, infrastructure, partnerships, government support); the challenges (financial,
+geographical, cultural, environmental, market); and the empowerment outcomes for women's income, ownership, leadership
+and decision-making.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Entrepreneurship transforms women's knowledge, skills and leadership into viable economic opportunities.</li>
+<li>The farm-to-fork approach lets women create value across agricultural and tourism value chains.</li>
+<li>An enabling ecosystem needs finance, skills, infrastructure, markets, networks and institutional support.</li>
+<li>Cooperatives, agritourism, food value-adding and farm-to-table businesses offer opportunities for women in Fiji.</li>
+<li>Cultural knowledge, community values and environmental sustainability can make enterprises distinctive.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I name at least five components of an entrepreneurial ecosystem?</li>
+<li>Which enterprise model would suit women in my community best, and why?</li>
+<li>How could partnerships between women's groups, cooperatives, government agencies and tourism operators strengthen market opportunities?</li>
+<li>How can women respect cultural knowledge, community values and the environment while building profitable enterprises?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) proposing a women-led agricultural or tourism enterprise in a " +
+          "Fijian rural or maritime community: the opportunity, the customers, the resources required and how the " +
+          "enterprise would strengthen women's economic independence, leadership and sustainable livelihoods.",
+        microQuizzes: [
+          {
+            id: "m6-l3-mq1",
+            question: "What does the iTaukei concept of solesolevaki describe?",
+            options: [
+              "Communal contribution of resources and labour towards one shared effort, rooted in kinship and reciprocity",
+              "A bank loan for women's businesses",
+              "A government tourism licence",
+              "Selling produce only to resorts",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m6-l4",
+        title: "6.4 Barriers & Inclusion",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>identify barriers affecting women's participation in agriculture, tourism, entrepreneurship and community leadership;</li>
+<li>understand inequalities in women's access to land, finance, technology, transport, agricultural resources and food markets;</li>
+<li>examine how these barriers affect women's economic participation and empowerment;</li>
+<li>identify practical, inclusive and culturally responsive solutions.</li>
+</ul>
+
+<h3>Barriers facing women in remote islands</h3>
+<p>Women in Fiji's rural, remote and maritime communities contribute significantly to agriculture, fisheries, food
+systems, tourism and community development, but interconnected social, cultural, economic, geographical and
+institutional barriers limit their access to resources, enterprises, decision-making and the benefits of development.
+In this context, barriers are systemic, economic, legal and socio-cultural obstacles — not day-to-day operational
+hiccups — that restrict women's access to capital, land, markets and decision-making. Key barriers are:</p>
+<ol>
+<li><strong>Economic and resource barriers</strong> — limited access to finance, credit, land ownership or customary land-use arrangements, agricultural inputs, equipment and business resources.</li>
+<li><strong>Geographical and infrastructure barriers</strong> — isolation, poor roads, expensive inter-island transport, limited shipping and infrastructure that raise costs and cut access to markets, training and services.</li>
+<li><strong>Digital barriers</strong> — limited internet connectivity, devices and digital literacy.</li>
+<li><strong>Social and cultural barriers</strong> — gender stereotypes, unequal household and caregiving responsibilities, customary expectations, discrimination and limited recognition of women's economic contributions.</li>
+<li><strong>Educational and capacity barriers</strong> — limited access to education, agricultural extension, entrepreneurship training, leadership development and professional networks.</li>
+<li><strong>Institutional and decision-making barriers</strong> — under-representation in community governance, agricultural organisations, tourism enterprises, cooperatives and natural resource management.</li>
+<li><strong>Safety and accessibility barriers</strong> — gender-based violence, harassment, unsafe working environments and inaccessible facilities, especially for women with disabilities.</li>
+<li><strong>Intersectional barriers</strong> — overlapping disadvantages linked to age, disability, ethnicity, language, education, socioeconomic circumstances and location.</li>
+</ol>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m6-l4-mq1"></div>
+
+<h3>Intersectionality and inclusion in Fiji</h3>
+<p>Women in Fiji — including iTaukei, Indo-Fijian, Rotuman, Banaban and other communities — have diverse identities,
+experiences, responsibilities and aspirations. An intersectional approach recognises that there is no single
+approach to empowerment that meets everyone's needs; inclusion means respecting cultural identities and Indigenous
+knowledge while ensuring equitable access to resources, opportunities and decision-making.</p>
+
+<h3>Practical inclusion measures</h3>
+<table>
+<thead><tr><th>Barrier</th><th>Practical inclusion measures</th></tr></thead>
+<tbody>
+<tr><td>Economic and resource</td><td>Women-led savings groups, cooperatives, microfinance such as South Pacific Business Development (SPBD), grants, better access to customary land-use arrangements, agricultural inputs and climate finance</td></tr>
+<tr><td>Geographical and infrastructure</td><td>Better rural roads, inter-island transport, shipping, market facilities, storage and cold-chain infrastructure</td></tr>
+<tr><td>Digital</td><td>Affordable connectivity, access to devices, digital literacy training, online marketing and electronic payments</td></tr>
+<tr><td>Social and cultural</td><td>Community awareness, gender-responsive engagement, shared household responsibilities, recognition of women's contributions and leadership</td></tr>
+<tr><td>Educational and capacity</td><td>Village-based training, mobile agricultural extension, entrepreneurship programmes, mentorship and leadership development</td></tr>
+<tr><td>Institutional and decision-making</td><td>More women in cooperatives, agricultural groups, tourism organisations, community governance and resource management</td></tr>
+<tr><td>Safety and accessibility</td><td>Safe workplaces, protection from harassment and violence, disability-inclusive facilities and support services</td></tr>
+<tr><td>Intersectional</td><td>Multilingual learning materials, flexible training schedules, childcare support and culturally appropriate programmes</td></tr>
+</tbody>
+</table>
+<p>These measures should be designed <strong>with</strong> women and communities, not imposed as one-size-fits-all
+solutions: women must take part in identifying challenges, setting priorities and designing solutions. Empowerment
+requires more than creating opportunities; it requires removing the barriers that stop women from reaching and
+benefiting from them.</p>
+
+<h3>Applied learning activity: barriers and inclusion assessment</h3>
+<p><em>Case:</em> a women's group on a remote Fijian island produces traditional food products and handicrafts for
+local markets and visiting tourists, but struggles to access finance, transport products to markets, obtain suitable
+packaging, use digital marketing and take part in community business decisions.</p>
+<ol>
+<li>Identify at least four barriers affecting the group.</li>
+<li>Explain how they influence the group's business development and economic opportunities.</li>
+<li>Recommend practical inclusion measures.</li>
+<li>Identify stakeholders who could support the solutions.</li>
+<li>Explain how women's participation in planning and decision-making could make the enterprise more sustainable.</li>
+</ol>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Women in Fiji face interconnected economic, social, cultural, geographical and institutional barriers.</li>
+<li>Access to land, finance, technology, transport, training and markets is essential for women's economic empowerment.</li>
+<li>Women's experiences differ with their circumstances, identities and locations.</li>
+<li>Inclusive solutions must be culturally appropriate, accessible and developed with women and communities.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I name at least five barriers affecting women's participation in agriculture and tourism?</li>
+<li>How do isolation, transport and limited market access affect women running small businesses in Fiji?</li>
+<li>What support could government agencies, NGOs, financial institutions and community organisations provide?</li>
+<li>How can customary practices and community structures support, rather than restrict, women's economic participation?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) identifying three major barriers affecting women entrepreneurs in " +
+          "a rural or remote community in Fiji. Recommend practical inclusion measures and explain how they could " +
+          "improve women's economic empowerment and participation in agriculture or tourism.",
+        microQuizzes: [
+          {
+            id: "m6-l4-mq1",
+            question: "Which of these is an intersectional barrier?",
+            options: [
+              "Overlapping disadvantages linked to age, disability, ethnicity, language and location",
+              "A single late delivery of packaging material",
+              "A rainy day that stops a farm tour",
+              "A customer who cancels one booking",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m6-l5",
+        title: "6.5 Women-Led Cases",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>explore real-world examples, community initiatives and successful practices across Fiji's diverse cultures;</li>
+<li>examine women-led farming, food processing, catering, fisheries and tourism enterprises;</li>
+<li>identify how traditional, Indigenous and experiential knowledge can create economic opportunities;</li>
+<li>recognise lessons and good practices that can be adapted to your own community.</li>
+</ul>
+
+<h3>Learning from women</h3>
+<p>Women across Fiji's rural, remote and maritime communities show how traditional knowledge, local resources and
+entrepreneurial skills can create income while strengthening women's leadership, innovation and community
+participation. The FNU presentation in the video introduces <strong>FRIEND Fiji</strong> (Foundation for Rural
+Integrated Enterprises and Development), which engages local farmers — particularly in Fiji's western division — in
+sustainable value chains, including links with hotels and resorts.</p>
+
+<h3>Women-led cases from Fiji</h3>
+<table>
+<thead><tr><th>Focus</th><th>Example</th><th>Enterprise</th><th>Key learning</th></tr></thead>
+<tbody>
+<tr><td>Women-led farming</td><td>Seruwaia Kabukabu and Naitasiri Women in Dairy — dairy farming, Naitasiri</td><td>Women dairy farmers working individually or through <em>solesolevaki</em> to share labour, tools and knowledge</td><td>Leadership, production and sustainable resource management</td></tr>
+<tr><td>Food processing and value-adding</td><td>Marama Niu and Rabi Island coconut nectar producers</td><td>A women-led enterprise supplied by Banaban coconut farmers on Rabi Island; coconut nectar becomes products such as vegan ice cream</td><td>Product development, food safety, packaging and market access</td></tr>
+<tr><td>Catering and farm-to-table</td><td>FRIEND Fiji — Tuvu</td><td>A farm-to-table restaurant serving local, organically grown and community-sourced food to locals and tourists</td><td>Linking agriculture, communities, food culture and tourism; less reliance on imported processed food</td></tr>
+<tr><td>Community-based tourism</td><td>Talanoa Treks — rural communities</td><td>Hiking experiences where women's groups host visitors and provide meals, accommodation and guiding</td><td>Community ownership, cultural preservation, biodiversity conservation and income</td></tr>
+<tr><td>Marine and coastal enterprises</td><td>Sera Baleisasa — Namuaimada, Ra</td><td>Women's sea-grape (<em>nama</em>) harvesting and other sustainable marine activities</td><td>Blue-green entrepreneurship and livelihood diversification</td></tr>
+<tr><td>Cooperatives and collective enterprises</td><td>Rise Beyond the Reef</td><td>Rural and maritime women turning local natural materials into handicrafts for wider markets</td><td>Collective leadership, traditional skills, market partnerships and shared resources</td></tr>
+<tr><td>Digital entrepreneurship</td><td>Talamoana Designs</td><td>Using social media and digital platforms to promote products, services and tourism experiences</td><td>Digital skills, market visibility and business growth</td></tr>
+</tbody>
+</table>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m6-l5-mq1"></div>
+
+<h3>From participation to women's empowerment</h3>
+<p>These cases show women creating value across the farm-to-fork value chain — production, harvesting, processing,
+packaging, marketing and catering — while diversifying household incomes, preserving cultural knowledge and
+strengthening local food systems. Sustainable empowerment, however, requires moving beyond labour: women need
+ownership, leadership and decision-making in planning, management, resource and financial management, partnerships
+and market engagement.</p>
+<figure>
+<img src="m6-fig2-women-led-model.webp" alt="Women-led community empowerment model: planning, management, ownership by women and communities, inclusive and participatory decision-making and income generation from agriculture, food value-adding and tourism all lead to sustainable livelihoods – economic benefits and wellbeing for women, families and communities" loading="lazy" />
+<figcaption>Figure 2 — Women-led empowerment model for sustainable enterprise growth in rural and remote areas (FNU).</figcaption>
+</figure>
+
+<h3>Applied learning activity: learning from women-led enterprises</h3>
+<p>Select one case from this unit or a women-led enterprise in your own community. Describe the enterprise, its
+location and products or services; the traditional knowledge, skills and local resources behind its success; how it
+generates income and benefits women, households and the community; the challenges to its sustainability, growth and
+market access; and practical ways to strengthen women's leadership, ownership and decision-making across the value
+chain.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Women across Fiji already lead and contribute to agriculture, food processing, fisheries, handicrafts and tourism enterprises.</li>
+<li>Traditional and Indigenous knowledge can become viable products, services and economic opportunities.</li>
+<li>Collaboration, cooperatives, market partnerships and digital platforms strengthen women-led enterprises.</li>
+<li>Empowerment must extend beyond labour to ownership, leadership, financial control and decision-making.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I name at least three women-led enterprises in Fiji and what each teaches?</li>
+<li>Which case is most relevant to my community, and why?</li>
+<li>What support would women need to move from being workers to becoming enterprise owners and decision-makers?</li>
+</ul>`,
         video: {
           youtubeId: "pcUb2NwoyKM",
           checkpoints: [
@@ -5174,31 +5761,498 @@ heritage. Pass mark: 7 out of 10. Suggested time: about 30 minutes.</p>`,
             },
           ],
         },
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) examining one women-led enterprise in Fiji or your own community: " +
+          "its activities, the knowledge and resources behind its success, and practical ways to strengthen women's " +
+          "leadership, ownership and economic opportunities across the value chain.",
+        microQuizzes: [
+          {
+            id: "m6-l5-mq1",
+            question: "What does the FRIEND Fiji – Tuvu case mainly illustrate?",
+            options: [
+              "A farm-to-table enterprise linking local, community-sourced food with locals and tourists",
+              "Deep-sea fishing for export",
+              "A hotel chain importing all its food",
+              "A government ministry training programme",
+            ],
+            correctIndex: 0,
+          },
+        ],
       },
-      { id: "m6-l2", title: "6.2 Barriers and opportunities for women leaders", content: "<p>Content for this lesson will be provided by partner FNU.</p>" },
-      { id: "m6-l3", title: "6.3 Models for supporting gender equality in agritourism", content: "<p>Content for this lesson will be provided by partner FNU.</p>" },
-      { id: "m6-l4", title: "6.4 Developing leadership skills in remote island communities", content: "<p>Content for this lesson will be provided by partner FNU.</p>" },
-      { id: "m6-l5", title: "6.5 Case studies of women leaders in Fiji", content: "<p>Content for this lesson will be provided by partner FNU.</p>" },
       {
         id: "m6-l6",
-        title: "6.6 Module summary and proficiency test",
-        content: "<p>The module summary will be prepared by partner FNU.</p>",
+        title: "6.6 Inclusive Agritourism",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>explain the concept and importance of inclusive agritourism in Fiji;</li>
+<li>identify opportunities to connect women's agricultural activities, traditional knowledge, food production and tourism;</li>
+<li>design inclusive farm-to-fork tourism experiences that promote women's entrepreneurship, leadership and economic empowerment;</li>
+<li>integrate cultural inclusion, community participation, environmental sustainability and equitable benefit-sharing into agritourism models.</li>
+</ul>
+
+<h3>What is inclusive agritourism?</h3>
+<p><strong>Agritourism</strong> combines agricultural production with visitor experiences such as farm tours,
+traditional cooking, food demonstrations and tastings. <strong>Inclusive agritourism</strong> integrates agriculture,
+food systems, culture and tourism so that women, local producers and marginalised groups take part meaningfully and
+benefit equitably. For women it opens the whole farm-to-fork value chain — but empowerment means the chance to lead,
+own and manage enterprises, influence decisions and control income. In Fiji it must also respect the
+<em>vanua</em>, Indigenous knowledge, cultural heritage, Free, Prior and Informed Consent (FPIC) and customary
+practices, while promoting climate resilience, biodiversity and inclusive visitor experiences.</p>
+<table>
+<thead><tr><th>Activity</th><th>Visitor experience and value created</th></tr></thead>
+<tbody>
+<tr><td>Farm and garden visits</td><td>Guided tours of traditional farming, home gardens and food production</td></tr>
+<tr><td>Traditional food experiences</td><td>Indigenous cooking, food preparation and preservation</td></tr>
+<tr><td>Farm-to-table dining</td><td>Meals prepared with locally grown and sourced produce</td></tr>
+<tr><td>Handicrafts and weaving</td><td>Traditional weaving, mat-making and handicraft production</td></tr>
+<tr><td>Medicinal plants and coconut products</td><td>Traditional plant knowledge and locally developed value-added products</td></tr>
+<tr><td>Village, cultural, nature and agroforestry tours</td><td>Storytelling, connections to the <em>vanua</em>, biodiversity and traditional land management</td></tr>
+<tr><td>Community markets</td><td>Local produce, handicrafts and processed food products</td></tr>
+</tbody>
+</table>
+
+<h3>Women's participation and leadership</h3>
+<p>Women's roles can include production, food processing, hospitality and catering, cultural enterprises (weaving,
+demonstrations, storytelling), tourism management (guiding, bookings, visitor services) and business leadership
+(finances, partnerships, marketing, enterprise decisions). Their leadership should extend to community planning,
+resource management and decisions about how tourism income is distributed.</p>
+
+<h3>Indigenous knowledge, the vanua and FPIC</h3>
+<p>Cultural knowledge and natural resources are not simply tourism products; they are part of community identity,
+heritage and collective wellbeing. Responsible development requires community consultation, recognition of customary
+rights, protection of Indigenous knowledge and cultural expressions, respect for sacred sites and protocols, and fair
+recognition and compensation for knowledge holders. <strong>Free, Prior and Informed Consent</strong> is the key
+safeguard:</p>
+<ul>
+<li><strong>Free</strong> — no coercion, pressure or manipulation;</li>
+<li><strong>Prior</strong> — consultation and consent before activities begin;</li>
+<li><strong>Informed</strong> — understandable information about activities, risks, benefits and impacts;</li>
+<li><strong>Consent</strong> — the community can agree, disagree or set conditions.</li>
+</ul>
+<p>In iTaukei communities, engagement respects customary governance and the authority of landowning groups and
+knowledge holders, while women, young people and other community members also have a real voice. Communities decide
+what knowledge is shared publicly, what stays restricted and how it is acknowledged.</p>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m6-l6-mq1"></div>
+
+<h3>Inclusive business models and equitable benefit-sharing</h3>
+<table>
+<thead><tr><th>Business model</th><th>Application in agritourism</th></tr></thead>
+<tbody>
+<tr><td>Women-owned enterprises</td><td>Individual women run catering, food processing, handicraft or guiding businesses</td></tr>
+<tr><td>Women's cooperatives</td><td>Women pool resources, skills and products to reach larger markets</td></tr>
+<tr><td>Community-owned tourism</td><td>The village manages tourism activities and distributes agreed benefits</td></tr>
+<tr><td>Farm-to-resort partnerships</td><td>Women producers supply fresh produce, traditional foods and value-added products to tourism operators</td></tr>
+<tr><td>Family-based enterprises</td><td>Families provide accommodation, meals, farm visits and cultural experiences with clearly defined roles and benefits</td></tr>
+<tr><td>Public-private partnerships</td><td>Communities work with operators, government and development partners while keeping agreed rights and benefits</td></tr>
+</tbody>
+</table>
+<p>Participation does not automatically mean empowerment. Equitable benefit-sharing includes fair payment for women's
+labour, products and cultural contributions; women in enterprise management and financial decisions; transparent
+income distribution; opportunities to own assets and build savings; investment in community priorities; and
+opportunities for young people.</p>
+
+<h3>Climate resilience, accessibility and inclusive visitor experiences</h3>
+<p>Sustainable agritourism supports climate-smart agriculture, biodiversity conservation, responsible use of land,
+freshwater and marine resources, traditional food systems and seed preservation, less single-use plastic and more
+composting, and diversified, climate-resilient enterprises. Inclusion also means practical measures: women in
+planning and financial decisions; accessible pathways and facilities for people with disabilities; roles for young
+people in guiding and digital marketing; affordable participation for small producers; training in hospitality, food
+safety, digital and financial literacy; respect for different cultures and languages; visitor safety; and flexible
+work that recognises childcare and caregiving.</p>
+
+<h3>Developing a sustainable agritourism enterprise: nine steps</h3>
+<ol>
+<li>Identify community resources — farms, gardens, traditional foods, handicrafts, cultural knowledge, natural attractions.</li>
+<li>Engage the community — women, landowners, traditional leaders, young people and other stakeholders.</li>
+<li>Identify market opportunities — visitor interests, demand, customers and partners.</li>
+<li>Develop the business model — ownership, responsibilities, costs, pricing and income distribution.</li>
+<li>Strengthen women's capacity — entrepreneurship, hospitality, food safety, marketing and financial management.</li>
+<li>Address barriers — finance, transport, infrastructure, accessibility and connectivity.</li>
+<li>Protect culture and the environment — community-approved protocols for knowledge and resource use.</li>
+<li>Promote the experience — branding, storytelling, photographs, social media and partnerships.</li>
+<li>Monitor community benefits — women's leadership, income, ownership, employment, cultural and environmental outcomes.</li>
+</ol>
+
+<h3>Capstone group activity: design a women-led agritourism experience</h3>
+<p>Work individually or in groups to design a women-led agritourism experience for a Fijian village, farm, island or
+rural community. Address ten elements: location; what the community already has (farm, garden, food, handicraft,
+weaving, forest, marine environment, traditional knowledge, stories); what women will lead or manage; what visitors
+will actually do; how the initiative earns income; barriers and the inclusion strategy; a digital story (photo, video,
+QR code or social media post); sustainability, including how to involve young people; who makes decisions; and where
+the income and other benefits go. Present a <strong>3-minute pitch</strong>: who are we and what do we offer, why
+should visitors care, how are women involved, and how does the community benefit? The concept should show that women
+are not simply providing labour or services but lead, own, decide and control the benefits. Use the group activity
+template in the supplementary materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Inclusive agritourism connects agriculture, tourism, entrepreneurship and cultural knowledge to create sustainable livelihoods.</li>
+<li>Women can take part across the farm-to-fork chain, from production and processing to marketing and tourism services.</li>
+<li>Economic empowerment requires women's ownership, leadership, financial control and decision-making.</li>
+<li>Cultural heritage, Indigenous knowledge, customary rights and FPIC must be respected in tourism development.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain the four elements of Free, Prior and Informed Consent?</li>
+<li>Which business model would suit a women's group in my community, and how would income be shared?</li>
+<li>How can an agritourism experience respect customs and the environment while staying commercially viable?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short pitch (150–200 words) for an inclusive, women-led farm-to-fork agritourism experience in a " +
+          "Fijian community: what visitors do, what women lead and own, how consent (FPIC) is obtained, and how " +
+          "income and other benefits are shared.",
+        microQuizzes: [
+          {
+            id: "m6-l6-mq1",
+            question: "What does the \"Prior\" in Free, Prior and Informed Consent mean?",
+            options: [
+              "Consultation and consent take place before activities begin",
+              "Visitors are informed after the tour",
+              "Leaders decide alone, before the community is told",
+              "Consent is only needed for large projects",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m6-l7",
+        title: "6.7 Module summary and proficiency test",
+        content: `<h3>Module summary</h3>
+<ul>
+<li><strong>Empowerment goes beyond participation</strong> — it means women's agency, economic independence, ownership, confidence and decision-making power in households, businesses and communities.</li>
+<li><strong>Women are central to agriculture and food systems</strong> — from farming and fisheries to processing, preservation, marketing, household nutrition and environmental management.</li>
+<li><strong>Leadership takes many forms</strong> — formal and informal, individual and collective: farmers, entrepreneurs, knowledge holders, organisers and stewards.</li>
+<li><strong>Agriculture and tourism create opportunities</strong> — farm-to-fork initiatives, agritourism, catering, handicrafts, food processing and community-based tourism.</li>
+<li><strong>Entrepreneurship needs an enabling ecosystem</strong> — finance, land, training, infrastructure, technology, markets, partnerships and business support.</li>
+<li><strong>Cultural knowledge and community values are assets</strong> — <em>vanua</em>, <em>solesolevaki</em> and <em>kerekere</em> support collective enterprise and sustainable livelihoods.</li>
+<li><strong>Women face interconnected barriers</strong> — and inclusion requires practical, community-led solutions designed with women.</li>
+<li><strong>Inclusive agritourism connects empowerment with sustainability</strong> — women as owners, decision-makers and beneficiaries, with culture, customary rights, biodiversity and the environment protected.</li>
+</ul>
+<p><em>Final message (FNU):</em> women's empowerment is not about creating a new role for women — they already produce
+food, manage households, protect natural resources, make handicrafts, share cultural knowledge and support community
+life. It is about recognising, valuing and strengthening those contributions, so that women and communities shape
+their own development and share in its benefits.</p>
+
+<h3>Proficiency test</h3>
+<p>The test has 10 multiple-choice questions with one correct answer each, covering the six units of the module.
+Pass mark: 7 out of 10. Suggested time: about 30 minutes.</p>`,
         quiz: {
           questions: [
-            draftQuestion("m6-q1", "What barriers do women face in agriculture in Fiji?"),
-            draftQuestion("m6-q2", "Which measures support gender equality in agritourism?"),
-            draftQuestion("m6-q3", "What strengthens women's leadership in remote communities?"),
+            {
+              id: "m6-q1",
+              question: "Which statement best describes women empowerment in this module?",
+              options: [
+                "Strengthening women's agency, capabilities, economic independence and decision-making participation",
+                "Intergenerational knowledge through women's interactions with natural and social environments",
+                "Women's responsible management of natural resources",
+                "None of the above",
+              ],
+              correctIndex: 0,
+            },
+            {
+              id: "m6-q2",
+              question: "For women to be successful in agriculture and tourism in Fiji, which of these should hold true?",
+              options: [
+                "Participation → Decision-making → Leadership → Empowerment",
+                "Participation → Income → Decision-making → Leadership",
+                "Participation → Income → Leadership → Empowerment",
+                "Participation → Income → Decision-making → Leadership → Empowerment",
+              ],
+              correctIndex: 3,
+            },
+            {
+              id: "m6-q3",
+              question: "Which option best describes an agritourism value chain?",
+              options: [
+                "Combination of financial awareness and practical skills",
+                "A series of steps right from production to consumption by customers",
+                "Cultural leadership in agriculture and tourism",
+                "Digital awareness and practice in agritourism",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m6-q4",
+              question: "Entrepreneurship is:",
+              options: [
+                "Using the family boat for traditional functions",
+                "Allowing relatives to borrow and pay much later",
+                "Identifying market opportunities and mobilising and developing viable businesses",
+                "Using natural resources for family and community",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m6-q5",
+              question: "Which of these is not a barrier for Indigenous women in remote areas of Fiji?",
+              options: [
+                "Access to land and sea",
+                "Lack of cold storage",
+                "Climate risks",
+                "Poor telecommunication",
+              ],
+              correctIndex: 0,
+            },
+            {
+              id: "m6-q6",
+              question: "Which best describes \"inclusive agritourism\"?",
+              options: [
+                "One that does not provide opportunities to physically challenged members of the community",
+                "One that does not have ease of access for visitors",
+                "One that considers people, place, agriculture, culture, environment, enterprise and visitors",
+                "One that does not accommodate a range of food preferences",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m6-q7",
+              question: "Which of these best describes a woman leading in a remote setting in Fiji?",
+              options: [
+                "Flexibility to shift according to changes in the environment",
+                "Inability to adapt to market demands",
+                "Thinking that one is too old for digital skills",
+                "Deeply rooted traditional thinking that is not open to innovative ideas",
+              ],
+              correctIndex: 0,
+            },
+            {
+              id: "m6-q8",
+              question: "A current issue for women in entrepreneurial ventures in remote areas of Fiji is financial literacy. Which of these will not help reduce this barrier?",
+              options: [
+                "Access to training",
+                "Availability of relevant digital platforms",
+                "Having a community of practice",
+                "Being illiterate – unable to read and write",
+              ],
+              correctIndex: 3,
+            },
+            {
+              id: "m6-q9",
+              question: "Which of these is ethically correct in agritourism?",
+              options: [
+                "Tourism that exploits community culture",
+                "An agritourism business that is mindful of the environment, society and the economy",
+                "A venture that drastically disturbs the environment",
+                "A business that does not employ physically impaired community members",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m6-q10",
+              question: "When it comes to the sustainable use of resources in Fiji, which of these is crucial?",
+              options: [
+                "Men and women's ability to hear each other for a consensus and being futuristic",
+                "Women not including men in the discussions for various reasons",
+                "Not being alert in quickly identifying cues that have the potential to become barriers",
+                "Headstrong women that disregard cultural protocols",
+              ],
+              correctIndex: 0,
+            },
           ],
         },
       },
     ],
     supplementaryMaterials: [
-      draftMaterial("m6-mat1", "interview-video", "Interview with a woman leader in agritourism in Fiji", "TBD from FNU"),
-      draftMaterial("m6-mat2", "case-study", "Case study of a business led by a woman", "TBD from FNU"),
-      draftMaterial("m6-mat3", "checklist", "Checklist: inclusion barriers and how to address them", "TBD from FNU"),
-      draftMaterial("m6-mat4", "case-study", "Fiji video — raw field footage (content to be verified/edited)", "Real video — https://www.youtube.com/watch?v=fAbDTA9P7ik"),
+      {
+        id: "m6-mat1",
+        type: "fact-sheet",
+        title: "Glossary: women's empowerment, agriculture and tourism in Fiji",
+        note: "Real content — FNU D3.2 Module 6, Scripts & annexes, Glossary of terms",
+        body:
+          "<dl>" +
+          MODULE6_GLOSSARY.map(({ term, definition }) => `<dt>${term}</dt><dd>${definition}</dd>`).join("") +
+          "</dl>",
+        glossaryGame: MODULE6_GLOSSARY,
+      },
+      {
+        id: "m6-mat2",
+        type: "case-study",
+        title: "Video: Women's Empowerment and Leadership in Remote Islands, Agriculture and Tourism in Fiji Cultures (FNU documentary)",
+        url: "https://www.youtube.com/watch?v=ahj8K9hdQ-k",
+        note: "Real video — FNU, 18 minutes; producer Elenoa Cagi, additional footage FRIEND Fiji",
+      },
+      {
+        id: "m6-mat3",
+        type: "checklist",
+        title: "Fact sheet: barriers and practical inclusion measures",
+        note: "Real content — FNU D3.2 Module 6, Learning content, Table 3",
+        checklistItems: [
+          "Economic and resource barriers → savings groups, cooperatives, microfinance (e.g. SPBD), grants, customary land-use arrangements, inputs and climate finance",
+          "Geographical and infrastructure barriers → rural roads, inter-island transport, shipping, market facilities, storage and cold chain",
+          "Digital barriers → affordable connectivity, devices, digital literacy, online marketing and electronic payments",
+          "Social and cultural barriers → community awareness, gender-responsive engagement, shared household responsibilities, recognition of women's leadership",
+          "Educational and capacity barriers → village-based training, mobile extension, entrepreneurship programmes, mentorship",
+          "Institutional barriers → more women in cooperatives, agricultural groups, tourism organisations and governance",
+          "Safety and accessibility barriers → safe workplaces, protection from harassment and violence, disability-inclusive facilities",
+          "Intersectional barriers → multilingual materials, flexible training schedules, childcare support, culturally appropriate programmes",
+        ],
+      },
+      {
+        id: "m6-ws1",
+        type: "worksheet",
+        title: "Worksheet 1 – Women in agriculture & tourism",
+        note: "Real, fillable worksheet — FNU D3.2 Module 6, Practical worksheets",
+        body: `<p><strong>Scenario.</strong></p><p>A 53-year-old female organic farmer lives in a remote area of Vanua Levu, where she was born and raised. She is married to a 55-year-old fisherman, and together they have three secondary school-aged children. She also carries the primary responsibility of caring for her 78-year-old bedridden mother-in-law.</p><p>Her day begins before dawn, preparing breakfast and school lunches after milking the cows and collecting eggs. By sunrise, she is already tending to her vegetable garden, using water from a nearby creek to irrigate crops such as eggplants, cabbages, okra, long beans and chillies. While watering, she simultaneously weeds, manages pests and monitors crops for signs of disease. Nothing goes to waste: rejected vegetables feed the chickens, while removed grass supplements cattle feed while chicken manure is used as fertiliser and cattle manure as a fuel source. Her farm demonstrates sustainable and integrated farming practices, with Moringa oleifera and other leguminous trees interspersed among the vegetables to improve soil fertility through nitrogen fixation and provide wind protection. About a kilometre upstream is a spectacular waterfall, which she promotes through Facebook and TikTok, attracting locals and tourists interested in both the farm and its natural surroundings. Beyond feeding her family, she supplies cucumbers, cabbages, chillies and long beans fortnightly to the Ramada Hotel in Labasa; sells surplus produce by the roadside, and processes locally grown vegetables and tamarind into pickles and chutneys. She is also part of a women's cooperative in her area that supplies produce to hotels while providing a community of practice for sharing farming knowledge, advice and opportunities.</p><p>However, the current El Niño conditions in Fiji present an additional challenge, particularly for maintaining water availability, crop production and the sustainability of her farming activities.</p>`,
+        worksheetFields: [
+          "Type of farm",
+          "Core stages of agriculture and tourism",
+          "Tasks of women in this scenario",
+          "Traditional knowledge used",
+          "Potential problems anticipated",
+          "Reflection — Define the difficulties faced by this farmer, especially as a woman. Are these similar to what women face in your country?",
+          "Reflection — What do you see as the strengths of her enterprise?",
+          "Reflection — What possible risks do you foresee?",
+          "Reflection — Identify some mechanisms she uses to enhance circular economy and reduce pollution in her farm?",
+        ],
+      },
+      {
+        id: "m6-ws2",
+        type: "worksheet",
+        title: "Worksheet 2 – Leadership",
+        note: "Real, fillable worksheet — FNU D3.2 Module 6, Practical worksheets",
+        body: `<p><strong>Scenario.</strong></p><p>In traditional Fijian village structures, the chief holds authority over clan leaders, who are generally men and collectively make decisions on village matters, including the appointment of the Turaga-ni-koro (village headman). The Turaga-ni-koro oversees the day-to-day implementation of these decisions.</p><p>In a remote village on Taveuni, ‘yaqona' (Piper methysticum) is an important source of income for both individual families and the wider community. A 55-year-old widow lives with her two adult sons, aged 22 and 20, who work as yaqona farmers. The family participates in a mandatory communal yaqona farm, contributing to its cultivation, maintenance, harvesting and preparation for local markets. They also maintain their own yaqona farms to meet household needs, generate income and fulfil cultural and religious obligations. In addition, the sons grow dalo (Colocasia esculenta), yams (Dioscorea spp.), chillies (Capsicum spp.) and bele (Abelmoschus manihot); and fish for household consumption and sale. The family also cultivates aromatic trees and shrubs which are used to infuse coconut oil with natural fragrances. While her sons manage the farming and fishing activities, their mother produces scented coconut oil, ‘sasa’ coconut-leaf brooms, woven mats and other handicrafts made from masi (Broussonetia papyrifera), coconut shells and pandanus (Pandanus caricosus), which she supplies to hotels in Savusavu.</p><p>As the family matriarch, this widow understands the importance and dynamics of village relationships and collective responsibilities. However, she sometimes experiences tensions when village leaders call for additional yaqona-related contributions, placing pressure on her household budget and disrupting the family’s short- and long-term plans. These include saving for her sons’ weddings, repairing and extending their home, and purchasing a horse to assist with farming and household tasks. After discussing the matter with her sons and getting their agreement, she approaches their clan leader to present the family’s financial circumstances and her recommendations. She outlines their household budget, planned expenses and the growing burden of village obligations. While acknowledging the family’s responsibility to contribute to village activities, she advocates for traditional leadership that also recognises and supports the sustainable livelihoods of individual households. The clan leader agrees with her concerns and takes her proposal to the village leaders for consideration.</p>`,
+        worksheetFields: [
+          "Type of farm",
+          "Role of a female leader",
+          "Tasks of this woman in agritourism",
+          "Traditional knowledge used",
+          "Conflict in this setting",
+          "Leadership traits seen in this woman",
+          "Possible resolutions that you see",
+          "Reflection — What is the definition of leadership in this case?",
+          "Reflection — How would this lady maintain the balance between her home and village demands?",
+          "Reflection — Explain the importance of conflict resolution that she needs to possess for her family’s livelihood and the maintenance of good relationships in the village. She has to be firm:",
+          "Reflection — What are your thoughts on the traditional knowledge that she has?",
+          "Reflection — What are the possible risks if her proposal(s) are not accepted by the village chief and leaders?",
+          "Reflection — What are some ways and means that are available to her if her proposal(s) are not accepted by the village leaders?",
+        ],
+      },
+      {
+        id: "m6-ws3",
+        type: "worksheet",
+        title: "Worksheet 3 – Entrepreneurship",
+        note: "Real, fillable worksheet — FNU D3.2 Module 6, Practical worksheets",
+        body: `<p><strong>Scenario.</strong></p><p>Along the Natewa Bay is a small village that has been drastically affected by climate change resulting in the village being relocated a number of times. The village mostly experiences fine weather with average temperatures of up to 26-32˚C. Houses at the new site were constructed using pine trees which their forefathers had planted some decades ago. Some of the logged pines were sold for the procurement of other building materials such as roofing irons, nails, water sinks, plumbing materials, concrete blocks, cement, etc.</p><p>As part of the government’s assistance at the new village site, six fish ponds were setup for their livelihoods. Since Fiji is a patriarchal society, the government training from the Ministry of Fisheries and final handover was primarily done to the village leaders – all men. Now, when there is a village function, the village headman as per elders’ approval usually instruct the youths to fish from the ponds as part of the village’s catering. This went on for a few months until there was no more fish and the ponds were left neglected. A few years later, “kuta” (Eleocharis dulcis) brought in and planted by the village women, was seen growing in the same ponds. Women are now using kuta to weave various traditional artifacts such as mats, “salusalu” (garland) and traditional wear apart from contemporary artifacts such as photo frames, cup holders, placemats, wall hangings, gift baskets, etc. that they supply to hotels in Savusavu. The women’s group, under the South Pacific Business Development (SPBD) also send their products to hotels on Viti Levu as kuta does not grow there and kuta is also a known traditional product with cultural significance. Although the demand from the hotels for the artifacts is always high, the group advertises their products via Facebook and Instagram, sometimes getting twice as much from overseas orders.</p><p>These village women also have large-scale pineapple farms apart from fruit trees such as breadfruits, plantains, bananas and vegetables such as bele, rourou, etc. for their everyday consumption. At the village entrance is a gushing fresh water source that runs unceasingly, separate from piped water supply to their individual homes.</p>`,
+        worksheetFields: [
+          "Women’s entrepreneurial mindset",
+          "Opportunities identified",
+          "Sources of income available to women in this village",
+          "Possible value adding commodities",
+          "Innovation identified",
+          "Reflection — What aspect(s) of climate resilience do you identify in this entrepreneurial setting? Is it the same in your area?",
+          "Reflection — Would you choose to revive the fish ponds? Why?",
+          "Reflection — How would you incorporate inclusivity and traditional knowledge for sustainability in this scenario?",
+          "Reflection — As the current village headman how would you ensure that the whole village appreciates and collaborate with the women regarding this entrepreneurship?",
+          "Reflection — As a tourist, what current products would you be interested in? What would you recommend to the women in this village to further their businesses?",
+        ],
+      },
+      {
+        id: "m6-ws4",
+        type: "worksheet",
+        title: "Worksheet 4 – Barriers and inclusion",
+        note: "Real, fillable worksheet — FNU D3.2 Module 6, Practical worksheets",
+        body: `<p><strong>Scenario.</strong></p><p>On Kadavu, in southern Fiji, a local woman and member of the traditional landowning clan has established a bure-style accommodation business on five acres of leased customary land. The property features four thatched, solar-powered beachfront bures, gentle rolling hills, a waterfall and a creek flowing to the sea; and she markets her venture through Facebook. It also operates an organic vegetable garden and poultry facilities supplying produce and eggs for guests, promoting a circular economy.</p><p>Visitors can enjoy hiking, waterfall swimming, snorkelling, diving, fishing, lovo preparation and cultural experiences with nearby villagers. The business employs five people from her village and supports a cooperative of women and youth from surrounding communities, including persons with disabilities; who produce jewellery and handicrafts using coconut husk and shell, sea shells, coral, seeds and driftwood.</p><p>Despite its natural appeal and community benefits, the business faces several challenges, including limited financial management training following a FJD5,000 Fiji Development Bank (FDB) grant, unreliable internet connectivity for digital marketing (limits her access to e-commerce) apart from geographical isolation, affecting tourist access and the supply of essential goods. Access requires approximately eight hours by boat from Suva to Vunisea, followed by another three hours to the property. Additionally, Kadavu's exposure to cyclones during the November–April season continually tests the owner's disaster preparedness, risk management and business resilience.</p>`,
+        worksheetFields: [
+          "Gender-based barriers anticipated",
+          "Inclusivity identified",
+          "Barriers identified",
+          "Trainings required for the owner and villagers",
+          "Mechanisms to progressively reduce barriers",
+          "Reflection — What would be her cultural and social responsibilities to nearby villages?",
+          "Reflection — What pathways for various aspects of her business can be identified for possible collaboration with FNU’s Technical Vocational Education and Training (TVET) programmes that targets Year 10 or Year 11 dropouts?",
+          "Reflection — How can she improve her internet connectivity?",
+          "Reflection — How can she increase her bookings?",
+        ],
+      },
+      {
+        id: "m6-ws5",
+        type: "worksheet",
+        title: "Worksheet 5 – Women-led cases",
+        note: "Real, fillable worksheet — FNU D3.2 Module 6, Practical worksheets",
+        body: `<p><strong>Scenario.</strong></p><p>Rise Beyond the Reef is a non-government organisation (NGO) working with rural indigenous women in Fiji through income-generating activities, Indigenous knowledge, organic farming, value-adding and export, handmade products and climate-smart approaches. It illustrates how economic activity can be linked to Indigenous knowledge, environmental responsibility, cultural identity, community resilience, women’s income and market access.</p><p class="material-note">Sources: <a href="https://risebeyondthereef.org/pages/about-our-programs" target="_blank" rel="noopener">https://risebeyondthereef.org/pages/about-our-programs</a>, <a href="https://immago.com/rise-beyond-the-reef/" target="_blank" rel="noopener">https://immago.com/rise-beyond-the-reef/</a></p>`,
+        worksheetFields: [
+          "Resources supporting the enterprise",
+          "Leadership practices for women empowerment",
+          "Barriers and challenges identified",
+          "Innovative approaches",
+          "Reflection — What practices involving women empowerment encourage participation?",
+          "Reflection — How are traditional skills and Indigenous knowledge combined with new products or marketing approaches?",
+          "Reflection — What are the economic, social, cultural and environmental benefits of the enterprise?",
+          "Reflection — Who benefits from the outcomes of the enterprise?",
+        ],
+      },
+      {
+        id: "m6-ws6",
+        type: "worksheet",
+        title: "Worksheet 6 – Inclusive agritourism",
+        note: "Real, fillable worksheet — FNU D3.2 Module 6, Practical worksheets",
+        body: `<p><strong>Scenario.</strong></p><p>Nestled in the highlands of Naitasiri, this remote community-based ecotourism venture is accessible by road, followed by a river crossing aboard a bilibili (traditional bamboo raft). This initiative relies heavily on digital platform including Facebook for marketing purposes. The accommodation comprises six traditional solar powered bure, constructed using locally sourced Indigenous materials such as native timber, thatching leaves, fern trees, hibiscus bark, vines and bamboo. The facilities incorporate traditional building techniques and natural materials, including woven bamboo walls, scented vines, Indigenous flowering plants and river pebbles, reflecting a strong commitment to environmentally sustainable practices.</p><p>The venture showcases agritourism through traditional iTaukei food systems, locally grown produce and Indigenous knowledge. Visitors experience traditional cuisine, including rourou and prawns stuffed in bamboo and grilled over firewood, freshwater fish and eels, edible ferns with miti, and locally cultivated root crops and fruits grown. Cultural and educational activities include guided treks to the old village site, river swimming, yaqona ceremonies, meke performances, traditional gardening, fishing and food preservation in the nearby village. These experiences also introduce visitors to Indigenous knowledge of seasonal calendars, environmental indicators and traditional approaches to understanding natural disasters.</p><p>A key feature is the women's cooperative, which provides opportunities for women to generate income through handicraft production, traditional weaving and locally made products using voivoi (pandanus leaves), coconut shells, seeds, shells and river pebbles. Physically challenged youth and young women are trained to be part of this production. The cooperative also facilitates authentic women-led cultural experiences, including traditional fishing, freshwater mussel collection and prawn catching. Overall, the venture integrates agriculture and tourism with traditional skills, Indigenous knowledge and community-based entrepreneurship, promoting environmental, social and economic sustainability while highlighting women's leadership in the operation and management of the enterprise.</p>`,
+        worksheetFields: [
+          "Inclusive agritourism",
+          "Women and local food systems",
+          "Hosts and decision-makers",
+          "Monitoring environmental, social and economic impacts",
+          "Reflection — What traditional agricultural products or cultural experiences could be developed into tourism attraction? How is this similar or different to experiences in your country?",
+          "Reflection — How could women elsewhere be supported to establish and manage similar enterprises?",
+          "Reflection — How can policies and infrastructure assist in the establishment and sustainability of such a venture?",
+          "Reflection — What similarities exist between the Naitasiri venture and rural tourism initiatives in your country?",
+        ],
+      },
+      {
+        id: "m6-mat-group",
+        type: "worksheet",
+        title: "Group activity template: a women-led agritourism experience (3-minute pitch)",
+        note: "Real, fillable template — FNU D3.2 Module 6, Learning content, Group activity",
+        worksheetFields: [
+          "Community / location",
+          "Product or service",
+          "Women's role",
+          "Visitor experience",
+          "Income source",
+          "Main barrier",
+          "Inclusion strategy",
+          "Digital strategy",
+          "Digital promotion",
+          "Sustainability",
+          "Leadership structure",
+          "Community benefit",
+          "Pitch — Who are we and what do we offer?",
+          "Pitch — Why should visitors care?",
+          "Pitch — How are women involved?",
+          "Pitch — How does the community benefit?",
+        ],
+      },
+      {
+        id: "m6-mat4",
+        type: "case-study",
+        title: "Fiji field video (AGRI-TOUR capacity building)",
+        url: "https://www.youtube.com/watch?v=fAbDTA9P7ik",
+        note: "Real video",
+      },
+      {
+        id: "m6-mat5",
+        type: "recommended-links",
+        title: "Recommended links",
+        note: "Real content — FNU D3.2 Module 6 worksheets and Annex B",
+        body: `<ul>
+<li><a href="https://risebeyondthereef.org/pages/about-our-programs" target="_blank" rel="noopener">Rise Beyond the Reef — programmes</a></li>
+<li><a href="https://immago.com/rise-beyond-the-reef/" target="_blank" rel="noopener">Rise Beyond the Reef (Immago)</a></li>
+<li><a href="https://www.youtube.com/watch?v=pcUb2NwoyKM" target="_blank" rel="noopener">FNU presentation (AGRI-TOUR capacity building)</a></li>
+<li><a href="https://www.agri-tour.eu/" target="_blank" rel="noopener">AGRI-TOUR project website</a> and <a href="https://www.youtube.com/@AgriTourProject" target="_blank" rel="noopener">YouTube channel</a></li>
+</ul>`,
+      },
     ],
-    references: ["TBD — reference list to be provided by partner FNU"],
+    references: [
+      "Fiji National University (FNU), Women's Empowerment and Leadership in Remote Islands, Agriculture and Tourism in Fiji Cultures: AGRI-TOUR D3.2 scripts & annexes, learning content, practical worksheets and proficiency test (2026)",
+      "AGRI-TOUR FNU presentation: Women's Empowerment and Leadership in Remote Islands, Agriculture and Tourism in Fiji Cultures",
+      "AGRI-TOUR related video/material: FRIEND Fiji (Foundation for Rural Integrated Enterprises & Development)",
+      "FNU documentary: Women's Empowerment and Leadership in Remote Islands, Agriculture, and Tourism in Fiji Cultures (producer Elenoa Cagi; project leadership Prof. Jimaima Lako): https://www.youtube.com/watch?v=ahj8K9hdQ-k",
+      "Rise Beyond the Reef: https://risebeyondthereef.org/pages/about-our-programs",
+    ],
   },
   {
     id: "m7",
@@ -6048,10 +7102,10 @@ consent, safe operations, ecological care and a realistic fit with island condit
       },
     ],
     supplementaryMaterials: [
-      draftMaterial("m8-mat1", "fact-sheet", "Fact sheet: glossary of environmental rights and terms", "TBD from NUV"),
-      draftMaterial("m8-mat2", "case-study", "Case study: Vanuatu and the UN resolution on climate justice", "TBD from NUV"),
-      draftMaterial("m8-mat3", "checklist", "Checklist: environmental decision-making in agritourism", "TBD from NUV"),
-      draftMaterial("m8-mat4", "infographic", "Infographic: climate change impacts on island communities", "TBD from NUV"),
+      noteMaterial("m8-mat1", "fact-sheet", "Fact sheet: glossary of environmental rights and terms", "TBD from NUV"),
+      noteMaterial("m8-mat2", "case-study", "Case study: Vanuatu and the UN resolution on climate justice", "TBD from NUV"),
+      noteMaterial("m8-mat3", "checklist", "Checklist: environmental decision-making in agritourism", "TBD from NUV"),
+      noteMaterial("m8-mat4", "infographic", "Infographic: climate change impacts on island communities", "TBD from NUV"),
     ],
     references: ["TBD — reference list to be provided by partner NUV"],
   },

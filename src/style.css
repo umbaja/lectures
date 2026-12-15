@@ -1624,3 +1624,24 @@ h3 {
   border-color: #dc2626;
   background: rgba(220, 38, 38, 0.12);
 }
+
+/* Figures inside lesson text */
+.lesson-content img,
+.reading-block img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1rem auto;
+  border-radius: 8px;
+}
+.lesson-content figure,
+.reading-block figure {
+  margin: 1.25rem 0;
+}
+.lesson-content figcaption,
+.reading-block figcaption {
+  font-size: 0.875rem;
+  color: var(--muted, #5b6470);
+  text-align: center;
+  margin-top: 0.4rem;
+}

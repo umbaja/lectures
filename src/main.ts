@@ -1591,6 +1591,7 @@ function renderMaterial(material: SupplementaryMaterial): string {
       <li>
         <details class="material-expandable">
           <summary>${summary}</summary>
+          ${material.body ? `<div class="material-body">${material.body}</div>` : ""}
           <form class="worksheet-form" data-worksheet-id="${escapeAttr(material.id)}">
             ${material.worksheetFields
               .map(
