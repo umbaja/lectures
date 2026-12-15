@@ -43,7 +43,11 @@ otherwise. Course content itself is in English.
 
 D3.2 guidelines per module: intro (~100–150 words), 6 learning units,
 ≥ 4 supplementary materials in ≥ 3 formats, 10-item test (4 options,
-pass ≥ 7/10), reference list. The module test is lesson `m<N>-l6`.
+pass ≥ 7/10), reference list. The module test is the module's **last
+lesson**: `m<N>-l6` (5 units + test), or `m<N>-l7` when the partner delivered
+6 units (decided by the owner: keep 6 units + test, don't merge). Currently
+M7 uses `m7-l7`. The backend's `QUIZ_LESSON_IDS` (server/src/index.js) must
+list the same ids — the certificate depends on it.
 
 ## Where things run (production)
 

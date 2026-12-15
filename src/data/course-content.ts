@@ -4,7 +4,8 @@ import type { Course, Module, SupplementaryMaterial } from "../course";
  * AGRI-TOUR MOOC — "Agritourism applied in the Pacific: Applied Green Deal
  * and Farm to Fork" (Erasmus+ CBHE Strand 1, WP3).
  *
- * Structure (8 modules × 6 learning units = 48 units) and per-module
+ * Structure (8 modules; each has its learning units followed by the proficiency test as the last lesson —
+ * usually 5 units + test, or 6 units + test where the partner delivered six) and per-module
  * requirements come from the project's Application Form and the D3.2
  * Practical Guidelines for Preparing Educational Materials: each module
  * needs an intro (~100-150 words), 6 core learning-unit scripts, at least
@@ -214,6 +215,50 @@ const MODULE2_GLOSSARY: Array<{ term: string; definition: string }> = [
   { term: "PGI", definition: "Protected Geographical Indication: at least one production, processing or preparation stage takes place in the defined area" },
   { term: "TSG", definition: "Traditional Speciality Guaranteed: protects a traditional recipe or method, not a place" },
 ];
+
+/** Glossary from the USP Module 7 package (revised edition). */
+const MODULE7_GLOSSARY: Array<{ term: string; definition: string }> = [
+  { term: "Micro-agritourism", definition: "Small-scale, low-impact visitor experiences connected to active family or village farming, food production, agricultural knowledge or rural life." },
+  { term: "Micro-enterprise", definition: "A small, locally operated activity, often using existing resources and limited infrastructure." },
+  { term: "Subsistence-plus model", definition: "A model in which household food production and cultural obligations remain primary while limited visitor activity adds supplementary cash income." },
+  { term: "Community-led development", definition: "Development in which local people set priorities, decide what is shared and influence the distribution of benefits and responsibilities." },
+  { term: "Customary land tenure", definition: "Land governance based on customary, collective or ancestral rights and decision-making rather than purely individual commercial ownership." },
+  { term: "Fa'a Samoa", definition: "The Samoan cultural and social framework referenced in the USP module as relevant to community obligations and governance." },
+  { term: "Vanua", definition: "A Pacific/Fijian concept referenced by USP in relation to land, community, identity and collective governance." },
+  { term: "Kerekere", definition: "A reciprocity practice referenced in the USP module when discussing collective obligations." },
+  { term: "Food sovereignty", definition: "The capacity of communities to protect and prioritise their own food production, food needs and food-related decision-making." },
+  { term: "Agrobiodiversity", definition: "The diversity of crops, varieties, farming systems and associated biological resources used in agriculture." },
+  { term: "Landrace", definition: "A locally adapted crop variety maintained through long-term cultivation and community practice." },
+  { term: "Agroforestry", definition: "A land-use system that intentionally combines trees with crops and/or livestock." },
+  { term: "Value addition", definition: "Processing, presenting or transforming a farm product so that it gains additional economic or visitor value." },
+  { term: "Cultural interpretation", definition: "Explaining the meaning of local farming, food, craft or ecological practices to visitors in a respectful and context-aware way." },
+  { term: "Tapu/Tabu boundary", definition: "A sacred, private or otherwise restricted area or body of knowledge that should not be opened to visitors without appropriate authority and consent." },
+  { term: "Off-grid hospitality", definition: "Visitor services designed to function with limited or no conventional electricity, piped water, sewerage or other municipal infrastructure." },
+  { term: "Standard Operating Procedure (SOP)", definition: "A written step-by-step procedure for managing a recurring operational or safety situation." },
+  { term: "Biosecurity", definition: "Measures that reduce the introduction or spread of pests, diseases, invasive species and other biological threats." },
+  { term: "Biosecurity checkpoint", definition: "A controlled entry point where footwear or equipment can be cleaned or otherwise managed to reduce biological risk." },
+  { term: "Climate-smart agriculture", definition: "Farm practices that support adaptation and resilience to climate variability while protecting productive resources." },
+  { term: "Carrying capacity", definition: "The level of visitor activity a place can accommodate without unacceptable harm to community life, ecosystems or operations." },
+  { term: "Benefit-sharing", definition: "A transparent approach to distributing tourism-related economic benefits among those who contribute land, labour, products, services or community resources." },
+  { term: "Village Development Fund", definition: "A community-benefit mechanism used in the USP example for directing an agreed share of tourism revenue toward shared priorities." },
+  { term: "Value-chain partnership", definition: "A working relationship with other actors, such as local suppliers, tourism operators, lodges or extension services, that helps deliver the visitor offer." },
+  { term: "Opportunity cost", definition: "The value of the next-best activity forgone; in this module it includes the value of farmer time moved away from normal production." },
+  { term: "Break-even point", definition: "The level of sales or guest numbers at which total revenue covers total costs." },
+  { term: "Seasonality", definition: "Predictable variation in visitor arrivals, crop availability, weather or operating conditions over the year." },
+  { term: "Low-bandwidth marketing", definition: "Promotion and booking methods that remain practical where internet access is slow, intermittent or expensive." },
+  { term: "Feedback loop", definition: "A simple process for collecting visitor responses and using them, together with seasonal farm realities, to improve the offer." },
+  { term: "Village Micro-Agritourism Concept Plan", definition: "The 10-page capstone portfolio that integrates the six unit outputs into one coherent venture concept." },
+];
+
+function worksheetMaterialM7(id: string, title: string, fields: string[]): SupplementaryMaterial {
+  return {
+    id,
+    type: "worksheet",
+    title,
+    note: "Real, fillable worksheet — USP Module 7 package (revised edition), Worksheets",
+    worksheetFields: fields,
+  };
+}
 
 const modules: Module[] = [
   {
@@ -4890,21 +4935,84 @@ support Indigenous knowledge without taking it over?</em></p>`,
     title: "Module 7: Micro agri-tourism in remote islands (USP)",
     owner: "USP",
     intro:
-      "This module addresses micro agritourism on remote islands and how it differs from the mainland model. " +
-      "Students will learn the principles of community tourism, preserving the uniqueness of Pacific Island " +
-      "Countries' (PICs) culture, and building local hospitality partnerships. The module also addresses how " +
-      "geographical remoteness is both a challenge and an opportunity — for example, for online access to " +
-      "education from USP's remote campuses — and how these factors shape island community resilience.",
+      "Micro-agritourism links small-scale agriculture with visitor experiences such as farm walks, food " +
+      "tastings, cooking demonstrations, garden stays, or craft and food workshops. On remote South Pacific " +
+      "islands these ventures can create supplementary income and strengthen food and cultural connections, " +
+      "while operating within distinctive ecological, logistical and community contexts. This module, based on " +
+      "the University of the South Pacific's learning module, treats agritourism as a locally led activity " +
+      "rather than a product to impose: customary land and marine tenure, governance, agricultural systems and " +
+      "cultural protocols vary by place. Across six units you will build the parts of a Village " +
+      "Micro-Agritourism Concept Plan — from cultural impact and experience design to off-grid logistics, " +
+      "biosecurity, benefit-sharing and pricing.",
     lessons: [
       {
         id: "m7-l1",
-        title: "7.1 The specifics of micro agritourism on remote islands",
-        content:
-          "<p>USP's presentation defines \"micro\" agritourism in the Pacific: since income from agriculture " +
-          "alone is low, agritourism allows the agricultural sector to capture a share of tourism income. Key " +
-          "characteristics: very small scale (typically farms under five acres, unlike in Australia, New " +
-          "Zealand or the US), additional income for farmers, and a direct connection between producer and " +
-          "consumer/visitor.</p>",
+        title: "7.1 Foundations of Pacific Micro-Agritourism",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Explain the core principles of micro-agritourism and distinguish small-scale, village-based agritourism from mass tourism or commercial plantation tourism in the South Pacific.</li>
+<li>Evaluate how customary land tenure and Pacific cultural protocols such as Fa'a Samoa, Vanua or communal reciprocity shape ownership, governance and operation of family- or village-run ventures.</li>
+<li>Identify ways to integrate visitor experiences into subsistence-plus farming while safeguarding local food sovereignty and creating leadership roles for women and youth.</li>
+</ul>
+
+<h3>Why this unit matters</h3>
+<p>This unit defines micro-agritourism within small-scale, village-based and subsistence-plus farming systems — the
+foundation for every later step of your concept plan.</p>
+
+<h3>Key concepts</h3>
+<table>
+<thead><tr><th>Term</th><th>Working definition</th></tr></thead>
+<tbody>
+<tr><td>Micro-enterprise</td><td>A small, locally operated activity, often using existing resources and limited infrastructure.</td></tr>
+<tr><td>Agritourism</td><td>Visitor experiences connected to farming, gardens, food production, agricultural knowledge or rural life.</td></tr>
+<tr><td>Community-led development</td><td>Local people set priorities, decide what is shared, and influence how benefits and responsibilities are distributed.</td></tr>
+<tr><td>Carrying capacity</td><td>The level of visitor activity a place can accommodate without unacceptable harm to community life, ecosystems or operations.</td></tr>
+<tr><td>Biosecurity</td><td>Measures that reduce the introduction or spread of pests, diseases, invasive species and other biological threats.</td></tr>
+</tbody>
+</table>
+
+<h3>What is Pacific micro-agritourism?</h3>
+<p>Micro-agritourism is small-scale, low-impact tourism hosted on active family or village farms. Unlike large
+coastal resorts or commercial plantations, tourism <strong>supplements farming rather than replacing it</strong>.</p>
+<p>USP frames this as a <strong>subsistence-plus model</strong>: households continue to rely on diverse gardens and
+agroforestry for nutrition and cultural obligations, while small visitor groups add modest cash income without
+displacing staple food production. Because activities use homegrown food, local materials and family labour, the
+model aims to retain a high share of visitor spending within the village and reduce leakage to external supply
+chains.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m7-l1-mq1"></div>
+
+<h3>Cultural frameworks and customary land tenure</h3>
+<p>Land in the South Pacific is closely connected with identity, ancestry and community survival. A
+micro-agritourism venture therefore has to be designed through local governance, not only through an individual
+business decision. The USP module highlights customary governance and collective values such as
+<em>Fa'a Samoa</em>, <em>Vanua</em> and reciprocity practices such as <em>kerekere</em>.</p>
+<p>Micro-agritourism can also create additional spaces for <strong>women and youth</strong> to lead culinary,
+handicraft, post-harvest, guiding, digital communication and safety activities.</p>
+
+<h3>Unit assessment: Household &amp; Cultural Impact Brief (1-page memo)</h3>
+<p>Select a real or hypothetical family farm on a remote South Pacific island and prepare a one-page proposal showing
+how micro-agritourism will supplement, rather than replace, subsistence food production (Worksheet 1).</p>
+<ul>
+<li>Identify staple crops that will remain protected for household food security.</li>
+<li>Explain how the venture aligns with local cultural protocols and customary land rules.</li>
+<li>Assign specific operational roles to women and youth.</li>
+</ul>
+<p><em>Evaluation criteria:</em> subsistence-plus balance 40%; cultural alignment 30%; meaningful inclusion of women
+and youth 30%.</p>
+
+<h3>Reflection</h3>
+<ul>
+<li>Where is the tipping point where visitor activity stops supporting a family farm and begins threatening household food security?</li>
+<li>How can a family earn visitor income while honouring collective obligations such as Fa'a Samoa, Vanua or reciprocity practices?</li>
+<li>What skills or perspectives do women and youth bring that traditional farm management may overlook?</li>
+</ul>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Moving from traditional agriculture to value-added tourism experiences without compromising local food security.</li>
+<li>Aligning tourism with Pacific cultural frameworks and customary land tenure.</li>
+<li>Creating meaningful leadership roles for women and youth in family-run agritourism ventures.</li>
+</ul>`,
         video: {
           youtubeId: "nVsq7TijZIk",
           checkpoints: [
@@ -4940,32 +5048,659 @@ support Indigenous knowledge without taking it over?</em></p>`,
             },
           ],
         },
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): explain the subsistence-plus model of Pacific micro-agritourism " +
+          "and why customary land tenure and community protocols must shape a family or village venture.",
+        microQuizzes: [
+          {
+            id: "m7-l1-mq1",
+            question: "What does the \"subsistence-plus\" model mean in this module?",
+            options: [
+              "Household food production and cultural obligations stay primary; small visitor groups add modest extra income",
+              "Farming is replaced by tourism as the main source of income",
+              "All food for visitors is imported so that household crops are not used",
+              "A plantation sells its produce for export and adds a resort",
+            ],
+            correctIndex: 0,
+          },
+        ],
       },
-      { id: "m7-l2", title: "7.2 Preserving the uniqueness of PICs culture", content: "<p>Content for this lesson will be provided by partner USP.</p>" },
-      { id: "m7-l3", title: "7.3 Geographical remoteness as a challenge and an opportunity", content: "<p>Content for this lesson will be provided by partner USP.</p>" },
-      { id: "m7-l4", title: "7.4 Access to online education from USP's remote campuses", content: "<p>Content for this lesson will be provided by partner USP.</p>" },
-      { id: "m7-l5", title: "7.5 Case studies from the Pacific islands", content: "<p>Content for this lesson will be provided by partner USP.</p>" },
+      {
+        id: "m7-l2",
+        title: "7.2 Asset Mapping & Experience Design",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Map farm, agroforestry, culinary and artisanal assets, including traditional crop landraces, medicinal plants and value-added products, to identify viable attractions.</li>
+<li>Develop a hands-on half-day visitor itinerary that prioritises authenticity and low environmental impact.</li>
+<li>Use storytelling and guiding techniques that communicate ancestral ecological knowledge respectfully while maintaining appropriate cultural boundaries.</li>
+</ul>
+
+<h3>Why this unit matters</h3>
+<p>It shows how everyday farming, agroforestry and culinary practices can be transformed into authentic,
+low-impact visitor experiences.</p>
+
+<h3>Inventorying farm and cultural assets</h3>
+<p>Remote islands already contain educational and sensory resources that are often invisible in conventional
+resort tourism. USP highlights <strong>agrobiodiversity and landraces</strong> such as taro, yam, breadfruit and
+banana, as well as layered agroforestry systems.</p>
+<p>Value-added activities can include small-batch virgin coconut oil, fermented cocoa, vanilla curing, kava or
+'ava preparation and natural-fibre weaving. Culinary heritage can include traditional earth-oven cooking, such as
+<em>umu</em> or <em>lovo</em>, and locally harvested foods or medicinal plants.</p>
+
+<h3>Designing authentic, low-impact experiences</h3>
+<p>USP proposes a <strong>"5 Senses" rule</strong> for effective half-day itineraries: visitors should be able to
+touch, smell, hear, harvest or otherwise participate, and taste where appropriate. The purpose is to move beyond
+passive sightseeing toward meaningful learning.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m7-l2-mq1"></div>
+<p>Guides act as cultural bridges, but interpretation requires boundaries. Family homes, sacred sites and
+restricted medicinal knowledge may need to remain <em>tapu/tabu</em> or otherwise off-limits.
+<strong>Authenticity depends on consent and appropriate limits, not on revealing everything to visitors.</strong></p>
+
+<h3>Unit assessment: Visual Asset Map &amp; 3-Hour Visitor Itinerary</h3>
+<p>Create an annotated sketch map of a farm or village plot together with a timed three-hour visitor itinerary
+(Worksheet 2).</p>
+<ul>
+<li>Map at least five local resources and mark restricted tapu/tabu zones.</li>
+<li>Prepare a three-hour schedule using the 5 Senses rule.</li>
+<li>Identify the ecological or cultural stories to be shared at each stage.</li>
+</ul>
+<p><em>Evaluation criteria:</em> local asset identification 35%; authenticity and pacing of the itinerary 40%;
+cultural boundary protection 25%.</p>
+
+<h3>Reflection</h3>
+<ul>
+<li>Which ordinary farming, cooking or craft task in your community might fascinate a visitor?</li>
+<li>How do you decide what traditional ecological or medicinal knowledge can be shared and what must remain private?</li>
+<li>How does an itinerary change when guests participate alongside farmers instead of watching a staged demonstration?</li>
+</ul>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Inventorying local assets: traditional landraces, layered agroforestry, medicinal plants and artisanal processing.</li>
+<li>Designing hands-on farm-to-table, earth-oven and ethnobotanical activities.</li>
+<li>Using storytelling and cultural interpretation while protecting private or sacred knowledge.</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): name three kinds of local assets a remote island farm could offer " +
+          "visitors, explain the \"5 Senses\" rule, and say how you would protect tapu/tabu places or knowledge.",
+        microQuizzes: [
+          {
+            id: "m7-l2-mq1",
+            question: "What is the purpose of USP's \"5 Senses\" rule for a half-day itinerary?",
+            options: [
+              "To turn a visit into a participatory, multisensory learning experience",
+              "To maximise the number of visitors per day",
+              "To show visitors every private and sacred area",
+              "To replace local storytelling with entertainment",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m7-l3",
+        title: "7.3 Managing Remote Island Logistics & Infrastructure",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Select low-footprint infrastructure solutions such as rainwater catchment, solar energy and composting sanitation without straining village utilities.</li>
+<li>Create contingency schedules and booking policies for irregular flights, ferry delays and seasonal weather disruptions.</li>
+<li>Implement basic food safety, sanitation and emergency response plans for remote locations with limited medical access.</li>
+</ul>
+
+<h3>Why this unit matters</h3>
+<p>It addresses how to overcome geographic isolation, supply-chain gaps and limited infrastructure on outer or
+remote islands.</p>
+
+<h3>Off-grid hospitality solutions</h3>
+<p>Remote islands may lack reliable electricity, piped water or municipal waste collection. Visitor facilities
+therefore need to be <strong>self-contained, simple and locally repairable</strong>.</p>
+<p>The USP module proposes dedicated rainwater catchment for guests, simple handwashing systems and dry-composting
+toilets to protect freshwater lenses and reefs. Small solar systems can provide basic lighting and phone charging,
+while traditional shelters such as <em>fale</em> or <em>bure</em> can reduce dependence on air conditioning.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m7-l3-mq1"></div>
+
+<h3>Transport bottlenecks and remote safety</h3>
+<p>Inter-island ferries and small aircraft can be delayed by weather or mechanical issues. Operators therefore need
+flexible cancellation and rescheduling policies and basic contingency supplies for unexpected stays.</p>
+<p>Where clinics are distant, <strong>prevention is critical</strong>. Safe drinking water, covered food
+preparation, an appropriate farm or marine first-aid kit and a clear emergency communication and evacuation plan
+are central operating requirements.</p>
+
+<h3>Unit assessment: Off-Grid Site Plan &amp; Contingency SOP</h3>
+<p>Produce a practical site infrastructure diagram and a one-page Standard Operating Procedure (SOP) for remote
+safety and travel disruptions (Worksheet 3).</p>
+<ul>
+<li>Show low-footprint solutions for drinking water, handwashing, sanitation and natural shelter.</li>
+<li>Write a protocol for a 48-hour ferry/flight delay.</li>
+<li>Write a protocol for a minor injury or heat-exhaustion incident when a clinic is distant.</li>
+</ul>
+<p><em>Evaluation criteria:</em> feasibility of off-grid water/waste solutions 40%; practicality of weather-delay
+planning 30%; completeness of food-safety/first-aid measures 30%.</p>
+
+<h3>Reflection</h3>
+<ul>
+<li>Which modern visitor comforts may create more long-term problems than benefits on a remote island?</li>
+<li>How can a weather or ferry delay be handled safely and hospitably?</li>
+<li>What is the biggest infrastructure weakness if supply boats do not arrive for two weeks?</li>
+</ul>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Off-grid hospitality solutions.</li>
+<li>Transport bottlenecks and weather-related scheduling.</li>
+<li>Food safety, sanitation, first aid and emergency preparedness.</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): describe two low-footprint infrastructure solutions for a remote " +
+          "island visitor site and explain how an operator should handle a 48-hour ferry or flight delay.",
+        microQuizzes: [
+          {
+            id: "m7-l3-mq1",
+            question: "Which set of facilities best matches the low-footprint approach recommended for remote island sites?",
+            options: [
+              "Rainwater catchment, simple handwashing, dry-composting toilets and small solar systems",
+              "Diesel-powered air conditioning running all day",
+              "Imported bottled water as the only drinking-water plan",
+              "A large paved visitor centre built before demand is tested",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m7-l4",
+        title: "7.4 Climate Resilience, Biosecurity & Regenerative Practices",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Translate local climate-adaptation practices into engaging educational content for eco-conscious visitors.</li>
+<li>Design practical visitor biosecurity protocols to reduce movement of invasive weeds, pests and plant diseases between islands.</li>
+<li>Determine seasonal visitor limits and resource thresholds to prevent water depletion, soil compaction and ecosystem degradation.</li>
+</ul>
+
+<h3>Why this unit matters</h3>
+<p>It ensures that agritourism strengthens rather than strains fragile island ecosystems.</p>
+
+<h3>Climate-smart agriculture as an educational feature</h3>
+<p>USP positions Pacific farmers as living examples of adaptation to climate variability. Demonstrations can
+include deep-rooted staple crops, windbreaks, contour planting and traditional food-preservation practices that
+improve resilience after storms or drought.</p>
+<p>The educational aim is not to stage a sustainability story, but to help visitors understand
+<strong>real practices</strong> that protect production, soil, water and household food security.</p>
+
+<h3>Strict island biosecurity</h3>
+<p>Isolated island ecosystems are highly sensitive to imported pests and diseases. Visitor movement can carry soil,
+weed seeds or pathogens between locations, so biosecurity is a practical tourism-management issue as well as an
+agricultural one. USP proposes a <strong>"Clean Boots, Clean Gear"</strong> checkpoint using brushes and
+sanitising footbaths.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m7-l4-mq1"></div>
+
+<h3>Carrying capacity and seasonal limits</h3>
+<p><strong>Carrying capacity</strong> is the level of visitor activity a place can accommodate without unacceptable
+harm to community life, ecosystems or operations. USP links it to small group sizes, selected tour days, trail
+conditions and household water availability — particularly during dry periods.</p>
+
+<h3>Unit assessment: Arrival Biosecurity Station Design &amp; Seasonal Capacity Plan</h3>
+<p>Design a physical biosecurity checkpoint and establish wet- and dry-season visitor limits (Worksheet 4).</p>
+<ul>
+<li>Prepare a low-cost boot-cleaning/sanitising protocol and a 60-second visitor explanation.</li>
+<li>Set maximum weekly visitor numbers for wet and dry seasons with a resource-based justification.</li>
+<li>Identify two climate-resilient farming features to include in the visitor experience.</li>
+</ul>
+<p><em>Evaluation criteria:</em> biosecurity controls 40%; realistic seasonal water/land limits 35%;
+climate-resilient storytelling 25%.</p>
+
+<h3>Reflection</h3>
+<ul>
+<li>Why may hosts hesitate to enforce biosecurity rules with paying guests?</li>
+<li>How can explaining climate-resilient farming affect local youth perceptions of ancestral knowledge?</li>
+<li>What warning signs indicate that tours should pause because carrying capacity has been reached?</li>
+</ul>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Climate-smart agriculture as a visitor-learning feature.</li>
+<li>Strict island biosecurity.</li>
+<li>Carrying capacity and seasonal resource limits.</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): explain why biosecurity matters for visitors on remote islands, " +
+          "describe a simple farm-entry checkpoint, and say how carrying capacity should change between wet and dry seasons.",
+        microQuizzes: [
+          {
+            id: "m7-l4-mq1",
+            question: "What is the main purpose of a \"Clean Boots, Clean Gear\" checkpoint at the farm entrance?",
+            options: [
+              "To reduce the risk of visitors moving soil, weed seeds, pests or pathogens between locations",
+              "To collect an entrance fee",
+              "To keep local residents out of the farm",
+              "To make the tour look more professional in photos",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m7-l5",
+        title: "7.5 Village Governance, Benefit-Sharing & Partnerships",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Outline a consultation process for village approval and access to communal land or resources.</li>
+<li>Design a transparent revenue-distribution model that fairly compensates growers, guides and artisans and can contribute to community priorities.</li>
+<li>Identify partnership opportunities with inbound operators, eco-resorts, yachting networks and agricultural support programmes.</li>
+</ul>
+
+<h3>Why this unit matters</h3>
+<p>It shows how to structure enterprises that respect community hierarchy and distribute economic gains fairly.</p>
+
+<h3>Securing community buy-in</h3>
+<p>Operating without village approval can create social friction and jeopardise the venture. Consultation should
+occur <strong>early</strong> with relevant village councils and extended families.</p>
+<p>The concept should clarify visitor routes, dress expectations, quiet hours, access to shared areas and
+environmental rules. This turns community consent into an <strong>operating principle</strong> rather than a
+late-stage formality.</p>
+
+<h3>Equitable benefit-sharing and value chains</h3>
+<p>Even a family-run tour relies on shared roads, reefs, knowledge and goodwill. Benefits can be spread by
+purchasing crafts, produce, transport or other services from neighbouring households and by contributing an agreed
+share to community priorities where locally appropriate — for example through a Village Development Fund.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m7-l5-mq1"></div>
+<p>Remote farms may also partner with inbound operators, boutique eco-lodges, cruising-yacht networks and
+agricultural extension services. Partnerships should support the local venture rather than remove control over
+pricing, cultural boundaries or visitor capacity.</p>
+
+<h3>Unit assessment: Community Governance Charter &amp; Revenue-Sharing Model</h3>
+<p>Draft a mock agreement for presentation to a village council and design a transparent financial distribution
+chart (Worksheet 5).</p>
+<ul>
+<li>Write rules for visitor behaviour, access, quiet hours and environmental stewardship.</li>
+<li>Create a sample revenue breakdown covering family labour, neighbouring suppliers, maintenance and community benefit.</li>
+<li>Draft a short partner pitch to an inbound operator or eco-lodge.</li>
+</ul>
+<p><em>Evaluation criteria:</em> respect for community decision-making 35%; fairness and transparency of
+benefit-sharing 40%; professionalism of the partner pitch 25%.</p>
+
+<h3>Reflection</h3>
+<ul>
+<li>What commonly causes jealousy or misunderstanding when one household starts a tourism business?</li>
+<li>Why can indirect benefits through local purchasing be important for village harmony?</li>
+<li>What red lines should a small island operator establish before partnering with an off-island company?</li>
+</ul>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Community approval and communal resource access.</li>
+<li>Equitable benefit-sharing among households and service providers.</li>
+<li>Strategic value-chain partnerships.</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): explain why village approval should come first and propose a fair " +
+          "way to share income from a family-run tour with neighbours and the wider community.",
+        microQuizzes: [
+          {
+            id: "m7-l5-mq1",
+            question: "Which approach best reflects equitable benefit-sharing for a family-run tour?",
+            options: [
+              "Buying produce, crafts and services from neighbours and contributing an agreed share to community priorities",
+              "Keeping all ticket revenue with one household",
+              "Using shared village resources without consultation",
+              "Outsourcing all services to an overseas company",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
       {
         id: "m7-l6",
-        title: "7.6 Module summary and proficiency test",
-        content: "<p>The module summary will be prepared by partner USP.</p>",
+        title: "7.6 Micro-Enterprise Operations & Digital Marketing",
+        content: `<h3>Learning objectives</h3>
+<ul>
+<li>Calculate a break-even per-guest price using direct labour, local and imported inputs, maintenance and seasonal visitor fluctuations.</li>
+<li>Develop a realistic low-bandwidth marketing and booking workflow using simple digital channels and word-of-mouth referrals.</li>
+<li>Design a simple visitor-feedback mechanism and adapt offerings to seasonality and market trends without undermining farm routines.</li>
+</ul>
+
+<h3>Why this unit matters</h3>
+<p>It provides practical business skills tailored to low-connectivity, small-scale operators.</p>
+
+<h3>Realistic pricing and cash flow</h3>
+<p>USP warns against pricing experiences as if backyard fruit, family labour or equipment use were free. A
+sustainable price should include direct and hidden costs such as transport fuel, imported pantry items, cleaning
+supplies, equipment wear and the <strong>opportunity cost of the farmer's time</strong> — the value of normal
+production that the tour takes time away from.</p>
+<div class="micro-quiz-slot" data-micro-quiz-id="m7-l6-mq1"></div>
+<p>Seasonality also matters. Part of peak-season income may need to be reserved for maintenance and for quiet or
+cyclone-season months when visitor arrivals fall.</p>
+
+<h3>Low-bandwidth marketing and continuous improvement</h3>
+<p>A complex website is not essential for every remote operator. USP proposes practical channels such as
+tourism-board listings, simple social-media pages and <strong>WhatsApp</strong> for direct booking confirmations,
+supported by word-of-mouth referrals.</p>
+<p>A simple three-question comment card or verbal check-in can create a feedback loop. Visitor feedback should be
+interpreted alongside seasonal harvest calendars and family routines, so that adaptation strengthens the
+enterprise without distorting agricultural priorities.</p>
+
+<h3>Unit assessment: Break-Even Pricing Sheet &amp; Low-Bandwidth Booking Kit</h3>
+<p>Calculate a financially sustainable tour price and build a ready-to-use mobile communication and feedback kit
+(Worksheet 6).</p>
+<ul>
+<li>Itemise fixed costs, per-guest variable costs and labour opportunity cost; calculate break-even guest numbers and a final ticket price.</li>
+<li>Draft WhatsApp/SMS templates for booking confirmation and deposit/weather policies.</li>
+<li>Create a three-question visitor-feedback card.</li>
+</ul>
+<p><em>Evaluation criteria:</em> accuracy of cost calculations 45%; clarity and practicality of booking messages 30%;
+usefulness of the feedback tool 25%.</p>
+
+<h3>Reflection</h3>
+<ul>
+<li>Why do small-scale farmers often underprice their time and traditional knowledge?</li>
+<li>How can low-bandwidth booking tools protect an operator from overbooking and burnout?</li>
+<li>How should an operator respond when visitor feedback conflicts with crop cycles or family routines?</li>
+</ul>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Pricing, true costs and seasonal cash flow.</li>
+<li>Low-bandwidth marketing and booking.</li>
+<li>Visitor feedback and continuous improvement.</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short summary (100–150 words): list the costs that a fair tour price must cover (including the " +
+          "farmer's time) and describe a simple low-bandwidth way to take bookings and collect feedback.",
+        microQuizzes: [
+          {
+            id: "m7-l6-mq1",
+            question: "Why should labour opportunity cost be included when pricing a tour?",
+            options: [
+              "Farmer time has economic value because the tour takes time away from normal production",
+              "It makes prices identical across all islands",
+              "It removes the need to calculate transport costs",
+              "It guarantees a profit regardless of visitor numbers",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m7-l7",
+        title: "7.7 Capstone, module summary and proficiency test",
+        content: `<h3>Capstone: Village Micro-Agritourism Concept Plan</h3>
+<p>Combine the six unit outputs (Worksheets 1–6) into one <strong>10-page portfolio</strong> and present it in a
+<strong>10-minute simulated pitch</strong> to peers acting as a village council and a regional tourism board. Use
+the capstone checklist in the supplementary materials.</p>
+<table>
+<thead><tr><th>Score</th><th>Band</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>85–100</td><td>Mastery</td><td>Ready for real-world pilot implementation; culturally grounded, ecologically safe and financially realistic.</td></tr>
+<tr><td>65–84</td><td>Proficient</td><td>Solid foundational plan; minor adjustments needed in financial buffers, biosecurity enforcement or community-benefit details before launch.</td></tr>
+<tr><td>Below 65</td><td>Emerging</td><td>Revision required to address risks to household food security, infrastructure bottlenecks or underpriced labour.</td></tr>
+</tbody>
+</table>
+<p>Cultural, safety, biosecurity and financial assumptions in the examples are educational templates: validate them
+locally before any real-world use.</p>
+
+<h3>Module summary</h3>
+<ul>
+<li><strong>Foundations:</strong> micro-agritourism supplements, rather than replaces, subsistence-plus farming and is shaped by customary land tenure and community protocols.</li>
+<li><strong>Experience design:</strong> map local assets, use the 5 Senses rule and protect tapu/tabu places and knowledge.</li>
+<li><strong>Logistics:</strong> off-grid, locally repairable facilities, contingency plans for transport delays, prevention-first safety.</li>
+<li><strong>Resilience:</strong> climate-smart farming as visitor learning, strict biosecurity, seasonal carrying capacity.</li>
+<li><strong>Governance:</strong> early village approval, transparent benefit-sharing and partnerships that keep local control.</li>
+<li><strong>Operations:</strong> prices that cover true costs including the farmer's time, low-bandwidth booking and simple feedback.</li>
+</ul>
+<p><strong>Key takeaway:</strong> micro-agritourism can connect agriculture, hospitality and tourism on a small
+scale, but success is not simply about attracting visitors. It depends on local choice, fair compensation, cultural
+consent, safe operations, ecological care and a realistic fit with island conditions.</p>
+
+<h3>Proficiency test</h3>
+<p>The test has 10 multiple-choice questions with one correct answer each. Pass mark: 7 out of 10.</p>`,
         quiz: {
           questions: [
-            draftQuestion("m7-q1", "What distinguishes micro agritourism on remote islands from the mainland model?"),
-            draftQuestion("m7-q2", "How does geographical remoteness affect access to education?"),
-            draftQuestion("m7-q3", "Which elements of PICs culture does agritourism aim to preserve?"),
+            {
+              id: "m7-q1",
+              question: "Which description best matches micro-agritourism in the USP module?",
+              options: [
+                "A large resort that rents farmland for recreation",
+                "Small-scale, low-impact visitor experiences hosted on active family or village farms",
+                "Export agriculture with no visitor component",
+                "Commercial plantation tourism designed to replace subsistence farming",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m7-q2",
+              question: "Why is customary governance important when designing a Pacific micro-agritourism venture?",
+              options: [
+                "It removes the need for any business planning",
+                "It determines airline schedules",
+                "Land, resources and cultural obligations are connected with collective identity and decision-making",
+                "It guarantees that every visitor activity is acceptable",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m7-q3",
+              question: "What is the main purpose of the USP module's \"5 Senses\" rule?",
+              options: [
+                "To maximise visitor numbers",
+                "To turn a visit into a participatory, multisensory learning experience",
+                "To replace local storytelling with entertainment",
+                "To encourage visitors to enter all private areas",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m7-q4",
+              question: "Which option best reflects low-footprint infrastructure for a remote island visitor site?",
+              options: [
+                "Air conditioning powered continuously by diesel generators",
+                "Imported bottled water as the only drinking-water plan",
+                "Rainwater catchment, simple handwashing, composting sanitation and small solar systems",
+                "Large paved visitor centres before any demand is tested",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m7-q5",
+              question: "What is the purpose of a farm-entry biosecurity checkpoint?",
+              options: [
+                "To collect tourism taxes",
+                "To reduce the risk of visitors moving soil, weed seeds, pests or pathogens between locations",
+                "To prevent local residents from entering the farm",
+                "To increase the price of the tour",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m7-q6",
+              question: "In this module, carrying capacity is mainly used to decide:",
+              options: [
+                "How many rooms a city hotel should build",
+                "How much imported food a farm should buy",
+                "A level of visitor activity that does not cause unacceptable harm to community life, ecosystems or operations",
+                "How many social-media followers an operator should have",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m7-q7",
+              question: "Which approach best reflects equitable benefit-sharing?",
+              options: [
+                "Keeping all ticket revenue with one household regardless of shared resources",
+                "Using shared village resources without consultation",
+                "Transparently compensating contributors and spreading benefits through local suppliers and agreed community priorities",
+                "Outsourcing all services to an overseas company",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m7-q8",
+              question: "Why should labour opportunity cost be included when pricing a tour?",
+              options: [
+                "Farmer time has an economic value because tourism can take time away from normal production",
+                "It is required to make prices identical across all islands",
+                "It removes the need to calculate transport costs",
+                "It guarantees a profit regardless of visitor numbers",
+              ],
+              correctIndex: 0,
+            },
+            {
+              id: "m7-q9",
+              question: "Which is the most suitable low-bandwidth booking approach described by USP?",
+              options: [
+                "A complex real-time booking platform as the minimum requirement",
+                "WhatsApp/direct messaging, simple social-media presence, tourism-board listings and word of mouth",
+                "Only international travel agents",
+                "No written booking confirmation",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m7-q10",
+              question: "What is the final capstone task for the module?",
+              options: [
+                "A 100-page research thesis",
+                "A short tourist advertisement only",
+                "A 10-page Village Micro-Agritourism Concept Plan plus a 10-minute simulated pitch",
+                "A laboratory biosecurity experiment",
+              ],
+              correctIndex: 2,
+            },
           ],
         },
       },
     ],
     supplementaryMaterials: [
-      draftMaterial("m7-mat1", "interview-video", "Interview: Espiritu Santo Resort (Vanuatu)", "Real video — https://www.youtube.com/watch?v=cgM8T80SqSA"),
-      draftMaterial("m7-mat2", "photo-story", "Photo story from a USP island community", "TBD from USP"),
-      draftMaterial("m7-mat3", "checklist", "Checklist: readiness to host visitors", "TBD from USP"),
-      draftMaterial("m7-mat4", "interview-video", "Interview: Beachfront Resort (Vanuatu)", "Real video, no transcript — https://www.youtube.com/watch?v=sNTv6NraLYU"),
-      draftMaterial("m7-mat5", "interview-video", "Interview: Smugglers Resort (Vanuatu)", "Real video, no transcript — https://www.youtube.com/watch?v=ijIRRKmNgms"),
+      {
+        id: "m7-mat1",
+        type: "fact-sheet",
+        title: "Glossary of Pacific micro-agritourism",
+        note: "Real content — USP Module 7 package (revised edition), Glossary",
+        body:
+          "<dl>" +
+          MODULE7_GLOSSARY.map(({ term, definition }) => `<dt>${term}</dt><dd>${definition}</dd>`).join("") +
+          "</dl>",
+        glossaryGame: MODULE7_GLOSSARY,
+      },
+      worksheetMaterialM7("m7-mat2", "Worksheet 1 – Household & Cultural Impact Brief", [
+        "Farm/village context",
+        "Staple crops to protect for household food security",
+        "Proposed visitor activity",
+        "How the activity supplements rather than replaces farming",
+        "Relevant cultural/customary protocol",
+        "Roles for women",
+        "Roles for youth",
+        "Reflection — where is the tipping point where visitor activity begins threatening household food security?",
+        "Reflection — how can the family earn visitor income while honouring collective obligations?",
+      ]),
+      worksheetMaterialM7("m7-mat3", "Worksheet 2 – Visual Asset Map & 3-Hour Visitor Itinerary", [
+        "Traditional crops/landraces — visitor learning potential",
+        "Agroforestry/medicinal plants — visitor learning potential",
+        "Processing/value-added products — visitor learning potential",
+        "Culinary heritage — visitor learning potential",
+        "Restricted/tapu areas",
+        "3-hour itinerary outline (using the 5 Senses rule)",
+        "Reflection — how do you decide what knowledge can be shared and what must remain private?",
+      ]),
+      worksheetMaterialM7("m7-mat4", "Worksheet 3 – Off-Grid Site Plan & Contingency SOP", [
+        "Drinking water — proposed low-footprint solution",
+        "Handwashing — proposed low-footprint solution",
+        "Sanitation — proposed low-footprint solution",
+        "Energy/charging — proposed low-footprint solution",
+        "Natural shelter — proposed low-footprint solution",
+        "48-hour transport delay SOP",
+        "Minor injury/heat incident SOP",
+        "Reflection — what is the biggest infrastructure weakness if supply boats do not arrive for two weeks?",
+      ]),
+      worksheetMaterialM7("m7-mat5", "Worksheet 4 – Arrival Biosecurity Station & Seasonal Capacity Plan", [
+        "Boot/gear cleaning materials",
+        "60-second visitor explanation",
+        "Wet-season weekly visitor limit",
+        "Dry-season weekly visitor limit",
+        "Water/trail justification",
+        "Climate-resilient feature 1",
+        "Climate-resilient feature 2",
+        "Reflection — what warning signs show that carrying capacity has been reached?",
+      ]),
+      worksheetMaterialM7("m7-mat6", "Worksheet 5 – Community Governance Charter & Revenue-Sharing Model", [
+        "Village/family approval route",
+        "Visitor dress/access rules",
+        "Quiet hours/cultural rules",
+        "Environmental stewardship rules",
+        "Family labour share",
+        "Neighbouring suppliers share",
+        "Maintenance/community-benefit share",
+        "Partner pitch target",
+        "Reflection — what red lines should you set before partnering with an off-island company?",
+      ]),
+      worksheetMaterialM7("m7-mat7", "Worksheet 6 – Break-Even Pricing Sheet & Low-Bandwidth Booking Kit", [
+        "Fixed costs",
+        "Variable cost per guest",
+        "Labour opportunity cost",
+        "Break-even guest count",
+        "Final ticket price",
+        "Booking confirmation message (WhatsApp/SMS)",
+        "Deposit/weather policy message",
+        "3-question feedback card",
+        "Reflection — how should you respond when visitor feedback conflicts with crop cycles or family routines?",
+      ]),
+      {
+        id: "m7-mat8",
+        type: "checklist",
+        title: "Capstone checklist – Village Micro-Agritourism Concept Plan",
+        note: "Real content — USP Module 7 package (revised edition), Capstone worksheet",
+        checklistItems: [
+          "1. Household & cultural impact (Worksheet 1) complete",
+          "2. Asset map & visitor itinerary (Worksheet 2) complete",
+          "3. Off-grid site plan & contingency SOP (Worksheet 3) complete",
+          "4. Biosecurity & seasonal capacity plan (Worksheet 4) complete",
+          "5. Governance & benefit-sharing model (Worksheet 5) complete",
+          "6. Pricing, booking & feedback kit (Worksheet 6) complete",
+          "Portfolio compiled into a coherent 10-page plan",
+          "10-minute pitch prepared for a village council and regional tourism board",
+          "Cultural, safety, biosecurity and financial assumptions validated locally",
+        ],
+      },
+      {
+        id: "m7-mat9",
+        type: "recommended-links",
+        title: "Suggested reading",
+        note: "Real content — USP Module 7 package (revised edition), Suggested Reading Materials",
+        body: `<ul>
+<li>Bibi, P., Goater, T., &amp; Addinsall, C. (2020). <a href="https://pacificfarmers.com/wp-content/uploads/2022/07/PARDI2-Agritourism-ExperiencesHighResWEB-18Aug2020.pdf" target="_blank" rel="noopener">Agritourism experiences: A situational analysis</a>. PARDI 2; Pacific Island Farmers Organisation Network.</li>
+<li>Pratt, S., Magbalot-Fernandez, A., &amp; Ohe, Y. (2022). <a href="https://doi.org/10.1002/jtr.2525" target="_blank" rel="noopener">Motivations and constraints of developing agritourism under the challenges of climate change: The case of Samoa</a>. International Journal of Tourism Research, 24(4), 610–622.</li>
+<li>UN Tourism (2025). <a href="https://www.fao.org/mountain-partnership/news/newsroom/news-detail/un-tourism-and-fao-mountain-partnership-launch-sustainable-gastronomy-tourism-project-in-pacific-sids/en" target="_blank" rel="noopener">UN Tourism and FAO Mountain Partnership launch sustainable gastronomy tourism project in Pacific SIDS</a>.</li>
+</ul>`,
+      },
+      {
+        id: "m7-mat10",
+        type: "interview-video",
+        title: "Interview: Espiritu Santo Resort (Vanuatu)",
+        url: "https://www.youtube.com/watch?v=cgM8T80SqSA",
+        note: "Real video",
+      },
+      {
+        id: "m7-mat11",
+        type: "interview-video",
+        title: "Interview: Beachfront Resort (Vanuatu)",
+        url: "https://www.youtube.com/watch?v=sNTv6NraLYU",
+        note: "Real video, no transcript",
+      },
+      {
+        id: "m7-mat12",
+        type: "interview-video",
+        title: "Interview: Smugglers Resort (Vanuatu)",
+        url: "https://www.youtube.com/watch?v=ijIRRKmNgms",
+        note: "Real video, no transcript",
+      },
     ],
-    references: ["TBD — reference list to be provided by partner USP"],
+    references: [
+      "The University of the South Pacific (USP), Module 7: Micro-Agritourism on Remote South Pacific Islands — D3.2 package, USP revised edition (scripts and annexes, learning content, worksheets, glossary, proficiency test)",
+      "USP, Learning Module: Micro-Agritourism on Remote South Pacific Islands (partner-submitted source document)",
+      "USP presentation video: https://www.youtube.com/watch?v=nVsq7TijZIk",
+      "Bibi, P., Goater, T., & Addinsall, C. (2020). Agritourism experiences: A situational analysis. Pacific Agribusiness Research in Development Initiative 2; Pacific Island Farmers Organisation Network. https://pacificfarmers.com/wp-content/uploads/2022/07/PARDI2-Agritourism-ExperiencesHighResWEB-18Aug2020.pdf",
+      "Pratt, S., Magbalot-Fernandez, A., & Ohe, Y. (2022). Motivations and constraints of developing agritourism under the challenges of climate change: The case of Samoa. International Journal of Tourism Research, 24(4), 610–622. https://doi.org/10.1002/jtr.2525",
+      "UN Tourism (2025, May 23). UN Tourism and FAO Mountain Partnership launch sustainable gastronomy tourism project in Pacific SIDS. FAO. https://www.fao.org/mountain-partnership/news/newsroom/news-detail/un-tourism-and-fao-mountain-partnership-launch-sustainable-gastronomy-tourism-project-in-pacific-sids/en",
+    ],
   },
   {
     id: "m8",
@@ -5055,7 +5790,7 @@ support Indigenous knowledge without taking it over?</em></p>`,
 export const course: Course = {
   title: "Agritourism applied in the Pacific",
   description:
-    "Applied Green Deal and Farm to Fork — the AGRI-TOUR (Erasmus+ CBHE) project MOOC. 8 modules, 48 lessons, " +
+    "Applied Green Deal and Farm to Fork — the AGRI-TOUR (Erasmus+ CBHE) project MOOC. 8 modules with learning units and proficiency tests, " +
     "480 minutes of video content, piloted at universities in Fiji, Samoa and Vanuatu.",
   modules,
 };
