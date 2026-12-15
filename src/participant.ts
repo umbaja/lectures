@@ -9,6 +9,26 @@ export interface Participant {
   emailVerified: boolean;
   /** Short public id for the shareable certificate link, assigned by the backend. */
   certificateId?: string;
+  /** Profile for project reporting (country, institution, role); gender and age range are optional. */
+  country?: string;
+  institution?: string;
+  role?: string;
+  gender?: string;
+  ageRange?: string;
+}
+
+export interface ParticipantProfile {
+  country: string;
+  institution: string;
+  role: string;
+  gender?: string;
+  ageRange?: string;
+}
+
+/** Registered before the profile fields existed — asked to complete them once. */
+export function needsProfile(): boolean {
+  const p = getParticipant();
+  return p !== null && (!p.country || !p.institution || !p.role);
 }
 
 export function getParticipant(): Participant | null {
@@ -31,7 +51,9 @@ export function isFullyVerified(): boolean {
   return getParticipant()?.emailVerified === true;
 }
 
-export function registerParticipant(data: { name: string; email: string; wantsCertificate: boolean }): Participant {
+export function registerParticipant(
+  data: { name: string; email: string; wantsCertificate: boolean } & Partial<ParticipantProfile>,
+): Participant {
   const existing = getParticipant();
   const email = data.email.trim().toLowerCase();
   const participant: Participant = {
@@ -42,6 +64,11 @@ export function registerParticipant(data: { name: string; email: string; wantsCe
     // Re-registering with the same, already-verified email keeps that verified state.
     emailVerified: existing?.email === email ? existing.emailVerified : false,
     certificateId: existing?.email === email ? existing.certificateId : undefined,
+    country: data.country?.trim() || undefined,
+    institution: data.institution?.trim() || undefined,
+    role: data.role || undefined,
+    gender: data.gender || undefined,
+    ageRange: data.ageRange || undefined,
   };
   saveParticipant(participant);
   return participant;

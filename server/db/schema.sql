@@ -65,3 +65,46 @@ create table if not exists summary_reviews (
 -- Safe to re-run: adds the column if an earlier version of this file already
 -- created the table without it.
 alter table summary_reviews add column if not exists passed boolean;
+
+-- Profile collected at registration for project reporting (usability review, section 8).
+-- Gender and age range are optional.
+alter table participants add column if not exists country text;
+alter table participants add column if not exists institution text;
+alter table participants add column if not exists role text;
+alter table participants add column if not exists gender text;
+alter table participants add column if not exists age_range text;
+alter table participants add column if not exists follow_up_consent boolean;
+
+-- Every attempt of a module test with all answers ({questionId: {selected, correct}}), so first score, best
+-- score, number of attempts and the post-test part of the learning gain can be derived.
+create table if not exists test_attempts (
+  id bigint generated always as identity primary key,
+  participant_email text not null references participants(email),
+  lesson_id text not null,
+  score int not null,
+  passed boolean not null,
+  answers jsonb not null default '{}'::jsonb,
+  attempted_at timestamptz not null default now()
+);
+
+-- Pre-test at the start of a module: a subset of the module test's questions, asked before the first lesson.
+create table if not exists pretests (
+  participant_email text not null references participants(email),
+  module_id text not null,
+  score int not null,
+  answers jsonb not null default '{}'::jsonb,
+  taken_at timestamptz not null default now(),
+  primary key (participant_email, module_id)
+);
+
+-- Quality questions per module (scope 'module:m1' …) and impact questions at the end of the course
+-- (scope 'course'), 1–5 scale, plus an optional comment (question_id 'comment', text_value).
+create table if not exists survey_responses (
+  participant_email text not null references participants(email),
+  scope text not null,
+  question_id text not null,
+  value smallint,
+  text_value text,
+  answered_at timestamptz not null default now(),
+  primary key (participant_email, scope, question_id)
+);

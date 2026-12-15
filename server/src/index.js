@@ -2,6 +2,7 @@ import crypto from "node:crypto";
 import express from "express";
 import cors from "cors";
 import { pool, migrate } from "./db.js";
+import { buildExportWorkbook } from "./export.js";
 
 const PASS_SCORE = 70;
 // The lesson that holds each module's proficiency test (its last lesson). Most modules have 5 content
@@ -100,6 +101,10 @@ app.get("/health", (_req, res) => res.json({ ok: true }));
 app.post("/api/participants", async (req, res) => {
   const { email, name, wantsCertificate, consentAt } = req.body ?? {};
   if (!email || !name) return res.status(400).json({ error: "email and name are required" });
+  const profile = ["country", "institution", "role", "gender", "ageRange"].map((key) => {
+    const value = req.body?.[key];
+    return typeof value === "string" && value.trim() ? value.trim().slice(0, 200) : null;
+  });
   try {
     const existing = await pool.query(
       `select email_verified, certificate_id from participants where email = $1`,
@@ -111,21 +116,28 @@ app.post("/api/participants", async (req, res) => {
     let emailSent = false;
     if (alreadyVerified) {
       await pool.query(
-        `update participants set name = $2, wants_certificate = $3, consent_at = $4 where email = $1`,
-        [email, name, Boolean(wantsCertificate), consentAt || new Date().toISOString()],
+        `update participants set name = $2, wants_certificate = $3, consent_at = $4,
+           country = coalesce($5, country), institution = coalesce($6, institution), role = coalesce($7, role),
+           gender = coalesce($8, gender), age_range = coalesce($9, age_range)
+         where email = $1`,
+        [email, name, Boolean(wantsCertificate), consentAt || new Date().toISOString(), ...profile],
       );
     } else {
       const token = generateToken();
       const expires = new Date(Date.now() + VERIFICATION_TOKEN_TTL_HOURS * 3600 * 1000).toISOString();
       await pool.query(
         `insert into participants
-           (email, name, wants_certificate, consent_at, certificate_id, verification_token, verification_token_expires)
-         values ($1, $2, $3, $4, $5, $6, $7)
+           (email, name, wants_certificate, consent_at, certificate_id, verification_token, verification_token_expires,
+            country, institution, role, gender, age_range)
+         values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
          on conflict (email) do update set
            name = $2, wants_certificate = $3, consent_at = $4,
            certificate_id = coalesce(participants.certificate_id, $5),
-           verification_token = $6, verification_token_expires = $7`,
-        [email, name, Boolean(wantsCertificate), consentAt || new Date().toISOString(), certificateId, token, expires],
+           verification_token = $6, verification_token_expires = $7,
+           country = coalesce($8, participants.country), institution = coalesce($9, participants.institution),
+           role = coalesce($10, participants.role), gender = coalesce($11, participants.gender),
+           age_range = coalesce($12, participants.age_range)`,
+        [email, name, Boolean(wantsCertificate), consentAt || new Date().toISOString(), certificateId, token, expires, ...profile],
       );
       emailSent = await sendVerificationEmail(email, name, token);
     }
@@ -268,6 +280,96 @@ app.post("/api/video-watch", async (req, res) => {
   }
 });
 
+/** Answers are stored as {questionId: {selected, correct}} — keep only well-formed entries. */
+function cleanAnswers(answers) {
+  if (!answers || typeof answers !== "object") return {};
+  const out = {};
+  for (const [id, a] of Object.entries(answers).slice(0, 50)) {
+    if (a && typeof a === "object" && Number.isInteger(a.selected)) {
+      out[String(id).slice(0, 80)] = { selected: a.selected, correct: Boolean(a.correct) };
+    }
+  }
+  return out;
+}
+
+function validScore(score) {
+  return Number.isFinite(score) && score >= 0 && score <= 100;
+}
+
+app.post("/api/test-attempts", async (req, res) => {
+  const { email, lessonId, score, passed, answers, attemptedAt } = req.body ?? {};
+  if (!email || !lessonId || !validScore(score)) return res.status(400).json({ error: "missing fields" });
+  try {
+    await pool.query(
+      `insert into test_attempts (participant_email, lesson_id, score, passed, answers, attempted_at)
+       values ($1, $2, $3, $4, $5, $6)`,
+      [email, lessonId, Math.round(score), Boolean(passed), JSON.stringify(cleanAnswers(answers)), attemptedAt || new Date().toISOString()],
+    );
+    res.json({ ok: true });
+  } catch (err) {
+    console.error("test_attempts insert failed:", err);
+    res.status(500).json({ error: "database error" });
+  }
+});
+
+app.post("/api/pretests", async (req, res) => {
+  const { email, moduleId, score, answers, takenAt } = req.body ?? {};
+  if (!email || !moduleId || !validScore(score)) return res.status(400).json({ error: "missing fields" });
+  try {
+    // Only the first pre-test counts: it must reflect knowledge before the module.
+    await pool.query(
+      `insert into pretests (participant_email, module_id, score, answers, taken_at)
+       values ($1, $2, $3, $4, $5)
+       on conflict (participant_email, module_id) do nothing`,
+      [email, moduleId, Math.round(score), JSON.stringify(cleanAnswers(answers)), takenAt || new Date().toISOString()],
+    );
+    res.json({ ok: true });
+  } catch (err) {
+    console.error("pretests insert failed:", err);
+    res.status(500).json({ error: "database error" });
+  }
+});
+
+app.post("/api/surveys", async (req, res) => {
+  const { email, scope, values, comment, followUpConsent } = req.body ?? {};
+  if (!email || typeof scope !== "string" || !/^(module:m\d+|course)$/.test(scope)) {
+    return res.status(400).json({ error: "missing fields" });
+  }
+  const client = await pool.connect();
+  try {
+    await client.query("begin");
+    for (const [questionId, value] of Object.entries(values ?? {}).slice(0, 20)) {
+      const v = Number(value);
+      if (!Number.isInteger(v) || v < 1 || v > 5) continue;
+      await client.query(
+        `insert into survey_responses (participant_email, scope, question_id, value, answered_at)
+         values ($1, $2, $3, $4, now())
+         on conflict (participant_email, scope, question_id) do update set value = $4, answered_at = now()`,
+        [email, scope, String(questionId).slice(0, 60), v],
+      );
+    }
+    if (typeof comment === "string" && comment.trim()) {
+      await client.query(
+        `insert into survey_responses (participant_email, scope, question_id, text_value, answered_at)
+         values ($1, $2, 'comment', $3, now())
+         on conflict (participant_email, scope, question_id) do update set text_value = $3, answered_at = now()`,
+        [email, scope, comment.trim().slice(0, 1500)],
+      );
+    }
+    if (scope === "course" && typeof followUpConsent === "boolean") {
+      await client.query(`update participants set follow_up_consent = $2 where email = $1`, [email, followUpConsent]);
+    }
+    await client.query("commit");
+    res.json({ ok: true });
+  } catch (err) {
+    await client.query("rollback").catch(() => {});
+    console.error("survey insert failed:", err);
+    res.status(500).json({ error: "database error" });
+  } finally {
+    client.release();
+  }
+});
+
 app.post("/api/evaluate-summary", async (req, res) => {
   const { lessonId, lessonTitle, prompt, summary, email } = req.body ?? {};
 
@@ -368,6 +470,7 @@ app.get("/api/admin/overview", requireAdmin, async (_req, res) => {
     const [participants, progress, videos, checkpoints, summaries] = await Promise.all([
       pool.query(
         `select p.email, p.name, p.wants_certificate, p.email_verified, p.consent_at as registered_at,
+                p.country, p.institution, p.role,
                 greatest(
                   p.consent_at,
                   (select max(updated_at) from progress where participant_email = p.email),
@@ -421,6 +524,21 @@ app.get("/api/admin/participants/:email/summaries", requireAdmin, async (req, re
   } catch (err) {
     console.error("admin summaries failed:", err);
     res.status(500).json({ error: "database error" });
+  }
+});
+
+/** All project data as an Excel workbook (one sheet per type of data) for reporting to the EACEA. */
+app.get("/api/admin/export.xlsx", requireAdmin, async (_req, res) => {
+  try {
+    const workbook = await buildExportWorkbook(pool, { passScore: PASS_SCORE, quizLessonIds: QUIZ_LESSON_IDS });
+    const date = new Date().toISOString().slice(0, 10);
+    res.set("Content-Type", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
+    res.set("Content-Disposition", `attachment; filename="agritour-mooc-data-${date}.xlsx"`);
+    await workbook.xlsx.write(res);
+    res.end();
+  } catch (err) {
+    console.error("admin export failed:", err);
+    if (!res.headersSent) res.status(500).json({ error: "export failed" });
   }
 });
 

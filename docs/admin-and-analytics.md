@@ -78,11 +78,36 @@ Pages → Run workflow**).
 
 ### What is recorded
 
-- A page view for every lesson opened (`/m1-l1`, `/m1-l2`, …), the
-  certificate page (`/certificate`) and shared certificates
-  (`/shared-certificate`) — the course URL itself does not change between
-  lessons, so these are sent manually.
-- Events: `registered`, `email-confirmed`, `lesson-completed` (lesson id),
-  `test-submitted` (module, score, passed).
+- A page view for every screen of the guided path: `/welcome`, `/access`,
+  `/modules`, `/module/m1/intro`, `/module/m1/pre-test`,
+  `/lesson/m1-l1/step-3-reading` (lesson, step number and step type),
+  `/materials/m1`, `/certificate`, `/impact`, `/shared-certificate`.
+  Comparing step views shows **where learners leave a lesson** (video,
+  reading, activity, test).
+- Events: `start-course`, `continue-as-guest`, `registered` (role),
+  `email-confirmed`, `pretest-completed` (module, score),
+  `quick-check-answered` (lesson, correct), `lesson-completed` (lesson id),
+  `test-submitted` (module, score, passed), `feedback-sent` (module),
+  `impact-sent`.
+- **Registration rate** = `registered` events ÷ `start-course` events.
 - Only on `mooc.agri-tour.eu`; visitors with "Do Not Track" are skipped.
   Names and emails are never sent to Umami. The admin page is not tracked.
+
+## Excel export for project reporting
+
+On the admin page, **Download Excel (all data)** returns one workbook
+(`/api/admin/export.xlsx`, same admin key) with these sheets:
+
+| Sheet | Content |
+| --- | --- |
+| Indicators | Registered participants (total, by country), confirmed emails, participants who passed all tests, average learning gain and average quality per module, share agreeing with the impact statements |
+| Participants | Name, email, country, institution, role, gender and age range (optional), registration date, email confirmed, lessons completed, modules passed, certificate issued, follow-up consent |
+| Test results | Per participant and module: first score, best score, number of attempts, dates, passed (≥ 70 %) |
+| Pre-test and post-test | Pre-test score, score on the same questions in the first test attempt, learning gain (percentage points) |
+| Course quality | The five 1–5 statements at the end of each module, average, comment |
+| Course impact | The three 1–5 statements at the end of the course, comment, follow-up consent |
+| Lesson progress | Per participant and lesson: completed, test score, video minutes, watched to end, in-video questions |
+
+Test attempts, pre-tests and survey answers are recorded from the release of the
+guided learning path onwards; older test results appear with the attempts column
+"before attempt logging".

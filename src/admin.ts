@@ -419,6 +419,7 @@ function renderDashboard() {
           <div class="muted small">AGRI-TOUR MOOC · updated ${esc(fmtDateTime(new Date(data.generatedAt)))}${demo ? " · <strong>demo data</strong>" : ""}</div>
         </div>
         <span class="spacer"></span>
+        <button type="button" data-export-xlsx title="All data for project reporting: participants, tests, pre/post-test, quality, impact, lesson progress">Download Excel (all data)</button>
         <button type="button" class="secondary" data-refresh>Refresh</button>
         <button type="button" class="secondary" data-logout>Log out</button>
       </header>
@@ -453,6 +454,7 @@ function bindDashboard() {
     }),
   );
   root.querySelector("[data-export]")?.addEventListener("click", exportCsv);
+  root.querySelector<HTMLButtonElement>("[data-export-xlsx]")?.addEventListener("click", (e) => void exportXlsx(e.currentTarget as HTMLButtonElement));
   const rows = root.querySelector("[data-learner-rows]")!;
   rows.addEventListener("click", (e) => {
     const tr = (e.target as HTMLElement).closest<HTMLTableRowElement>("tr[data-email]");
@@ -557,6 +559,32 @@ async function openLearner(email: string) {
       : `<p class="muted">No written summaries submitted yet.</p>`;
   } catch (err) {
     target.innerHTML = `<p class="error">${esc(err instanceof Error ? err.message : "Could not load summaries.")}</p>`;
+  }
+}
+
+/** Full project data export, built by the backend (GET /api/admin/export.xlsx). */
+async function exportXlsx(btn: HTMLButtonElement) {
+  if (demo) {
+    alert("The Excel export needs the real backend — it is not available with demo data.");
+    return;
+  }
+  const label = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = "Preparing…";
+  try {
+    const res = await fetch(`${API_URL}/api/admin/export.xlsx`, { headers: { Authorization: `Bearer ${getToken()}` } });
+    if (!res.ok) throw new Error(`Export failed (${res.status})`);
+    const url = URL.createObjectURL(await res.blob());
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `agritour-mooc-data-${new Date().toISOString().slice(0, 10)}.xlsx`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  } catch (err) {
+    alert(err instanceof Error ? err.message : "Export failed");
+  } finally {
+    btn.disabled = false;
+    btn.textContent = label;
   }
 }
 

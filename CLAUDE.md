@@ -9,6 +9,13 @@ otherwise. Course content itself is in English.
 
 ## Repository layout
 
+- **Learning path (since the Dec 2026 usability review):** a guided sequence with one stimulus
+  per screen and one main button — welcome → register/guest → module cards → module start
+  (intro + 5-question pre-test) → lesson steps (video → one `<h3>` section per screen → quick
+  checks → summary → test one question at a time → module feedback → finish). Every screen
+  has a hash route (`#/lesson/m5-l2/3`); the exact step is remembered (`src/position.ts`).
+  Lesson steps are built from the content by `src/steps.ts` — so **each `<h3>` in a lesson
+  starts a new screen**; keep sections reasonably short.
 - `src/` — frontend (Vite + plain TypeScript, no framework)
   - `data/course-content.ts` — **all course content** (modules, lessons,
     quizzes, materials). Most content edits happen here.
@@ -73,6 +80,13 @@ list the same ids — the certificate depends on it.
   entry in `vite.config.ts`), reading `/api/admin/*`, which requires
   `ADMIN_TOKEN` (Railway, ≥ 24 chars) as a Bearer token. Shows personal data —
   never make it public. Dev demo: `/admin.html?demo`.
+- **Reporting data:** pre-tests (`pretests`), every test attempt with answers
+  (`test_attempts`), module quality and course impact answers (`survey_responses`) and the
+  participant profile (country, institution, role, optional gender/age). The admin page's
+  "Download Excel (all data)" calls `/api/admin/export.xlsx` (`server/src/export.js`):
+  sheets Indicators, Participants, Test results, Pre-test and post-test, Course quality,
+  Course impact, Lesson progress. Learning gain = first test attempt on the same questions
+  as the pre-test minus the pre-test score.
 - **Site analytics:** Umami, cookie-free, loaded by `src/analytics.ts` only
   when the GitHub Actions *variables* `UMAMI_SRC` and `UMAMI_WEBSITE_ID` are
   set; lessons are sent as manual page views. See `docs/admin-and-analytics.md`.

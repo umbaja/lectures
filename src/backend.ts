@@ -1,5 +1,6 @@
 import type { Participant } from "./participant";
 import type { CheckpointAnswerEntry, VideoWatchStats } from "./video-analytics";
+import type { AnswerMap } from "./assessment";
 
 const API_URL = import.meta.env.VITE_API_URL as string | undefined;
 
@@ -54,6 +55,11 @@ export async function syncParticipant(participant: Participant): Promise<Registe
         name: participant.name,
         wantsCertificate: participant.wantsCertificate,
         consentAt: participant.consentAt,
+        country: participant.country,
+        institution: participant.institution,
+        role: participant.role,
+        gender: participant.gender,
+        ageRange: participant.ageRange,
       }),
     });
     if (!res.ok) {
@@ -158,4 +164,31 @@ export function syncVideoWatch(
     seekCount: stats.seekCount,
     watched: stats.watched,
   });
+}
+
+/** Pre-test at the start of a module (the same questions are repeated in the module test). */
+export function syncPretest(email: string, moduleId: string, score: number, answers: AnswerMap): Promise<void> {
+  return post("/api/pretests", { email, moduleId, score, answers, takenAt: new Date().toISOString() });
+}
+
+/** One row per attempt of a module test, with every answer — first, best and number of attempts are derived. */
+export function syncTestAttempt(
+  email: string,
+  lessonId: string,
+  score: number,
+  passed: boolean,
+  answers: AnswerMap,
+): Promise<void> {
+  return post("/api/test-attempts", { email, lessonId, score, passed, answers, attemptedAt: new Date().toISOString() });
+}
+
+/** Quality questions (scope "module:m1" …) or the end-of-course impact questions (scope "course"). */
+export function syncSurvey(
+  email: string,
+  scope: string,
+  values: Record<string, number>,
+  comment: string,
+  followUpConsent?: boolean,
+): Promise<void> {
+  return post("/api/surveys", { email, scope, values, comment, followUpConsent });
 }
