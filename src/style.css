@@ -1674,3 +1674,15 @@ h3 {
   align-items: center;
   min-height: 44px;
 }
+
+.podcast audio {
+  display: block;
+  width: 100%;
+  margin: 0.75rem 0 0.25rem;
+}
+
+.podcast .podcast-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}

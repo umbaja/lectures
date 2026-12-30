@@ -1,0 +1,36 @@
+# Generates podcast MP3s with ElevenLabs when a script changes on a podcast/* branch, and commits them to that branch.
+# Needs the repository secret ELEVENLABS_API_KEY. Only new or changed episodes are generated (they cost credits).
+name: Generate podcasts
+
+on:
+  push:
+    branches: ["podcast/**"]
+    paths: ["podcast/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: podcasts
+
+jobs:
+  generate:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build-podcasts.mjs
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      # Also after a failure, so that episodes already paid for are kept.
+      - if: always()
+        run: |
+          git add -A public/podcasts src/data/podcasts.json 2>/dev/null || git add src/data/podcasts.json
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Podcast audio"
+          git push

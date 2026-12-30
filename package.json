@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "downloads": "node scripts/build-downloads.mjs",
+    "podcasts:check": "node scripts/build-podcasts.mjs --check",
     "build": "vite build && tsc --noEmit",
     "preview": "vite preview"
   },

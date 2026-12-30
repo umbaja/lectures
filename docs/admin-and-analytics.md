@@ -88,7 +88,8 @@ Pages → Run workflow**).
   `email-confirmed`, `pretest-completed` (module, score),
   `quick-check-answered` (lesson, correct), `lesson-completed` (lesson id),
   `test-submitted` (module, score, passed), `feedback-sent` (module),
-  `impact-sent`, `file-downloaded` (offline PDF, e.g. `m1-lessons`).
+  `impact-sent`, `file-downloaded` (offline PDF, e.g. `m1-lessons`),
+  `podcast-played` (lesson).
 - **Registration rate** = `registered` events ÷ `start-course` events.
 - Only on `mooc.agri-tour.eu`; visitors with "Do Not Track" are skipped.
   Names and emails are never sent to Umami. The admin page is not tracked.

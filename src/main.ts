@@ -8,6 +8,7 @@
  * Every screen has its own URL hash (#/lesson/m1-l2/3), so the browser "Back" button works, analytics can see
  * where learners stop, and the exact step reached is remembered.
  */
+import podcastList from "./data/podcasts.json";
 import { course } from "./data/course-content";
 import {
   allLessons,
@@ -633,12 +634,14 @@ function renderLessonStep(lesson: Lesson, steps: Step[], index: number): string 
         ${header}
         <div class="video-embed"><div id="yt-player"></div></div>
         <div class="video-status" data-video-status>${renderVideoStatus(lesson)}</div>
+        ${index === 0 ? renderPodcast(lesson) : ""}
         ${actionBar(primaryLink(next, "Continue"), prev ?? routeHash({ view: "modules" }))}
       `;
     case "reading":
       return `
         ${header}
         <section class="step-card lesson-content">${step.html}</section>
+        ${index === 0 ? renderPodcast(lesson) : ""}
         ${actionBar(primaryLink(next, "Continue"), prev)}
       `;
     case "quick-check": {
@@ -1147,6 +1150,35 @@ function finishImpactSurvey(values: Record<string, number>, comment: string, fol
 
 // --- Supplementary materials and certificate ---------------------------------
 
+/** Podcast episodes that exist, by lesson id — written by scripts/build-podcasts.mjs. */
+const podcasts: Record<string, { hash: string; seconds: number } | undefined> = podcastList;
+
+function podcastUrl(lessonId: string, ext: "mp3" | "txt"): string {
+  // The hash makes browsers fetch a regenerated episode instead of a cached one.
+  return `${import.meta.env.BASE_URL}podcasts/${lessonId}.${ext}?v=${podcasts[lessonId]?.hash ?? ""}`;
+}
+
+function podcastMinutes(lessonId: string): number {
+  return Math.max(1, Math.round((podcasts[lessonId]?.seconds ?? 0) / 60));
+}
+
+/** Audio version of the lesson, offered on its first step. Nothing is loaded until the learner presses play. */
+function renderPodcast(lesson: Lesson): string {
+  if (!podcasts[lesson.id]) return "";
+  const file = `agri-tour-${lesson.id}-podcast`;
+  return `
+    <section class="downloads podcast" aria-labelledby="podcast-title">
+      <h2 id="podcast-title">Listen to this lesson (${podcastMinutes(lesson.id)} min)</h2>
+      <p>A short podcast with the main ideas. The voices are AI-generated.</p>
+      <audio controls preload="none" src="${podcastUrl(lesson.id, "mp3")}" data-podcast="${lesson.id}"></audio>
+      <p class="podcast-links">
+        <a href="${podcastUrl(lesson.id, "mp3")}" download="${file}.mp3" data-download="${lesson.id}-podcast">Download (MP3)</a>
+        <a href="${podcastUrl(lesson.id, "txt")}" target="_blank" rel="noopener">Read the transcript</a>
+      </p>
+    </section>
+  `;
+}
+
 /** Offline PDFs built from the course content by scripts/build-downloads.mjs. */
 function renderDownloads(module: Module): string {
   const item = (kind: "lessons" | "materials", label: string) => {
@@ -1156,10 +1188,17 @@ function renderDownloads(module: Module): string {
   return `
     <section class="downloads" aria-labelledby="downloads-title">
       <h2 id="downloads-title">Study offline</h2>
-      <p>Download these files (PDF) while you are connected and use them without internet.</p>
+      <p>Download these files while you are connected and use them without internet.</p>
       <ul>
-        ${item("lessons", "Lesson texts")}
-        ${item("materials", "Worksheets and materials")}
+        ${item("lessons", "Lesson texts (PDF)")}
+        ${item("materials", "Worksheets and materials (PDF)")}
+        ${module.lessons
+          .filter((l) => podcasts[l.id])
+          .map(
+            (l) =>
+              `<li><a href="${podcastUrl(l.id, "mp3")}" download="agri-tour-${l.id}-podcast.mp3" data-download="${l.id}-podcast">Podcast ${escapeHtml(lessonNumber(l))} (MP3, ${podcastMinutes(l.id)} min)</a></li>`,
+          )
+          .join("")}
       </ul>
     </section>
   `;
@@ -1263,6 +1302,9 @@ function bindCommon() {
       const form = textarea.closest<HTMLFormElement>("[data-worksheet-id]")!;
       saveWorksheetAnswer(form.dataset.worksheetId!, Number(textarea.dataset.fieldIndex), textarea.value);
     });
+  });
+  app.querySelectorAll<HTMLAudioElement>("[data-podcast]").forEach((audio) => {
+    audio.addEventListener("play", () => trackEvent("podcast-played", { lesson: audio.dataset.podcast! }), { once: true });
   });
   app.querySelectorAll<HTMLAnchorElement>("[data-download]").forEach((a) => {
     a.addEventListener("click", () => trackEvent("file-downloaded", { file: a.dataset.download! }));
