@@ -25,6 +25,8 @@ jobs:
         with:
           node-version: 20
       - run: npm ci
+      # Offline PDFs per module (public/downloads), made with the runner's Chrome.
+      - run: npm run downloads
       # Served at the root of the custom domain https://mooc.agri-tour.eu
       # (set in repo Settings → Pages → Custom domain).
       - run: npx vite build --base=/

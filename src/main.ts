@@ -566,6 +566,7 @@ function renderModuleStart(module: Module, step: number): string {
                what you already know. You'll meet them again in the module test.</p>`
             : ""
         }
+        ${renderDownloads(module)}
       </section>
       ${actionBar(
         pending
@@ -836,7 +837,7 @@ function renderCompleteStep(lesson: Lesson, prev?: string): string {
   const nextMod = nextModule(module);
   const materialsLink =
     module.supplementaryMaterials.length > 0 || module.references.length > 0
-      ? `<a class="secondary-link" href="#/materials/${module.id}">Supplementary materials for this module (optional)</a>`
+      ? `<a class="secondary-link" href="#/materials/${module.id}">Downloads and supplementary materials (optional)</a>`
       : "";
   const aiPending = Boolean(lesson.aiSummaryPrompt) && !lesson.quiz && isFullyVerified() && !isLessonComplete(lesson.id);
   const hasTest = Boolean(lesson.quiz);
@@ -1146,6 +1147,24 @@ function finishImpactSurvey(values: Record<string, number>, comment: string, fol
 
 // --- Supplementary materials and certificate ---------------------------------
 
+/** Offline PDFs built from the course content by scripts/build-downloads.mjs. */
+function renderDownloads(module: Module): string {
+  const item = (kind: "lessons" | "materials", label: string) => {
+    const file = `agri-tour-${module.id}-${kind}.pdf`;
+    return `<li><a href="${import.meta.env.BASE_URL}downloads/${file}" download="${file}" data-download="${module.id}-${kind}">${label}</a></li>`;
+  };
+  return `
+    <section class="downloads" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Study offline</h2>
+      <p>Download these files (PDF) while you are connected and use them without internet.</p>
+      <ul>
+        ${item("lessons", "Lesson texts")}
+        ${item("materials", "Worksheets and materials")}
+      </ul>
+    </section>
+  `;
+}
+
 function renderMaterialsPage(module: Module): string {
   const pos = modulePosition(module.id);
   const backHref = pos ? routeHash({ view: "lesson", lessonId: pos.lessonId, step: pos.step }) : "#/modules";
@@ -1153,6 +1172,7 @@ function renderMaterialsPage(module: Module): string {
     <section class="materials-page">
       <p class="kicker">Module ${moduleNumber(module)} · optional</p>
       <h1>Supplementary materials</h1>
+      ${renderDownloads(module)}
       ${
         module.supplementaryMaterials.length > 0
           ? `<ul class="materials-list">${module.supplementaryMaterials.map(renderMaterial).join("")}</ul>`
@@ -1243,6 +1263,9 @@ function bindCommon() {
       const form = textarea.closest<HTMLFormElement>("[data-worksheet-id]")!;
       saveWorksheetAnswer(form.dataset.worksheetId!, Number(textarea.dataset.fieldIndex), textarea.value);
     });
+  });
+  app.querySelectorAll<HTMLAnchorElement>("[data-download]").forEach((a) => {
+    a.addEventListener("click", () => trackEvent("file-downloaded", { file: a.dataset.download! }));
   });
   app.querySelectorAll<HTMLButtonElement>("[data-download-worksheet]").forEach((btn) => {
     btn.addEventListener("click", () => downloadWorksheet(btn.dataset.worksheetId!, btn.dataset.worksheetTitle!));

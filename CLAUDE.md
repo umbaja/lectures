@@ -53,7 +53,7 @@ D3.2 guidelines per module: intro (~100–150 words), 6 learning units,
 pass ≥ 7/10), reference list. The module test is the module's **last
 lesson**: `m<N>-l6` (5 units + test), or `m<N>-l7` when the partner delivered
 6 units (decided by the owner: keep 6 units + test, don't merge). Currently
-M7 uses `m7-l7`. The backend's `QUIZ_LESSON_IDS` (server/src/index.js) must
+M5, M6, M7 and M8 use `-l7`. The backend's `QUIZ_LESSON_IDS` (server/src/index.js) must
 list the same ids — the certificate depends on it.
 
 ## Where things run (production)
@@ -98,6 +98,7 @@ Secrets live only in Railway / GitHub settings — never commit them.
 ```bash
 npm install
 npm run dev      # local dev server
+npm run downloads # offline PDFs per module -> public/downloads (git-ignored; CI makes them on deploy)
 npm run build    # vite build + type check (run before pushing)
 ```
 

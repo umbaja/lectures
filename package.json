@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "downloads": "node scripts/build-downloads.mjs",
     "build": "vite build && tsc --noEmit",
     "preview": "vite preview"
   },
