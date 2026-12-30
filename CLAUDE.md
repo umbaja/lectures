@@ -96,7 +96,7 @@ Secrets live only in Railway / GitHub settings — never commit them.
 ## Podcasts
 
 One AI-voiced dialogue (hosts Maya and Leo) per lesson, except test lessons. Scripts: `podcast/<lesson id>.txt`;
-ElevenLabs voice IDs: `podcast/voices.json`. Pushing a changed script to a `podcast/*` branch runs
+ElevenLabs voice IDs: `podcast/voices.json` (its `only` list limits which episodes are generated; remove it for all). Pushing a changed script to a `podcast/*` branch runs
 `.github/workflows/podcasts.yml`, which generates the MP3 (**costs credits**, secret `ELEVENLABS_API_KEY`) and commits
 it to the branch. The player appears on a lesson's first step only when its episode is in `src/data/podcasts.json`.
 When lesson content changes, update its script too.

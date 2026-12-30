@@ -1,6 +1,7 @@
 {
   "_comment": "ElevenLabs voice IDs (not secret). Pick Infinity voices (∞ in the Voice Library): the old Default voices expire on 31 Dec 2026.",
   "model": "eleven_v4",
+  "only": ["m1-l1"],
   "MAYA": "",
   "LEO": ""
 }

@@ -23,7 +23,7 @@ const BYTES_PER_SECOND = 64_000 / 8;
 /** ElevenLabs recommends at most 2,000 characters per dialogue request. */
 const MAX_CHARS = 1_900;
 
-const { model, MAYA, LEO } = JSON.parse(readFileSync(join(scriptDir, "voices.json"), "utf8"));
+const { model, only, MAYA, LEO } = JSON.parse(readFileSync(join(scriptDir, "voices.json"), "utf8"));
 const voices = { MAYA, LEO };
 
 function parse(id) {
@@ -82,6 +82,8 @@ const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
 const todo = [];
 for (const file of readdirSync(scriptDir).filter((f) => f.endsWith(".txt")).sort()) {
   const id = file.slice(0, -4);
+  /** "only" in voices.json limits (paid) generation to the listed episodes; --check still checks every script. */
+  if (!checkOnly && only && !only.includes(id)) continue;
   const script = parse(id);
   const hash = createHash("sha256").update(JSON.stringify([model, voices, FORMAT, script.turns])).digest("hex").slice(0, 16);
   const chars = script.turns.reduce((n, t) => n + t.text.length, 0);
