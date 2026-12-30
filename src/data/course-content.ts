@@ -12,26 +12,14 @@ import type { Course, Module, SupplementaryMaterial } from "../course";
  * 4 supplementary materials spanning at least 3 different formats, a
  * 10-item proficiency test (4 alternatives, pass ≥ 7/10) and a reference
  * list. Modules 1–7 are final (D3.2 content accepted by the module-owner
- * partners). Module 8 is still a placeholder awaiting NUV content.
+ * partners). Module 8 follows NUV's draft document of Dec 2026; that document
+ * has no proficiency test, so m8-q1…q10 were written from its text and, like
+ * the corrections made to the draft, await NUV's validation.
  *
  * Note: M2's owner is UCSC (Università Cattolica del Sacro Cuore, also
  * abbreviated "UNICATT" in the D3.2 guidelines table), confirmed by the
  * project team. An earlier version wrongly listed it as UNISG.
  */
-
-function draftQuestion(id: string, question: string): {
-  id: string;
-  question: string;
-  options: string[];
-  correctIndex: number;
-} {
-  return {
-    id,
-    question,
-    options: ["Option A (to be added)", "Option B (to be added)", "Option C (to be added)", "Option D (to be added)"],
-    correctIndex: 0,
-  };
-}
 
 function noteMaterial(
   id: string,
@@ -292,6 +280,36 @@ function worksheetMaterialM7(id: string, title: string, fields: string[]): Suppl
     type: "worksheet",
     title,
     note: "Real, fillable worksheet — USP Module 7 package (revised edition), Worksheets",
+    worksheetFields: fields,
+  };
+}
+
+/** NUV Module 8 document, Glossary of terms — reused for the glossary list and the matching game. */
+const MODULE8_GLOSSARY: Array<{ term: string; definition: string }> = [
+  { term: "Traditional knowledge", definition: "Practical know-how, skills, stories and ecological practices passed down across generations within Indigenous and local communities." },
+  { term: "Traditional indicator", definition: "A natural sign — such as plant flowering, animal behaviour, wind shifts or sky patterns — that communities observe over generations to forecast seasons, weather and extreme events." },
+  { term: "Remote Pacific community", definition: "Rural villages and outer-island settlements across Oceania." },
+  { term: "Environmental justice", definition: "Fair treatment and meaningful involvement of all people in environmental laws, regulations and policies, so that no community bears a disproportionate share of environmental hazards." },
+  { term: "Environmental challenge", definition: "An issue or threat that degrades the natural environment, disrupts ecosystems, or harms human health and livelihoods." },
+  { term: "Climate change adaptation", definition: "Adjusting ecological, social or economic systems to reduce harm and build resilience against current and projected climate impacts." },
+  { term: "Climate change mitigation", definition: "Human action to cut greenhouse gas emissions or boost carbon sinks so that global warming stays as low as possible." },
+  { term: "Climate resilience", definition: "The ability of ecosystems, communities, economies and infrastructure to anticipate, absorb, adapt to and recover from climate shocks while keeping essential functions running." },
+  { term: "Marine spatial planning", definition: "A public process for mapping and scheduling when and where human activities happen in the ocean, to balance economic use with ecosystem health." },
+  { term: "Framework", definition: "A basic conceptual structure, set of rules or organised system used to guide thinking, decision-making or building something." },
+  { term: "Locally based solution", definition: "A locally led nature-based solution or ecosystem-based adaptation that uses local knowledge, forests, reefs, mangroves and watersheds to handle climate risks and build livelihoods." },
+  { term: "Watershed", definition: "A region of land where all rainfall and surface runoff drain into a common outlet, such as a river, lake, wetland, aquifer or ocean." },
+  { term: "Good practice", definition: "A proven, widely accepted method or standard of work that reliably produces strong results, manages risk and fits its real-world context." },
+  { term: "Marine protected area", definition: "An ocean or coastal zone managed for the long-term conservation of marine life, ecosystems or cultural heritage." },
+  { term: "Biodiversity", definition: "The variety of all living things on Earth — genes, species and ecosystems — and the ecological and evolutionary processes that keep them connected." },
+  { term: "Sustainability", definition: "The ability to keep something going over a long period of time." },
+];
+
+function worksheetMaterialM8(id: string, title: string, fields: string[]): SupplementaryMaterial {
+  return {
+    id,
+    type: "worksheet",
+    title,
+    note: "Real, fillable worksheet — NUV Module 8 document, applied learning activities and Annex A",
     worksheetFields: fields,
   };
 }
@@ -7031,23 +7049,214 @@ consent, safe operations, ecological care and a realistic fit with island condit
     title: "Module 8: Environmental rights in remote Pacific islands (NUV)",
     owner: "NUV",
     intro:
-      "This module addresses environmental rights and climate justice in remote Pacific Island Countries. " +
-      "Students will learn about the legal framework for environmental protection in the region, questions of " +
-      "natural resources, biodiversity, water and waste, and the role of community interests in environmental " +
-      "decisions in agritourism. The module also draws on Vanuatu's initiative at the United Nations on " +
-      "climate justice, and shows how the impacts of climate change directly affect agritourism in the region " +
-      "and which green practices strengthen community resilience.",
+      "Environmental rights in remote Pacific Island Countries (PICs) and territories are closely linked to " +
+      "sustainable agriculture, tourism development, cultural preservation, Indigenous knowledge systems and " +
+      "climate resilience. Sea-level rise, biodiversity loss, natural hazards and pressure on natural resources " +
+      "call for informed communities that can take part in environmental governance and advocate for " +
+      "environmental justice. This module gives you a practical understanding of environmental rights and their " +
+      "connection to sustainable development, through six units: environmental challenges; Indigenous knowledge " +
+      "and customary resource governance; legal and policy frameworks; public participation and environmental " +
+      "justice; climate change, adaptation and resilience; and Pacific case studies and good practices.",
     lessons: [
       {
         id: "m8-l1",
-        title: "8.1 Environmental rights and climate justice in the Pacific",
-        content:
-          "<p>NUV's presentation (Department of Environmental Protection and Conservation, Vanuatu) " +
-          "introduces environmental rights as enshrined in the constitution, the system of " +
-          "\"customary custodianship\" — customary rights over land, sea and rivers that are inherited (not " +
-          "bought or officially registered) — and an overview of active environmental-impact-assessment " +
-          "projects in Vanuatu (e.g. the South Sanma Road, Pentecost hydro projects). It also covers the " +
-          "network of community conservation areas across Vanuatu's provinces.</p>",
+        title: "8.1 Environmental challenges in remote Pacific islands",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>identify major environmental challenges in the Pacific islands;</li>
+<li>explain how these challenges can be addressed;</li>
+<li>identify local circumstances that increase vulnerability;</li>
+<li>identify locally based solutions to these challenges.</li>
+</ul>
+
+<h3>Why this topic matters</h3>
+<p>Environmental challenges directly threaten daily survival, economies, cultural identity and even the physical
+existence of low-lying nations and coastal communities — although the region contributes only a tiny fraction of global
+greenhouse gas emissions.</p>
+<p>This unit looks at five key challenges:</p>
+<ol>
+<li>sea level rise;</li>
+<li>climate change;</li>
+<li>food security and biodiversity loss;</li>
+<li>waste management and pollution;</li>
+<li>physical and human factors.</li>
+</ol>
+
+<h3>Sea level rise: why islands are affected differently</h3>
+<p>Most Pacific communities, towns, cities and infrastructure are located along the coast. Global warming raises sea
+level in two ways: warmer ocean water expands (<strong>thermal expansion</strong>) and glaciers melt.</p>
+<p>Some islands are more exposed than others:</p>
+<ul>
+<li><strong>Type of island</strong> — the atolls of Tuvalu and Kiribati are more affected than high volcanic islands such as Viti Levu in Fiji.</li>
+<li><strong>Side of the island</strong> — Sigatoka in western Viti Levu may be more affected than other parts of the island because it is exposed to fresh south and south-easterly winds. The eastern side of Efate in Vanuatu may be more affected than the western side.</li>
+<li><strong>Tectonic activity</strong> — land can also move. After the major earthquake of November 1999 near Pentecost and Ambrym in Vanuatu, parts of north and east Ambrym were raised compared with the west.</li>
+</ul>
+
+<h3>Sea level rise: short-term changes and impacts</h3>
+<p>Sea level also rises for shorter periods: when cyclones pass during high tide, during king tides, and in the windy
+season from May to October, when south-easterly winds are strong across most of the Pacific islands.</p>
+<p>It changes with <strong>El Niño and La Niña</strong> too. During El Niño, warm water moves towards the central and
+eastern equatorial Pacific and sea level falls in the west. During La Niña, warm water builds up in the west and sea
+level is higher in countries such as Vanuatu, Fiji, Tonga and Solomon Islands.</p>
+<p>The main impacts are:</p>
+<ul>
+<li>coastal erosion and damage to coastal infrastructure;</li>
+<li>contaminated underground fresh water;</li>
+<li>destruction of cultural and historical sites, and loss of identity;</li>
+<li>less land for coastal forestry and agriculture, and fewer marine resources;</li>
+<li>migration away from the coast, which can lead to land conflict between communities.</li>
+</ul>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m8-l1-mq1"></div>
+
+<h3>Climate change</h3>
+<p>Global warming triggers extreme weather and climate events across the Pacific islands. Severe tropical cyclones
+(categories 3, 4 and 5) are making up a growing share of all cyclones. In March 2023 Port Vila, the capital of Vanuatu,
+was hit by severe tropical cyclones Judy and Kevin only two days apart.</p>
+<p><strong>El Niño events</strong> also bring widespread environmental challenges. The most severe since most Pacific
+islands became independent were those of 1982–1983, 1997–1998 and 2015–2016; another began in 2026.</p>
+<p>The 2015–2016 event shows how hazards combine. In March 2015, severe tropical cyclone Pam caused a national state of
+disaster in Vanuatu. In February 2016, severe tropical cyclone Winston did the same in Fiji. Both are among the most
+severe cyclones recorded in the Southwest Pacific, and recovery from both was slowed by drought linked to El Niño.</p>
+<p>Rising land and ocean temperatures add further pressure, for example on the way buildings and infrastructure have to
+be designed.</p>
+
+<h3>Food security and biodiversity loss</h3>
+<p>Rising temperatures, cyclones, drought and extreme rainfall reduce both food security and biodiversity. Floods, for
+example, stop food from being transported to major centres, while drought reduces biodiversity and puts food supplies
+under stress.</p>
+<p>Climate change and human activity also help <strong>invasive species</strong> to spread. One example is the vine
+<em>Merremia peltata</em> (also <em>Decalobanthus peltatus</em>), known in Vanuatu as <em>big lif</em>. It spreads so
+fast that it overtakes native trees, causing loss of forest and biodiversity and weakening food security.</p>
+
+<h3>Waste management and pollution</h3>
+<p>Atoll countries such as Tuvalu and Kiribati do not have enough land for waste management, but larger islands face
+difficulties too, partly because rules on waste and pollution are weakly enforced. Proper dump sites are usually found
+only in urban areas.</p>
+<p>Land and water pollution are the most common types of pollution. As more people move to the main urban areas, the
+amount of waste and pollution grows.</p>
+
+<h3>Physical and human factors</h3>
+<ul>
+<li><strong>High volcanic islands</strong> — during El Niño, the leeward (western) side of Viti Levu suffers severe drought, while high rainfall in the east and south-east can cause floods.</li>
+<li><strong>Low islands</strong> — islands without mountains have no orographic rainfall and can face severe water crises. Atolls are also more exposed to sea level rise than high volcanic and raised limestone islands.</li>
+<li><strong>People</strong> — many move from rural to urban areas for better health services, education and jobs, which puts more pressure on the natural environment there.</li>
+</ul>
+<p><strong>Geological hazards</strong> — tsunamis, volcanic eruptions and earthquakes — add to these challenges. The
+submarine volcanic eruption in Tonga in January 2022 affected Tonga, Fiji and Vanuatu. The eruption of the Ambae
+volcano in Vanuatu in 2017 and 2018 led the government to evacuate about 11,000 people, roughly the population of
+Tuvalu.</p>
+
+<h3>Applied learning activity: identify an environmental challenge</h3>
+<p>Choose one environmental challenge and explain how a remote local community can tackle it so that its livelihoods
+remain sustainable. You can use <strong>Worksheet 1</strong> in the module materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Sea level rise, climate change, food and biodiversity loss, waste and pollution are closely connected challenges.</li>
+<li>Island type, location, geology and migration to towns make some communities more vulnerable than others.</li>
+<li>Remote communities need strategies that fit their own situation.</li>
+<li>Practical, locally based solutions are the starting point.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain an environmental challenge and describe ways to reduce it?</li>
+<li>Can I justify a practical solution?</li>
+<li>Which environmental challenge from this unit is most relevant to my region, and what criteria did I use to decide?</li>
+<li>How could this challenge be addressed?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) about the most important environmental challenge in your region: " +
+          "what it is, why your region is vulnerable to it, and how a local community could address it.",
+        microQuizzes: [
+          {
+            id: "m8-l1-mq1",
+            question: "Why are the atolls of Tuvalu and Kiribati more affected by sea level rise than Viti Levu in Fiji?",
+            options: [
+              "They are colder",
+              "They are low-lying, while Viti Levu is a high volcanic island",
+              "They have more mountains",
+              "They have no coastline",
+            ],
+            correctIndex: 1,
+          },
+        ],
+      },
+      {
+        id: "m8-l2",
+        title: "8.2 Indigenous knowledge and customary resource governance",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>identify traditional knowledge that is practical and useful in your region;</li>
+<li>explain how this knowledge can be combined with modern knowledge;</li>
+<li>explain how effective customary governance is in managing resources;</li>
+<li>describe how customary and modern governance can work together for sustainable livelihoods.</li>
+</ul>
+
+<h3>Three sources of traditional knowledge</h3>
+<p>Indigenous knowledge in the Pacific islands is based on the <strong>land</strong>, the <strong>ocean</strong> or the
+<strong>atmosphere</strong>. Together, these indicators form a complete system of traditional knowledge and resource
+governance.</p>
+<table>
+<thead><tr><th>Source</th><th>Indicator</th><th>What it tells the community</th></tr></thead>
+<tbody>
+<tr><td>Land</td><td>Abundant fruit on trees in the summer months</td><td>A major cyclone is likely in the cyclone season</td></tr>
+<tr><td>Land</td><td>Birds nesting close to the ground</td><td>The risk of a cyclone is high</td></tr>
+<tr><td>Land</td><td>Certain trees fruiting or dropping their fruit</td><td>Time to plant certain crops</td></tr>
+<tr><td>Ocean</td><td>Warmer ocean water</td><td>The risk of a cyclone is high</td></tr>
+<tr><td>Ocean</td><td>Palolo worms appear (September–November)</td><td>Time to plant certain crops; an important date in the traditional calendar</td></tr>
+<tr><td>Atmosphere</td><td>The sunset position shifts towards the south</td><td>Hot weather and very heavy rainfall are coming</td></tr>
+<tr><td>Atmosphere</td><td>The sunset position shifts towards the north</td><td>A dry, windy and cool season is coming</td></tr>
+<tr><td>Atmosphere</td><td>Full moon</td><td>Time to plant certain crops</td></tr>
+</tbody>
+</table>
+
+<h3>Where traditional knowledge meets science</h3>
+<p>The link between abundant fruit and cyclones is consistent with the movement of the <strong>warm Pacific pool</strong>,
+a large area of warm ocean water near the equator.</p>
+<ul>
+<li><strong>El Niño</strong> — the warm pool shifts to the central and eastern equatorial Pacific. The Northern Cook Islands then have abundant fruit and a high cyclone risk. In November 2026, during the current El Niño, they were hit by cyclone Xavier.</li>
+<li><strong>La Niña</strong> — the warm pool is concentrated in the western equatorial Pacific. Fruit is then abundant in countries such as Fiji, Solomon Islands and Vanuatu, and their cyclone risk is high.</li>
+</ul>
+<p>In this way, a land-based indicator is linked to ocean science.</p>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m8-l2-mq1"></div>
+
+<h3>Managing water, food and other resources</h3>
+<p>Traditional management of food, water and other resources is the basis of sustainable development at community level,
+and most customary practices are linked to it.</p>
+<p>For example, the traditional <strong>land diving</strong> ceremony on Pentecost Island in Vanuatu marks the yam
+harvest, around March to May. The planting, weeding and care of the yam gardens are organised to ensure a good harvest
+the following year.</p>
+<p>Water, marine resources and land for gardening are also managed under traditional leadership.</p>
+
+<h3>Applied learning activity: traditional knowledge in your region</h3>
+<ol>
+<li>List traditional indicators of extreme weather and climate events from your local area.</li>
+<li>Decide which are land-, ocean- or atmosphere-based.</li>
+<li>Check whether some of them are common across different regions.</li>
+<li>Explain how they could be combined with modern weather and climate prediction.</li>
+</ol>
+<p>You can use <strong>Worksheet 2</strong> in the module materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Traditional indicators are based on the land, the ocean and the atmosphere.</li>
+<li>Some traditional knowledge is specific to one place; other knowledge is shared across the region.</li>
+<li>Traditional knowledge guides how communities manage food, water, land and marine resources.</li>
+<li>It can be combined with modern weather and climate prediction.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I describe traditional knowledge from my area?</li>
+<li>Can I explain why some of it is specific to one place and some is common across regions?</li>
+<li>Is traditional knowledge still relevant today?</li>
+<li>Who owns it, and how can it be preserved for future generations?</li>
+</ul>`,
         video: {
           youtubeId: "-ANBP6ICZhY",
           checkpoints: [
@@ -7083,31 +7292,695 @@ consent, safe operations, ecological care and a realistic fit with island condit
             },
           ],
         },
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) on the importance of traditional knowledge and indicators. Give at " +
+          "least one example and explain how it can work together with modern weather and climate prediction.",
+        microQuizzes: [
+          {
+            id: "m8-l2-mq1",
+            question: "Which of these is an ocean-based traditional indicator?",
+            options: [
+              "Birds nesting close to the ground",
+              "The sunset position shifting towards the north",
+              "The appearance of palolo worms",
+              "Abundant fruit on trees",
+            ],
+            correctIndex: 2,
+          },
+        ],
       },
-      { id: "m8-l2", title: "8.2 Vanuatu and the UN resolution on climate justice", content: "<p>Content for this lesson will be provided by partner NUV.</p>" },
-      { id: "m8-l3", title: "8.3 Climate change impacts on agritourism", content: "<p>Content for this lesson will be provided by partner NUV.</p>" },
-      { id: "m8-l4", title: "8.4 The legal framework for environmental protection in the region", content: "<p>Content for this lesson will be provided by partner NUV.</p>" },
-      { id: "m8-l5", title: "8.5 Green practices for resilient communities", content: "<p>Content for this lesson will be provided by partner NUV.</p>" },
+      {
+        id: "m8-l3",
+        title: "8.3 Legal and policy frameworks",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>identify international and regional policy frameworks;</li>
+<li>explain how national policy frameworks align with regional and international ones;</li>
+<li>explain why local actions must be aligned with all of these frameworks.</li>
+</ul>
+
+<h3>International frameworks: UNFCCC and CBD</h3>
+<p>Fourteen Pacific Island Countries implement two main international frameworks:</p>
+<ul>
+<li><strong>UNFCCC</strong> (United Nations Framework Convention on Climate Change) — climate adaptation, mitigation, and loss and damage.</li>
+<li><strong>CBD</strong> (United Nations Convention on Biological Diversity, also written UNCBD) — protection of biological diversity, which also supports healthy land and soils.</li>
+</ul>
+<p>Together they help protect small islands, food systems and livelihoods.</p>
+
+<h3>Regional agencies</h3>
+<p>The main regional agency for environmental management is the <strong>Secretariat of the Pacific Regional Environment
+Programme (SPREP)</strong>. It works with:</p>
+<ul>
+<li>the Pacific Islands Forum Fisheries Agency (FFA);</li>
+<li>the Pacific Community (SPC);</li>
+<li>the Pacific Regional Infrastructure Facility (PRIF);</li>
+<li>the Pacific Islands Development Forum (PIDF);</li>
+<li>sub-regional groups, such as the Melanesian Spearhead Group (MSG) and the Micronesian and Polynesian groups.</li>
+</ul>
+<p>The leading academic institution in this field is the <strong>University of the South Pacific (USP)</strong>, owned by
+twelve members: Cook Islands, Fiji, Kiribati, Marshall Islands, Nauru, Niue, Samoa, Solomon Islands, Tokelau, Tonga,
+Tuvalu and Vanuatu.</p>
+
+<h3>Regional frameworks</h3>
+<table>
+<thead><tr><th>Framework</th><th>Focus</th></tr></thead>
+<tbody>
+<tr><td>Framework for Nature Conservation and Protected Areas in the Pacific Islands Region</td><td>The main regional strategy for biodiversity and ecosystem management. The 2026–2030 framework, which follows the 2021–2025 cycle, was introduced at the 11th Pacific Islands Conference on Nature Conservation and Protected Areas.</td></tr>
+<tr><td>Framework for Resilient Development in the Pacific (FRDP)</td><td>High-level guidance on combining climate change adaptation and disaster risk management with sustainable development.</td></tr>
+<tr><td>2050 Strategy for the Blue Pacific Continent</td><td>The overarching long-term vision linking ocean health, climate resilience, security and sustainability.</td></tr>
+<tr><td>Framework for a Pacific Oceanscape</td><td>Ocean stewardship, conservation and sustainable marine management.</td></tr>
+<tr><td>Pacific Regional Framework on Climate Mobility</td><td>Rights-based, people-centred approaches to staying in place, migration, planned relocation and displacement caused by climate change (implementation plan 2025–2030).</td></tr>
+</tbody>
+</table>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m8-l3-mq1"></div>
+
+<h3>National frameworks: the example of Fiji</h3>
+<p>All Pacific Island Countries have national frameworks for environmental management that align with the regional and
+international ones. Fiji has four:</p>
+<ul>
+<li><strong>Fiji Blue Economy Framework (2025–2035)</strong> — ocean-based economic growth, marine tourism, ocean energy and conservation.</li>
+<li><strong>National Climate Change Policy (2018–2030) and National Adaptation Plan Framework</strong> — reducing climate vulnerability and building adaptation into all sectors.</li>
+<li><strong>Green Growth Framework for Fiji</strong> — a whole-of-development approach across social, economic and environmental pillars, including waste, freshwater, energy, sustainable transport and greener tourism.</li>
+<li><strong>Fijian Sustainable Bond Framework (2022)</strong> — funding for renewable energy, sustainable land and water management, biodiversity, clean transport and climate adaptation.</li>
+</ul>
+<p>National frameworks across the region are similar because they are built with regional agencies such as SPC, SPREP and
+the Pacific Islands Forum. They all address climate resilience, ocean and land stewardship, disaster risk and community
+wellbeing.</p>
+
+<h3>Local frameworks: the example of Vanuatu</h3>
+<p>Local frameworks are implemented by lower levels of government. In Vanuatu, the six provincial governments have
+<strong>Provincial Adaptation Plans (PAPs)</strong>. These align with <em>Vanuatu 2030</em>, the Nationally Determined
+Contribution (NDC) and the National Planning Framework.</p>
+<p>PAPs turn adaptation priorities in agriculture, infrastructure, water, health and tourism into local actions that fit
+each province's climate risks. The Ministry of Internal Affairs coordinates provincial and local planning and helps to
+access international climate finance and government development investment.</p>
+
+<h3>Applied learning activity: mock COP negotiation</h3>
+<p>You are the leader of a Pacific Island country at a UN climate conference (COP). Prepare a short statement on
+<strong>loss and damage</strong> and explain why it should be financed through the UNFCCC. You can use
+<strong>Worksheet 3</strong> in the module materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>The UNFCCC and the CBD are the two main international frameworks.</li>
+<li>Regional agencies have a mandate to protect environmental resources.</li>
+<li>National policies align with the UNFCCC and the CBD.</li>
+<li>Local actions must align with national, regional and international frameworks.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain the different functions of the UNFCCC and the CBD?</li>
+<li>Can I name regional and national frameworks on the environment and natural resources?</li>
+<li>Can I judge whether a local action is in line with these frameworks?</li>
+<li>Which projects in my country are linked to the UNFCCC or the CBD, and were they implemented successfully?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words): how can remote Pacific Island communities benefit from the UNFCCC " +
+          "and the CBD (UNCBD)? Refer to at least one regional, national or local framework from this unit.",
+        microQuizzes: [
+          {
+            id: "m8-l3-mq1",
+            question: "Which framework guides rights-based approaches to migration, planned relocation and staying in place?",
+            options: [
+              "Framework for a Pacific Oceanscape",
+              "Fijian Sustainable Bond Framework",
+              "Framework for Nature Conservation and Protected Areas",
+              "Pacific Regional Framework on Climate Mobility",
+            ],
+            correctIndex: 3,
+          },
+        ],
+      },
+      {
+        id: "m8-l4",
+        title: "8.4 Public participation and environmental justice",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>explain what environmental justice means for remote Pacific island communities;</li>
+<li>describe the roles of youth and grassroots groups, non-governmental organisations and government;</li>
+<li>compare customary and modern perspectives on environmental justice;</li>
+<li>identify who benefits from a development and who is put at risk.</li>
+</ul>
+
+<h3>Youth and grassroots organisations</h3>
+<p>Four main networks are active in the Pacific islands:</p>
+<ul>
+<li><strong>350 Pacific</strong> — works across 18 Pacific island nations and diaspora communities. It is organised around a traditional <em>fale</em> structure with country teams and a Council of Elders. Its Pacific Climate Warriors campaign against fossil fuels and climate impacts.</li>
+<li><strong>Pacific Islands Climate Action Network (PICAN)</strong> — a regional network of more than 260 member organisations, including community groups, NGOs and youth clubs, working on climate action, conservation, governance and gender justice.</li>
+<li><strong>Yumi Rise Collective Program</strong> — a leadership programme for young Pacific climate justice leaders aged 20–30 from countries including Vanuatu, Fiji, the Marshall Islands, Solomon Islands and Tonga.</li>
+<li><strong>Pacific Community (SPC) youth initiatives</strong>.</li>
+</ul>
+
+<h3>Non-governmental organisations</h3>
+<p>The <strong>Pacific Islands Association of Non-Governmental Organisations (PIANGO)</strong> is the main regional network
+connecting NGOs. Founded in 1991, it coordinates NGO coalitions, capacity building and policy advocacy. In Vanuatu, for
+example, it works with the national association VANGO on governance, transparency and community initiatives.</p>
+<p>Individual NGOs have their own aims. The Palau Conservation Society, the Samoa Conservation Society and Alofa Tuvalu all
+focus on environmental protection and climate action.</p>
+
+<h3>Government organisations</h3>
+<p>Environmental management is shared by several government departments, such as environment, water, agriculture,
+livestock, forestry, fisheries, mining and geohazards, infrastructure, and ports and harbours. Each has its own act that
+guides how it manages natural resources and the environment.</p>
+
+<h3>The customary perspective on environmental justice</h3>
+<p>In the Pacific islands, environmental justice is based on a <strong>relationship of stewardship</strong>. Ocean and land
+are not treated as commodities. People, ancestors, future generations and the natural world are seen as one.</p>
+<p>Harm to reefs, soil or water is therefore not only an ecological or economic loss: it threatens identity, kinship and
+cultural survival. Customary calendars, seasonal restrictions and sacred bans such as <em>tabu</em> regulate harvesting,
+resolve disputes and allow ecosystems to recover.</p>
+<p>Environmental decisions need the <strong>collective consent of the community</strong>, rather than a top-down approach,
+because they affect environmental, customary and land-use rights.</p>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m8-l4-mq1"></div>
+
+<h3>The modern perspective on environmental justice</h3>
+<p>The modern perspective focuses on climate risk to the very existence of island nations. Its main goals are:</p>
+<ul>
+<li>binding international accountability;</li>
+<li>protection of ocean and coastal livelihoods;</li>
+<li>direct access to climate finance.</li>
+</ul>
+<p>Pacific islands contribute less than 0.03% of global greenhouse gas emissions. Yet they face more intense cyclones,
+droughts, sea level rise, and threats to food, water and statehood.</p>
+
+<h3>From a classroom to the International Court of Justice</h3>
+<p>A group of law students from the University of the South Pacific asked the Vanuatu government to pursue climate justice
+at the <strong>International Court of Justice (ICJ)</strong>. Vanuatu took the proposal to the Pacific Islands Forum, where
+it was supported by the member governments.</p>
+<ul>
+<li><strong>March 2023</strong> — the UN General Assembly asks the ICJ for an advisory opinion.</li>
+<li><strong>July 2025</strong> — the ICJ delivers it. States have legal duties to prevent significant climate harm and to protect human rights in a climate context, and may face legal consequences for wrongful acts.</li>
+<li><strong>May 2026</strong> — the UN General Assembly adopts a resolution welcoming the opinion and calling on states to act on it.</li>
+</ul>
+<p>Pacific leaders also push for wider accountability, including recognition of "ecocide" and the protection of statehood and
+maritime zones against sea level rise.</p>
+
+<h3>Applied learning activity: community resource and risk mapping</h3>
+<ol>
+<li>Identify a development close to a watershed management area or a coastal area.</li>
+<li>Identify who is at risk from it and who benefits most.</li>
+<li>Discuss which environmental strategy could reduce the negative impacts on the disadvantaged community.</li>
+</ol>
+<p>You can use <strong>Worksheet 4</strong> in the module materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Youth and grassroots groups, NGOs and government each have a role in environmental justice.</li>
+<li>The customary perspective is built on stewardship and collective consent.</li>
+<li>The modern perspective seeks international accountability and climate finance.</li>
+<li>Environmental justice asks who benefits, who is at risk and who takes part in the decision.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I explain what environmental justice is?</li>
+<li>Can I explain how organisations can work together to achieve it?</li>
+<li>Who benefits most from environmental management, and how could the benefits be shared?</li>
+<li>Does traditional resource management take environmental justice into account?</li>
+<li>Are government and non-governmental organisations active in achieving it?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words): how can environmental justice be maintained in remote Pacific " +
+          "Island communities? Consider both the customary and the modern perspective.",
+        microQuizzes: [
+          {
+            id: "m8-l4-mq1",
+            question: "From the customary perspective, how should environmental decisions be made?",
+            options: [
+              "With the collective consent of the community",
+              "By central government alone",
+              "By the company that invests the most",
+              "By international experts only",
+            ],
+            correctIndex: 0,
+          },
+        ],
+      },
+      {
+        id: "m8-l5",
+        title: "8.5 Climate change, adaptation and resilience",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>explain what climate change <strong>adaptation</strong> is;</li>
+<li>explain what climate change <strong>mitigation</strong> is;</li>
+<li>explain what climate <strong>resilience</strong> is.</li>
+</ul>
+
+<h3>Three key terms</h3>
+<table>
+<thead><tr><th>Term</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Adaptation</td><td>Adjusting ecological, social or economic systems to reduce harm from current and projected climate impacts.</td></tr>
+<tr><td>Mitigation</td><td>Cutting greenhouse gas emissions or boosting carbon sinks so that warming stays as low as possible.</td></tr>
+<tr><td>Resilience</td><td>The ability of communities, ecosystems and infrastructure to prepare for, withstand and recover from climate hazards.</td></tr>
+</tbody>
+</table>
+
+<h3>Nature-based solutions</h3>
+<p>Pacific islands use healthy ecosystems — mangroves, coral reefs, forests and watersheds — to protect communities, boost
+food security and conserve biodiversity. These approaches blend traditional ecological knowledge with modern science and
+community-led management.</p>
+<ul>
+<li><strong>Coastal and marine protected areas</strong> — restoring mangroves, dunes and coral reefs to protect shorelines from storm surges, erosion and sea level rise, while supporting local fisheries.</li>
+<li><strong>Ridge-to-reef and watershed management</strong> — restoring upland forests, riverbanks and catchments to protect fresh water, prevent landslides and reduce runoff that harms reefs.</li>
+<li><strong>Climate-smart agriculture and forestry</strong> — agroforestry, sustainable land use and control of invasive species to keep soil healthy, protect native forests and strengthen livelihoods.</li>
+</ul>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m8-l5-mq1"></div>
+
+<h3>Integrating traditional knowledge</h3>
+<p>Blending traditional knowledge with modern science, policy and education is now very common in the Pacific islands:</p>
+<ul>
+<li>most meteorological services combine traditional indicators with satellite data and early warning systems;</li>
+<li>traditional crop varieties, food preservation and herbal remedies are combined with modern agronomy and public health;</li>
+<li>local worldviews, languages and governance are included in school curricula and public planning.</li>
+</ul>
+
+<h3>Climate-resilient sectors</h3>
+<p>Pacific islands are building resilience in infrastructure, food and water security, energy, marine ecosystems, health,
+tourism and education.</p>
+<ul>
+<li><strong>Infrastructure</strong> — seawalls, flood-resilient bridges and roads, and multi-purpose buildings with underground water cisterns. In Tuvalu, land is being raised 2–3 metres above sea level. The Green Climate Fund also supports resilient infrastructure there.</li>
+<li><strong>Energy</strong> — Vanuatu uses solar power, pico-hydro and climate-resilient design guidelines to keep power running during cyclones and storms.</li>
+</ul>
+
+<h3>The 2050 Strategy for the Blue Pacific Continent</h3>
+<p>This long-term strategy, launched in 2022, is endorsed by the 18 members of the Pacific Islands Forum. It redefines the
+Pacific islands: not small and isolated, but one large, connected <strong>Blue Pacific Continent</strong>, whose people are
+custodians of nearly 20% of the Earth's surface.</p>
+<p>It has seven connected themes:</p>
+<ol>
+<li>political leadership and regionalism;</li>
+<li>people-centred development;</li>
+<li>peace and security;</li>
+<li>resources and economic development;</li>
+<li>climate change and disasters;</li>
+<li>ocean and environment;</li>
+<li>technology and connectivity.</li>
+</ol>
+
+<h3>The PACRES project</h3>
+<p><strong>Pacific Adaptation to Climate Change and Resilience Building (PACRES)</strong> covered 15 Pacific countries. It was
+funded by the European Union with support from Monaco and Switzerland, and delivered by SPREP, the Pacific Islands Forum
+Secretariat, SPC and USP.</p>
+<p>It worked on:</p>
+<ul>
+<li>regional coordination, climate policies and implementation of the Paris Agreement;</li>
+<li>practical adaptation and ecosystem-based projects in countries such as Vanuatu (including work around Port Vila's Tagabe River), Papua New Guinea, Timor-Leste, Solomon Islands and Samoa;</li>
+<li>technical and vocational training, including resilience qualifications, and community disaster preparedness;</li>
+<li>sharing climate data and research with the public and private sectors.</li>
+</ul>
+
+<h3>Challenges</h3>
+<ul>
+<li><strong>Rising seas</strong> — sea level is rising by roughly 3.3 mm per year, threatening low-lying communities, ancestral homes and fresh groundwater. By 2050, extreme sea-level events that once happened every century could happen every year in up to a quarter of the region.</li>
+<li><strong>Extreme weather</strong> — more intense cyclones, floods and droughts damage infrastructure and strain food and water supplies.</li>
+<li><strong>Ocean and food security</strong> — up to 70–90% of tropical coral reefs could be lost even at 1.5 °C of warming, which would hurt fisheries and coastal protection.</li>
+<li><strong>Health and displacement</strong> — risks include water-borne and vector-borne diseases, heat stress, mental strain and community relocation.</li>
+<li><strong>Funding and implementation</strong> — the IMF estimates that adaptation needs around 9% of GDP every year, and projects are hard to deliver across dispersed islands.</li>
+</ul>
+
+<h3>Applied learning activity: adaptation for what matters most</h3>
+<p>List what matters most in a remote Pacific island community, such as food, water and shelter. Then identify specific
+adaptation activities for each of them. You can use <strong>Worksheet 5</strong> in the module materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Adaptation, mitigation and resilience measures must all be practical and sustainable.</li>
+<li>Healthy ecosystems protect communities and support food security.</li>
+<li>Traditional knowledge and modern science work best together.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I list several options each for adaptation, mitigation and resilience?</li>
+<li>Which of these options are culturally and practically relevant in my region?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) on climate change adaptation, mitigation and resilience in a remote " +
+          "Pacific Island community. Give one practical example for each of the three.",
+        microQuizzes: [
+          {
+            id: "m8-l5-mq1",
+            question: "How does ridge-to-reef management help coral reefs?",
+            options: [
+              "It moves reefs to deeper water",
+              "Restored forests and riverbanks reduce runoff that harms reefs",
+              "It replaces reefs with seawalls",
+              "It closes all rivers to the sea",
+            ],
+            correctIndex: 1,
+          },
+        ],
+      },
       {
         id: "m8-l6",
-        title: "8.6 Module summary and proficiency test",
-        content: "<p>The module summary will be prepared by partner NUV.</p>",
+        title: "8.6 Pacific case studies and good practices",
+        content: `<h3>Learning objectives</h3>
+<p>By the end of this unit, you will be able to:</p>
+<ul>
+<li>identify Pacific case studies;</li>
+<li>explain what good practice is.</li>
+</ul>
+
+<h3>Case study 1: climate information services in Vanuatu (VanKIRAP)</h3>
+<p><em>Vanuatu Klaemet Infomesen blong Redy, Adapt mo Protekt</em> (Vanuatu Climate Information Services for Resilient
+Development) is a Green Climate Fund project housed at the Vanuatu Meteorology and Geo-Hazards Department in Port Vila.
+It provides climate data and tools for five sectors: agriculture, tourism, fisheries and the marine environment, water
+management, and infrastructure.</p>
+<ul>
+<li><strong><a href="https://vanclimatefutures.gov.vu/dashboard/home" target="_blank" rel="noopener">Vanuatu Climate Futures Portal</a></strong> — interactive climate maps, provincial summaries, case studies and projections for rainfall, temperature and sea level.</li>
+<li><strong><a href="https://www.pacificmet.net/vankirap-climate-information-services-cis-products" target="_blank" rel="noopener">Climate information products</a></strong> — climate services for agriculture (OSCAR), climatology maps and project videos.</li>
+<li><strong>Traditional indicators</strong> — local species used across the islands to read weather and climate, alongside modern forecasts.</li>
+</ul>
+<p>The project also installed Vanuatu's first weather radar, at Klem's Hill outside Port Vila, and ocean buoys that improve
+marine weather information and coastal fisheries management.</p>
+
+<h3>Case study 2: Laone Marine Protected Area, Vanuatu</h3>
+<p>Laone (also Laone-Lamalana) is a community-led <em>tabu</em> (no-take) marine reserve in North Pentecost. It was
+established on 21 February 2020 — Lini Day, the national holiday in memory of Vanuatu's founding father, Fr Walter Lini,
+for whom Laone was a second home.</p>
+<p>Fishing and swimming are restricted inside the zone. Villagers fish outside its borders, and boats use set entry and exit
+points. <strong>Marine spatial planning</strong> was tested here as a management tool.</p>
+<p>Surveys by the Vanuatu Fisheries Department showed the fish count rising from around 600 to roughly 14,000, with officials
+estimating more than 20,000 by early 2026. Turtles, dugongs, lobsters and sharks have also been reported.</p>
+<p>The project succeeds because traditional authorities, Blue Prosperity Vanuatu and the government work together. It is now a
+national model of how traditional governance can sustain marine biodiversity.</p>
+
+<div class="micro-quiz-slot" data-micro-quiz-id="m8-l6-mq1"></div>
+
+<h3>Case study 3: Pawa Kraon, Vanuatu</h3>
+<p><em>Pawa Kraon</em> (Bislama, roughly "power soil") is a locally owned business in Port Vila. It makes potting soil for
+tropical seedlings, vegetables and potted plants from volcanic pumice, coconut husks and compost.</p>
+<p>Rickson Mawo Telkap founded it after seasonal work on nursery farms on the South Island of New Zealand, where he learned
+about compost and nursery farming.</p>
+<p>The company uses organic waste from the nearby municipal market. It is the first commercial-scale producer of potting mixes
+and organic compost in the country, and gives farmers and home gardeners an alternative to imported synthetic
+fertilisers.</p>
+
+<h3>Case study 4: Funafuti Conservation Area, Tuvalu</h3>
+<p>The area was created in 1996 with support from SPREP and formalised on 1 December 1999 under the <em>Kaupule o
+Funafuti</em> Conservation Area Order. It covers roughly 20% of the coral reef area of Funafuti Lagoon (<em>Te Namo</em>) and
+six uninhabited islets, with about 40% of Funafuti's remaining native broadleaf forest.</p>
+<ul>
+<li><strong>Reefs and lagoon</strong> — corals, giant clams, reef and open-sea fish, rays and sharks. The area helps to replenish fish for the surrounding subsistence fisheries.</li>
+<li><strong>Beaches</strong> — nesting grounds of the endangered green sea turtle (<em>Chelonia mydas</em>).</li>
+<li><strong>Islets</strong> — a major breeding colony of black noddies (<em>Anous minutus</em>) on Fualopa, coconut crabs and the Tuvalu forest gecko.</li>
+</ul>
+<p>Protection does not stop climate impacts: in 2015, cyclone Pam stripped the islet of Vasafua of its vegetation and reduced
+it to a sandbar.</p>
+
+<h3>Good practice principles</h3>
+<p>In the Pacific islands, good practice means tailoring solutions to the local context by:</p>
+<ul>
+<li>respecting traditional values;</li>
+<li>working with customary governance;</li>
+<li>relying on community leadership;</li>
+<li>using bottom-up approaches.</li>
+</ul>
+
+<h3>Applied learning activity: a case study from your region</h3>
+<p>Identify a case study in your region that was implemented successfully and is sustainable. Describe its key challenges.
+You can use <strong>Worksheet 6</strong> in the module materials.</p>
+
+<h3>Key takeaways</h3>
+<ul>
+<li>Sustainable projects combine community leadership, partnerships and reliable information.</li>
+<li>Remote communities can succeed, but every project also has challenges.</li>
+<li>Traditional governance is a foundation of good practice.</li>
+</ul>
+
+<h3>Self-check and reflection</h3>
+<ul>
+<li>Can I identify case studies in my region and explain how projects can be practical and sustainable?</li>
+<li>Do remote Pacific communities have the capacity to implement projects?</li>
+<li>Who are the key players in good practice?</li>
+<li>What is the role of science, traditional knowledge and traditional governance?</li>
+</ul>`,
+        aiSummaryPrompt:
+          "Write a short response (150–200 words) on how a remote Pacific island community can benefit from good " +
+          "practices. Refer to at least one case study from this unit.",
+        microQuizzes: [
+          {
+            id: "m8-l6-mq1",
+            question: "What does \"no-take\" (tabu) mean in the Laone Marine Protected Area?",
+            options: [
+              "Visitors may not take photographs",
+              "Boats may not enter the bay at all",
+              "Only tourists may fish there",
+              "Fishing is restricted inside the protected zone",
+            ],
+            correctIndex: 3,
+          },
+        ],
+      },
+      {
+        id: "m8-l7",
+        title: "8.7 Module summary and proficiency test",
+        content: `<h3>Module summary</h3>
+<ul>
+<li><strong>Environmental challenges are connected</strong> — sea level rise, climate change, biodiversity loss, waste and natural hazards affect islands in different ways.</li>
+<li><strong>Traditional knowledge is a working system</strong> — indicators from the land, ocean and atmosphere guide planting, harvesting and preparation for extreme weather.</li>
+<li><strong>Frameworks work at every level</strong> — local actions align with national, regional and international frameworks such as the UNFCCC and the CBD.</li>
+<li><strong>Environmental justice needs participation</strong> — customary stewardship and international law both protect people and nature.</li>
+<li><strong>Adaptation, mitigation and resilience</strong> — measures must be practical, sustainable and culturally relevant.</li>
+<li><strong>Good practice is local</strong> — VanKIRAP, Laone, Pawa Kraon and Funafuti show the value of community leadership.</li>
+</ul>
+
+<h3>Proficiency test</h3>
+<p>The test has 10 multiple-choice questions with one correct answer each, covering the six units of the module.
+Pass mark: 7 out of 10.</p>`,
         quiz: {
           questions: [
-            draftQuestion("m8-q1", "What triggered the March 2023 UN resolution on climate justice?"),
-            draftQuestion("m8-q2", "How does climate change threaten agritourism in the Pacific?"),
-            draftQuestion("m8-q3", "Which green practices increase the resilience of island communities?"),
+            {
+              id: "m8-q1",
+              question: "Which two processes linked to global warming raise sea level?",
+              options: [
+                "Earthquakes and volcanic eruptions",
+                "King tides and seasonal winds",
+                "Thermal expansion of ocean water and melting of glaciers",
+                "Orographic rainfall and river floods",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m8-q2",
+              question: "Why did recovery after cyclones Pam (2015) and Winston (2016) take longer?",
+              options: [
+                "Drought linked to El Niño slowed it down",
+                "Both cyclones hit the same island",
+                "There was no government response",
+                "Sea level fell permanently",
+              ],
+              correctIndex: 0,
+            },
+            {
+              id: "m8-q3",
+              question: "What can abundant fruit on trees in the summer months indicate in traditional Pacific knowledge?",
+              options: [
+                "A cool and dry season",
+                "A tsunami",
+                "The end of the yam harvest",
+                "A high risk of a major cyclone in the cyclone season",
+              ],
+              correctIndex: 3,
+            },
+            {
+              id: "m8-q4",
+              question: "What does the land diving ceremony on Pentecost Island mark?",
+              options: [
+                "The start of the cyclone season",
+                "The yam harvesting season",
+                "The opening of a marine protected area",
+                "The arrival of palolo worms",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m8-q5",
+              question: "Which organisation is the main regional agency for environmental management in the Pacific islands?",
+              options: ["PIANGO", "The International Court of Justice", "SPREP", "The Green Climate Fund"],
+              correctIndex: 2,
+            },
+            {
+              id: "m8-q6",
+              question: "What do Vanuatu's Provincial Adaptation Plans do?",
+              options: [
+                "Turn adaptation priorities into local actions that fit each province's climate risks",
+                "Replace all national frameworks",
+                "Regulate international shipping",
+                "Set greenhouse gas limits for other countries",
+              ],
+              correctIndex: 0,
+            },
+            {
+              id: "m8-q7",
+              question: "What did the International Court of Justice affirm in its advisory opinion on climate change?",
+              options: [
+                "Climate change is a matter for each state alone",
+                "Only small island states must cut emissions",
+                "Customary law has no role in the environment",
+                "States have legal duties to prevent significant climate harm",
+              ],
+              correctIndex: 3,
+            },
+            {
+              id: "m8-q8",
+              question: "Which statement best describes the customary perspective on environmental justice?",
+              options: [
+                "Land and ocean are commodities to be traded",
+                "People, ancestors, future generations and nature are bound together by stewardship",
+                "Decisions should be made from the top down",
+                "Environmental harm is only an economic loss",
+              ],
+              correctIndex: 1,
+            },
+            {
+              id: "m8-q9",
+              question: "Which action is an example of climate change mitigation?",
+              options: [
+                "Raising land above sea level",
+                "Moving a village away from the coast",
+                "Cutting greenhouse gas emissions",
+                "Building underground water cisterns",
+              ],
+              correctIndex: 2,
+            },
+            {
+              id: "m8-q10",
+              question: "What is a key reason for the success of the Laone Marine Protected Area?",
+              options: [
+                "Collaboration between traditional authorities, partners and the government",
+                "A complete ban on all boats in North Pentecost",
+                "Import of fish from other countries",
+                "Management by a foreign company",
+              ],
+              correctIndex: 0,
+            },
           ],
         },
       },
     ],
     supplementaryMaterials: [
-      noteMaterial("m8-mat1", "fact-sheet", "Fact sheet: glossary of environmental rights and terms", "TBD from NUV"),
-      noteMaterial("m8-mat2", "case-study", "Case study: Vanuatu and the UN resolution on climate justice", "TBD from NUV"),
-      noteMaterial("m8-mat3", "checklist", "Checklist: environmental decision-making in agritourism", "TBD from NUV"),
-      noteMaterial("m8-mat4", "infographic", "Infographic: climate change impacts on island communities", "TBD from NUV"),
+      {
+        id: "m8-mat1",
+        type: "fact-sheet",
+        title: "Glossary: environmental rights and climate terms",
+        note: "Real content — NUV Module 8 document, Glossary of terms",
+        body:
+          "<dl>" +
+          MODULE8_GLOSSARY.map(({ term, definition }) => `<dt>${term}</dt><dd>${definition}</dd>`).join("") +
+          "</dl>",
+        glossaryGame: MODULE8_GLOSSARY,
+      },
+      {
+        id: "m8-mat2",
+        type: "case-study",
+        title: "Case-study notes: VanKIRAP, Laone, Pawa Kraon and Funafuti",
+        note: "Real content — NUV Module 8 document, Annex B",
+        body: `<h4>VanKIRAP (Vanuatu)</h4>
+<p>Climate information services for resilient development planning. Priority areas are agriculture (kava, coffee, taro, yam
+and banana), tourism, fisheries and the marine environment, water resources, and infrastructure (roads, coastal areas and
+airports). The weather radar at Klem's Hill covers Tafea, Shefa and Malampa provinces and parts of Sanma (south Santo, Malo)
+and Penama (Pentecost).</p>
+<h4>Laone Marine Protected Area (Vanuatu)</h4>
+<p>Set up by government agencies and the private sector with the support of the Laone community. Laone is a historical site
+linked to Vanuatu's first prime minister, and the main anchorage for several villages in north Pentecost. Reef ecosystems are
+recovering, fish populations are growing and large marine animals have returned.</p>
+<h4>Pawa Kraon (Vanuatu)</h4>
+<p>A locally owned business in the Seaside area of Port Vila, close to the municipal market house. It turns the market's
+organic waste, volcanic pumice and coconut husks into potting mixes and compost.</p>
+<h4>Funafuti Conservation Area (Tuvalu)</h4>
+<p>Created in 1996 and formalised in 1999. Its islets are Tepuka Vili Vili, Fualopa, Fuafatu, Vasafua, Fuagea and Tefala. It
+spans six marine environments: oceanic, outer reef, lagoon, back reef, lagoon floor and patch reefs.</p>`,
+      },
+      worksheetMaterialM8("m8-ws1", "Worksheet 1 – Environmental challenges and solutions", [
+        "Community or region",
+        "Environmental challenge you chose",
+        "Local circumstances that increase vulnerability",
+        "How the challenge affects livelihoods",
+        "Strategy the community can use to tackle it",
+        "Why this solution is practical and sustainable",
+      ]),
+      worksheetMaterialM8("m8-ws2", "Worksheet 2 – Traditional knowledge in your region", [
+        "Region or community",
+        "Land-based indicators of extreme weather or climate events",
+        "Ocean-based indicators",
+        "Atmosphere-based indicators",
+        "Which indicators are also common in other regions?",
+        "How could these indicators be combined with modern weather and climate prediction?",
+      ]),
+      worksheetMaterialM8("m8-ws3", "Worksheet 3 – Mock COP negotiation: loss and damage", [
+        "Country you represent",
+        "Loss and damage your country has experienced",
+        "Why loss and damage should be financed through the UNFCCC",
+        "What you ask other countries to do",
+        "Your short statement",
+      ]),
+      worksheetMaterialM8("m8-ws4", "Worksheet 4 – Community resource and risk mapping", [
+        "Development near a watershed management area or coast",
+        "Who is at risk from this project?",
+        "Who benefits most from this project?",
+        "Environmental strategy to reduce negative impacts on the disadvantaged community",
+        "What does environmental justice mean in this case?",
+      ]),
+      worksheetMaterialM8("m8-ws5", "Worksheet 5 – Adaptation for what matters most", [
+        "What matters most in the community (food, water, shelter…)",
+        "Adaptation activities for food",
+        "Adaptation activities for water",
+        "Adaptation activities for shelter",
+        "Adaptation activities for other needs",
+        "One mitigation option for this community",
+        "One resilience option for this community",
+      ]),
+      worksheetMaterialM8("m8-ws6", "Worksheet 6 – Case study and good practice", [
+        "Case study from your region",
+        "Who leads it, and who are the partners?",
+        "Why was it successful and sustainable?",
+        "Key challenges",
+        "Role of traditional knowledge and governance",
+        "Good practice that other communities could use",
+      ]),
+      {
+        id: "m8-mat3",
+        type: "recommended-links",
+        title: "Regional organisations and further learning",
+        note: "Real content — NUV Module 8 document, Annex C and Learning Unit 6",
+        body: `<p><strong>Regional organisations and institutions</strong></p>
+<ul>
+<li>Secretariat of the Pacific Regional Environment Programme (SPREP)</li>
+<li>Pacific Community (SPC)</li>
+<li>Pacific Islands Forum Fisheries Agency (FFA)</li>
+<li>Pacific Islands Forum Secretariat (PIFS)</li>
+<li>University of the South Pacific (USP)</li>
+<li>Pacific Tourism Organisation</li>
+<li>Melanesian Spearhead Group (MSG)</li>
+<li>Pacific Islands Development Forum (PIDF)</li>
+<li>Polynesian Leaders Group</li>
+<li>Micronesian Presidents' Summit</li>
+</ul>
+<p><strong>Links</strong></p>
+<ul>
+<li><a href="https://vanclimatefutures.gov.vu/dashboard/home" target="_blank" rel="noopener">Vanuatu Climate Futures Portal</a></li>
+<li><a href="https://www.pacificmet.net/vankirap-climate-information-services-cis-products" target="_blank" rel="noopener">VanKIRAP climate information products</a></li>
+<li><a href="https://doi.org/10.26021/15556" target="_blank" rel="noopener">Voices of the Pacific: Climate Crisis, Adaptation and Resilience (Vol. 1)</a></li>
+</ul>`,
+      },
     ],
-    references: ["TBD — reference list to be provided by partner NUV"],
+    references: [
+      "National University of Vanuatu (NUV), Environmental Rights in remote Pacific Island Countries (PICs): AGRI-TOUR Module 8 document with annexes (2026)",
+      "AGRI-TOUR NUV presentation: Environmental Rights in remote Pacific Island Countries (PICs): https://www.youtube.com/watch?v=-ANBP6ICZhY",
+      "Pacific Ocean and Climate Crisis Assessment (2024). Voices of the Pacific: Climate Crisis, Adaptation and Resilience (Vol. 1). Macmillan Brown Centre for Pacific Studies Press, University of Canterbury; Pacific Centre for Environment and Sustainable Development. https://doi.org/10.26021/15556",
+      "Vanuatu Climate Futures Portal: https://vanclimatefutures.gov.vu/dashboard/home",
+      "VanKIRAP climate information services products: https://www.pacificmet.net/vankirap-climate-information-services-cis-products",
+      "UN News (May 2026), General Assembly resolution on the ICJ advisory opinion on climate change: https://news.un.org/en/story/2026/05/1167561",
+    ],
   },
 ];
 

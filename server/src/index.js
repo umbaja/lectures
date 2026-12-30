@@ -8,7 +8,7 @@ const PASS_SCORE = 70;
 // The lesson that holds each module's proficiency test (its last lesson). Most modules have 5 content
 // lessons + the test (m<N>-l6); a module whose partner delivered 6 learning units has the test as
 // m<N>-l7. Keep in step with src/data/course-content.ts — the certificate depends on this list.
-const QUIZ_LESSON_IDS = ["m1-l6", "m2-l6", "m3-l6", "m4-l6", "m5-l7", "m6-l7", "m7-l7", "m8-l6"];
+const QUIZ_LESSON_IDS = ["m1-l6", "m2-l6", "m3-l6", "m4-l6", "m5-l7", "m6-l7", "m7-l7", "m8-l7"];
 const VERIFICATION_TOKEN_TTL_HOURS = 48;
 
 function generateToken() {
